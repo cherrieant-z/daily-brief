@@ -1,18 +1,10 @@
 [
   {
     "date": "2026-12-04",
-    "title": "黄仁勋出席参议院听证，芯片流向与可信度同受质询",
-    "quote": "规则写清楚成本边界，比喊增长口号更能筛出真参赛者。",
-    "duration": 778.9,
-    "audio": "audio/brief-2026-12-04.mp3",
+    "title": "OpenAI 11月年化收入500亿美元 低于内部目标20%",
+    "quote": "营收增速是AI泡沫唯一诚实的体检指标，其余都是估值叙事。",
+    "duration": 727.5,
+    "audio": "https://github.com/cherrieant-z/daily-brief/releases/download/audio/brief-2026-12-04.mp3",
     "url": "d/2026-12-04.html"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "模型厂商把竞争重心移向推理成本",
-    "quote": "增长不来自更多的机会，而来自更少的犹豫。",
-    "duration": 422.1,
-    "audio": "audio/brief-2026-11-30.mp3",
-    "url": "d/2026-11-30.html"
   }
 ]

@@ -10,3 +10,6 @@ Thumbs.db
 
 # 音频不进 git 历史（走 GitHub Release），只在本地产出目录保留
 docs/audio/*.mp3
+
+# 本地工作记忆，不入库
+.workbuddy/

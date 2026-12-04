@@ -280,7 +280,7 @@ def normalize_b(data: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
         })
     brief["github"] = gh
 
-    quick = []
+    quick: dict[str, dict[str, Any]] = {}
     for group in data.get("quick") or []:
         if not isinstance(group, dict):
             continue
@@ -293,13 +293,25 @@ def normalize_b(data: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
             channel = "X"
         elif "TikTok" in channel:
             channel = "TikTok"
-        quick.append({
-            "channel": channel,
-            "items": [{"text": clean(i.get("text")), "source_ids": _ids(i.get("source_ids"))}
-                      for i in (group.get("items") or []) if isinstance(i, dict) and clean(i.get("text"))],
-            "empty_note": clean(group.get("empty_note")),
-        })
-    brief["quick"] = quick
+        if not channel:
+            continue
+        # 模型偶尔把同一频道拆成两组，这里按频道合并，避免页面上出现重复栏目
+        slot = quick.setdefault(channel, {"channel": channel, "items": [], "empty_note": ""})
+        for item in group.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            text = clean(item.get("text"))
+            if not text:
+                continue
+            slot["items"].append({"text": text, "source_ids": _ids(item.get("source_ids"))})
+        note = clean(group.get("empty_note"))
+        if note and not slot["empty_note"]:
+            slot["empty_note"] = note
+    # 有内容就不该再挂「无可核实热点」的空状态，否则页面上自相矛盾
+    for slot in quick.values():
+        if slot["items"]:
+            slot["empty_note"] = ""
+    brief["quick"] = list(quick.values())
     return brief, sorted(set(hits))
 
 
@@ -362,7 +374,9 @@ def validate_a(brief: dict[str, Any], by_sid: dict[str, Item]) -> list[str]:
             errors.append(f"{name}: 全是判断句，缺少可核实事实")
 
         total = _count(feat.get("dek", "")) + sum(_count(b["text"]) for b in evo + ctx)
-        floor = 350 if tier == "secondary" else 500
+        # 提示词要求 main≥550 / secondary≥400，校验留 90 字缓冲：
+        # 模型对中文字数的自我估算偏差通常在 10% 上下，卡在提示词下限会反复误杀。
+        floor = 330 if tier == "secondary" else 460
         if total < floor:
             errors.append(f"{name}: 正文仅 {total} 字，低于 {floor} 字下限")
         if _count(feat.get("downgrade_note", "")) > 40:
@@ -518,11 +532,47 @@ def brief_plain_text(brief: dict[str, Any]) -> str:
 
 # ---------------------------------------------------------------- 编排
 
+def _retry_hint(error: Exception, previous: str) -> str:
+    """按错误类型给出定向修补指令，而不是笼统地"重新输出"。"""
+    msg = str(error)
+    head = "上一版未通过校验。"
+    if "低于" in msg and "字下限" in msg:
+        body = (
+            "问题：正文字数不足。请在保持事实不变的前提下扩写 evolution 与 context："
+            "每条补足到 90-120 字，补充时间点、具体数字、对照数据或各方反应；"
+            "不要用形容词和空泛评论凑字数，不要新增素材里没有的事实，不要压缩已有内容。"
+        )
+    elif "截断" in msg or "JSON 不完整" in msg:
+        body = (
+            "问题：输出被截断。请压缩表达：删掉重复修饰与铺垫，每篇正文控制在 550-650 字，"
+            "但 schema 的字段一个都不能少。"
+        )
+    elif "缺少 source_ids" in msg or "未知来源编号" in msg:
+        body = (
+            "问题：事实句缺来源。每个 kind=fact 的 bullet 必须带 source_ids，"
+            "编号只能取自素材列表里出现过的 sXXX；找不到来源的句子请改写为判断句并把 source_ids 留空。"
+        )
+    elif "重复" in msg or "复述" in msg:
+        body = (
+            "问题：与近几日已播内容重复。只保留过去 24 小时的新增事实（新数字、新表态、新动作），"
+            "删掉背景复述，换一个更有信息增量的切入角度。"
+        )
+    else:
+        body = f"问题：{msg}"
+    tail = (
+        "请直接输出修正后的完整 JSON，不要解释，不要 Markdown 代码块，"
+        "字段结构与上一版保持一致，只改需要改的部分。"
+    )
+    return head + body + tail
+
+
 def _run_part(name: str, prompt: str, normalize, validate, *,
               max_tokens: int = 6000, attempts: int = 3) -> tuple[dict[str, Any], dict[str, Any]]:
-    messages = _messages(prompt)
+    base = _messages(prompt)
+    messages = list(base)
     last_error: Exception | None = None
     for attempt in range(attempts):
+        content = ""
         try:
             content, usage, _ = call_llm(
                 messages, max_tokens=max_tokens, temperature=0.55 if attempt == 0 else 0.3)
@@ -536,12 +586,11 @@ def _run_part(name: str, prompt: str, normalize, validate, *,
             return brief, usage
         except Exception as exc:  # noqa: BLE001
             last_error = exc
-            messages = messages[:2] + [{
-                "role": "user",
-                "content": f"上一版未通过校验，问题：{exc}。请严格按 schema 重新输出完整 JSON，"
-                           f"补足字数与来源编号，事实句必须带 source_ids，判断句 source_ids 留空。"
-                           f"不要解释，不要 Markdown 代码块。",
-            }]
+            # 保留上一版原文，让模型在既有稿子上定向修补，避免从零重写再犯同样的错
+            messages = list(base)
+            if content:
+                messages.append({"role": "assistant", "content": content})
+            messages.append({"role": "user", "content": _retry_hint(exc, content)})
     raise BriefError(f"{name} 生成失败（重试 {attempts} 次）：{last_error}")
 
 

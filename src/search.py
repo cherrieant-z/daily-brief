@@ -21,23 +21,26 @@ TAVILY_ENDPOINT = "https://api.tavily.com/search"
 SOCIAL_QUERIES: list[tuple[str, str, list[str], str]] = [
     (
         "x",
-        "AI 模型发布 创业 融资 芯片 开源 讨论",
+        "AI model launch funding chip open source discussion announcement",
         ["x.com", "twitter.com"],
-        "day",
+        "week",
     ),
     (
         "tiktok",
-        "AI 工具 爆款 挑战 电商 短视频",
+        "TikTok trending viral AI tools creators challenge",
         ["tiktok.com"],
-        "day",
+        "week",
     ),
     (
         "youtube",
-        "AI 科技 评测 访谈 发布",
+        "YouTube tech AI review interview viral video",
         ["youtube.com"],
-        "day",
+        "week",
     ),
 ]
+
+# X 的账号主页（x.com/某人）不是热点内容，只有 /status/ 才是具体推文
+_X_STATUS = "/status/"
 
 
 class TavilyError(RuntimeError):
@@ -127,23 +130,38 @@ async def fetch_social() -> tuple[dict[str, list[dict[str, Any]]], list[str]]:
 
         results = await asyncio.gather(*[one(c, q, d, t) for c, q, d, t in SOCIAL_QUERIES])
     for channel, items in results:
+        if channel == "x":
+            items = [i for i in items if _X_STATUS in (i.get("url") or "")]
         if items:
             grouped[channel] = items
     return grouped, failures
 
 
-async def fetch_opc_cases(days: int = 7) -> list[dict[str, Any]]:
-    """一人公司案例：需要能查到获客/交付/变现细节，放宽到 7 天。"""
+# 一人公司案例必须能查到收入、获客、成本等可核实细节，
+# 泛化新闻检索只会拿到「一人公司正在崛起」这类综述，因此限定到案例库站点。
+OPC_QUERIES: list[tuple[str, list[str]]] = [
+    ("solo founder AI business revenue MRR customers how built", ["starterstory.com", "indiehackers.com"]),
+    ("one person company profit customers acquisition pricing breakdown", ["starterstory.com", "indiehackers.com"]),
+]
+
+
+async def fetch_opc_cases(days: int = 30) -> list[dict[str, Any]]:
+    """一人公司案例：需要能查到获客/交付/变现细节，放宽到 30 天并限定案例站点。"""
     if not enabled():
         return []
+    out: list[dict[str, Any]] = []
+    seen: set[str] = set()
     async with httpx.AsyncClient(headers={"User-Agent": USER_AGENT}) as client:
-        try:
-            return await _search(
-                client,
-                "solo founder AI business revenue customers how they built one person company",
-                topic="news",
-                days=days,
-                max_results=8,
-            )
-        except Exception:  # noqa: BLE001
-            return []
+        for query, domains in OPC_QUERIES:
+            try:
+                rows = await _search(client, query, domains=domains,
+                                     time_range="month", max_results=6)
+            except Exception:  # noqa: BLE001
+                continue
+            for row in rows:
+                url = row.get("url") or ""
+                if not url or url in seen:
+                    continue
+                seen.add(url)
+                out.append(row)
+    return out

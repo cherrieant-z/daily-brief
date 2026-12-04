@@ -11,6 +11,7 @@ import shutil
 from datetime import date as date_cls, datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 from xml.sax.saxutils import escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -20,6 +21,39 @@ from .config import ARCHIVE, CONFIG, DATA, DOCS, TEMPLATES, WEB
 WEEKDAYS = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
 CN_NUM = ["一", "二", "三", "四", "五", "六"]
 JUDGMENT_LABEL = "本刊判断"
+
+# 语音里只念媒体名，不念文章标题：英文长标题用中文 TTS 念出来既难听也听不懂，
+# 而链接本来也只能在页面上点。完整标题仍保留在网页的引用列表里。
+MEDIA_NAMES = {
+    "reuters.com": "路透社", "bloomberg.com": "彭博", "wsj.com": "华尔街日报",
+    "ft.com": "金融时报", "nytimes.com": "纽约时报", "cnbc.com": "CNBC",
+    "cnn.com": "CNN", "bbc.com": "BBC", "bbc.co.uk": "BBC",
+    "apnews.com": "美联社", "theinformation.com": "The Information",
+    "techcrunch.com": "TechCrunch", "theverge.com": "The Verge",
+    "marketwatch.com": "MarketWatch", "investing.com": "英为财情",
+    "indiehackers.com": "Indie Hackers", "starterstory.com": "Starter Story",
+    "36kr.com": "36氪", "caixin.com": "财新", "yicai.com": "第一财经",
+    "cls.cn": "财联社", "stcn.com": "证券时报", "nbd.com.cn": "每日经济新闻",
+    "xinhuanet.com": "新华网", "people.com.cn": "人民网", "jiemian.com": "界面新闻",
+    "sina.com.cn": "新浪", "sina.cn": "新浪", "163.com": "网易", "qq.com": "腾讯",
+    "sohu.com": "搜狐", "eastmoney.com": "东方财富", "cs.com.cn": "中证网",
+    "github.com": "GitHub", "x.com": "X", "twitter.com": "X",
+    "youtube.com": "YouTube", "tiktok.com": "TikTok",
+}
+
+_TLDS = {"com", "cn", "net", "org", "co", "io", "gov", "edu", "hk", "tw", "jp", "uk", "me"}
+
+
+def media_name(url: str) -> str:
+    host = (urlparse(url).netloc or "").lower().replace("www.", "")
+    for key, name in MEDIA_NAMES.items():
+        if host.endswith(key):
+            return name
+    # 未收录的域名：去掉 TLD 后取主体，避免念出「cn」「k」这种子域碎片
+    parts = [p for p in host.split(".") if p]
+    while parts and parts[-1] in _TLDS:
+        parts.pop()
+    return parts[-1] if parts else (host or "原文")
 
 
 # ---------------------------------------------------------------- 兼容层
@@ -133,8 +167,8 @@ def build_tts_text(record: dict[str, Any]) -> str:
         parts.append("背景与长期影响。")
         parts.extend(_speak_bullet(b) for b in feat["context"])
         if feat.get("sources"):
-            names = "、".join(s["title"] for s in feat["sources"][:3])
-            parts.append(f"来源：{names}。")
+            names = list(dict.fromkeys(media_name(s["url"]) for s in feat["sources"]))[:3]
+            parts.append(f"来源：{'、'.join(names)}。")
 
     parts.append("三、国内外宏观大势分析及权威要闻简报。")
     parts.append(brief["macro"]["summary"])

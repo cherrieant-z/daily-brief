@@ -56,6 +56,20 @@ GOOGLE_QUERIES: list[tuple[str, str, str]] = [
     ("tiktok", "TikTok 电商 when:1d", "zh"),
 ]
 
+# Google News 大面积不可达时的备用检索通道。
+# 只在主通道失败过半时启用，避免平时白烧 Tavily 额度（免费版 1000 次/月）。
+# 每条查询刻意写宽，一次覆盖多个细分主题：8 次/天，月耗约 240 次。
+TAVILY_TOPICS: list[tuple[str, str]] = [
+    ("ai", "AI model release OpenAI Anthropic Google DeepMind Nvidia compute news"),
+    ("ai", "人工智能 大模型 发布 算力 智能体 最新进展"),
+    ("econ", "Federal Reserve inflation interest rate treasury global markets"),
+    ("econ", "全球经济 美联储 通胀 关税 大宗商品 最新"),
+    ("macro", "中国 央行 货币政策 财政 经济数据 统计局 最新"),
+    ("opc", "solo founder one person business AI revenue customers case study"),
+    ("industry", "工业互联网 智能制造 工业大模型 制造业 数字化 最新"),
+    ("tiktok", "TikTok YouTube trending viral videos this week"),
+]
+
 # X 趋势里只保留与科技/商业相关的词，过滤体育娱乐噪声
 X_KEYWORDS = (
     "ai", "gpt", "openai", "anthropic", "model", "chip", "nvidia", "llm", "agent",
@@ -130,6 +144,8 @@ class RawBundle:
     x_trends: list[str] = field(default_factory=list)
     youtube: list[Item] = field(default_factory=list)
     failures: list[str] = field(default_factory=list)
+    # 采集过程中的降级说明（例如主通道不可达、已切备用通道），会写进构建日志
+    notes: list[str] = field(default_factory=list)
 
 
 def clean_text(raw: str, limit: int = 400) -> str:
@@ -219,6 +235,46 @@ async def fetch_google_news(client: httpx.AsyncClient, sem: asyncio.Semaphore) -
     return items, failures
 
 
+async def fetch_via_tavily(client: httpx.AsyncClient,
+                           sem: asyncio.Semaphore) -> tuple[list[Item], list[str]]:
+    """备用检索通道：Google News 不可达时用 Tavily 拉同样主题。
+
+    只在主通道失败过半时调用，平时不消耗 Tavily 额度。
+    """
+    if not search.enabled():
+        return [], ["Tavily:未配置密钥"]
+    items: list[Item] = []
+    failures: list[str] = []
+
+    async def one(channel: str, query: str) -> tuple[str, str, list[dict[str, Any]]]:
+        async with sem:
+            try:
+                rows = await search._search(client, query, time_range="day", days=2, max_results=8)
+            except Exception:  # noqa: BLE001
+                rows = []
+            return channel, query, rows
+
+    results = await asyncio.gather(*[one(c, q) for c, q in TAVILY_TOPICS])
+    for channel, query, rows in results:
+        if not rows:
+            failures.append(f"Tavily:{query[:24]}")
+            continue
+        for row in rows:
+            url = normalize_url(row.get("url") or "")
+            title = (row.get("title") or "").strip()
+            if not url or not title:
+                continue
+            items.append(Item(
+                title=title,
+                url=url,
+                source=urlparse(url).netloc.replace("www.", "") or "Tavily",
+                published=row.get("published") or datetime.now(timezone.utc),
+                summary=re.sub(r"\s+", " ", row.get("content") or "")[:400],
+                channel=channel,
+            ))
+    return items, failures
+
+
 async def fetch_curated(client: httpx.AsyncClient, sem: asyncio.Semaphore) -> tuple[list[Item], list[str]]:
     items: list[Item] = []
     failures: list[str] = []
@@ -231,12 +287,33 @@ async def fetch_curated(client: httpx.AsyncClient, sem: asyncio.Semaphore) -> tu
     return items, failures
 
 
-async def fetch_github_trending(client: httpx.AsyncClient) -> list[GitHubProject]:
+def _isolated_client(timeout: float = 30.0) -> httpx.AsyncClient:
+    """独立连接池。
+
+    Google News 整体不可达时代理会留下大量半死连接，复用同一个 client
+    会让后续 GitHub / HN 请求收到 Server disconnected。每个独立站点单开一个池。
+    """
+    return httpx.AsyncClient(
+        headers={"User-Agent": USER_AGENT, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.6"},
+        follow_redirects=True,
+        timeout=timeout,
+    )
+
+
+async def fetch_github_trending() -> list[GitHubProject]:
+    # 并发抓取时 GitHub 偶尔超时，重试一次；模块 5 没有数据就整段废掉，值得多等
+    resp = None
+    for attempt in range(3):
+        try:
+            async with _isolated_client(timeout=45) as c:
+                resp = await c.get("https://github.com/trending?since=daily")
+            if resp.status_code < 400:
+                break
+        except Exception:  # noqa: BLE001
+            resp = None
+    if resp is None or resp.status_code >= 400:
+        return []
     try:
-        resp = await client.get("https://github.com/trending?since=daily",
-                                timeout=25, follow_redirects=True)
-        if resp.status_code >= 400:
-            return []
         soup = BeautifulSoup(resp.text, "html.parser")
         projects: list[GitHubProject] = []
         for row in soup.select("article.Box-row")[:15]:
@@ -266,51 +343,54 @@ async def fetch_github_trending(client: httpx.AsyncClient) -> list[GitHubProject
         return []
 
 
-async def fetch_hackernews(client: httpx.AsyncClient) -> list[Item]:
+async def fetch_hackernews() -> list[Item]:
     try:
-        resp = await client.get("https://hacker-news.firebaseio.com/v0/topstories.json", timeout=15)
-        ids = resp.json()[:12]
-        async def one(sid: int) -> Item | None:
-            try:
-                r = await client.get(f"https://hacker-news.firebaseio.com/v0/item/{sid}.json", timeout=12)
-                data = r.json() or {}
-                title = data.get("title")
-                if not title:
+        async with _isolated_client(timeout=20) as client:
+            resp = await client.get("https://hacker-news.firebaseio.com/v0/topstories.json")
+            ids = resp.json()[:12]
+
+            async def one(sid: int) -> Item | None:
+                try:
+                    r = await client.get(f"https://hacker-news.firebaseio.com/v0/item/{sid}.json", timeout=12)
+                    data = r.json() or {}
+                    title = data.get("title")
+                    if not title:
+                        return None
+                    return Item(
+                        title=title,
+                        url=data.get("url") or f"https://news.ycombinator.com/item?id={sid}",
+                        source="Hacker News",
+                        published=datetime.fromtimestamp(data.get("time", 0), tz=timezone.utc),
+                        summary=f"Hacker News 首页，{data.get('score', 0)} 分，{data.get('descendants', 0)} 条讨论",
+                        channel="tech",
+                    )
+                except Exception:  # noqa: BLE001
                     return None
-                return Item(
-                    title=title,
-                    url=data.get("url") or f"https://news.ycombinator.com/item?id={sid}",
-                    source="Hacker News",
-                    published=datetime.fromtimestamp(data.get("time", 0), tz=timezone.utc),
-                    summary=f"Hacker News 首页，{data.get('score', 0)} 分，{data.get('descendants', 0)} 条讨论",
-                    channel="tech",
-                )
-            except Exception:
-                return None
-        return [x for x in await asyncio.gather(*[one(i) for i in ids]) if x]
-    except Exception:
+
+            return [x for x in await asyncio.gather(*[one(i) for i in ids]) if x]
+    except Exception:  # noqa: BLE001
         return []
 
 
-async def fetch_x_trends(client: httpx.AsyncClient) -> list[str]:
+async def fetch_x_trends() -> list[str]:
     """X 趋势榜仅作线索，过滤掉体育娱乐类噪声。"""
     trends: list[str] = []
-    for region in ("china", "united-states"):
-        try:
-            resp = await client.get(f"https://trends24.in/{region}/", timeout=18,
-                                    headers={"User-Agent": USER_AGENT})
-            if resp.status_code >= 400:
+    async with _isolated_client(timeout=25) as client:
+        for region in ("china", "united-states"):
+            try:
+                resp = await client.get(f"https://trends24.in/{region}/")
+                if resp.status_code >= 400:
+                    continue
+                soup = BeautifulSoup(resp.text, "html.parser")
+                for anchor in soup.select("ol.trend-card__list a")[:20]:
+                    name = anchor.get_text(" ", strip=True)
+                    if not name or name in trends:
+                        continue
+                    if not any(k in name.lower() for k in X_KEYWORDS):
+                        continue
+                    trends.append(name)
+            except Exception:  # noqa: BLE001
                 continue
-            soup = BeautifulSoup(resp.text, "html.parser")
-            for anchor in soup.select("ol.trend-card__list a")[:20]:
-                name = anchor.get_text(" ", strip=True)
-                if not name or name in trends:
-                    continue
-                if not any(k in name.lower() for k in X_KEYWORDS):
-                    continue
-                trends.append(name)
-        except Exception:
-            continue
     return trends[:10]
 
 
@@ -357,15 +437,28 @@ async def collect() -> RawBundle:
         gn, gn_fail = await fetch_google_news(client, sem)
         rss, rss_fail = await fetch_curated(client, sem)
         gh, hn, x = await asyncio.gather(
-            fetch_github_trending(client),
-            fetch_hackernews(client),
-            fetch_x_trends(client),
+            fetch_github_trending(),
+            fetch_hackernews(),
+            fetch_x_trends(),
         )
+        # 主通道失败过半，说明 Google News 整体不可达（多见于代理节点/规则问题），
+        # 切 Tavily 补位，保证当天简报仍有足够素材，而不是静默变薄。
+        backup: list[Item] = []
+        backup_fail: list[str] = []
+        notes: list[str] = []
+        threshold = max(3, len(GOOGLE_QUERIES) // 2)
+        if len(gn_fail) >= threshold:
+            notes.append(
+                f"Google News 主通道 {len(gn_fail)}/{len(GOOGLE_QUERIES)} 查询失败，已切 Tavily 备用检索"
+            )
+            backup, backup_fail = await fetch_via_tavily(client, sem)
+            notes.append(f"Tavily 备用检索补入 {len(backup)} 条")
     social, social_fail = await search.fetch_social()
     opc_rows = await search.fetch_opc_cases()
 
-    news = dedupe_and_filter(gn + rss + hn)
-    social_items = dedupe_and_filter(_social_items(social), max_age_hours=72)
+    news = dedupe_and_filter(gn + rss + hn + backup)
+    # 社媒热点按周检索（日窗口在这三个平台几乎抓不到东西），保留窗口同步放宽
+    social_items = dedupe_and_filter(_social_items(social), max_age_hours=24 * 8)
     opc_items = dedupe_and_filter([
         Item(title=r["title"], url=normalize_url(r["url"]), source="案例检索",
              published=r.get("published") or datetime.now(timezone.utc),
@@ -377,8 +470,9 @@ async def collect() -> RawBundle:
     items = dedupe_and_filter(news + social_items + opc_items, max_age_hours=24 * 8)
     return RawBundle(
         items=items, github=gh, x_trends=x,
-        youtube=dedupe_and_filter(youtube, max_age_hours=72),
-        failures=gn_fail + rss_fail + social_fail,
+        youtube=dedupe_and_filter(youtube, max_age_hours=24 * 8),
+        failures=gn_fail + rss_fail + social_fail + backup_fail,
+        notes=notes,
     )
 
 

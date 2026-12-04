@@ -168,7 +168,9 @@ async def run_full(date_str: str, existing: list[dict[str, Any]], args: argparse
     else:
         log("[1/6] 采集多源素材…")
         bundle = await fetch.collect()
-        urls = history_urls(existing)
+        # 排除当天旧版本：同一天重跑时不能把自己的上一版当成"已播过"，否则素材会越跑越少
+        prev = [r for r in existing if r["date"] != date_str]
+        urls = history_urls(prev)
         fresh = [i for i in bundle.items if i.url not in urls]
         picked = fetch.assign_ids(fresh, CONFIG.max_candidates + 10)
         candidates = [i for i in picked if i.channel != "youtube"]
@@ -180,12 +182,14 @@ async def run_full(date_str: str, existing: list[dict[str, Any]], args: argparse
             f"失败源 {len(bundle.failures)} 个")
         if bundle.failures:
             log(f"      失败源：{'、'.join(bundle.failures[:6])}")
+        for note in bundle.notes:
+            log(f"      · {note}")
         if len(candidates) < 20:
             log("  ! 候选素材过少，检查网络或 RSS 源可用性")
             return 1
 
         log("[2/6] 大模型生成（两段调用）…")
-        history_prompt, history_texts = build_history(existing)
+        history_prompt, history_texts = build_history(prev)
         brief, usage = llm.generate(date_str, candidates, bundle.github, bundle.x_trends,
                                     youtube, history_prompt, history_texts)
         stats["usage"] = usage
@@ -280,6 +284,35 @@ async def run_incremental(date_str: str, existing: list[dict[str, Any]], args: a
     return 0
 
 
+async def run_rerender(date_str: str, existing: list[dict[str, Any]], args: argparse.Namespace) -> int:
+    """只重跑语音与渲染，不重新采集、不调用模型。
+
+    改播音清洗规则、页面样式或模板后用它，省掉一次模型费用。
+    """
+    rec = next((r for r in existing if r["date"] == date_str), None)
+    if not rec:
+        log(f"  ! 找不到 {date_str} 的已有记录，无法重渲染")
+        return 1
+
+    log(f"===== 重渲染 {date_str}（不调用模型）=====")
+    log("[1/3] 重新生成播音稿并合成语音…")
+    audio_info = await produce_audio(date_str, rec["brief"], args)
+    log(f"      音频 {render.fmt_duration(audio_info['duration'])}，"
+        f"{audio_info['size'] / 1024 / 1024:.1f} MB，播音稿 {audio_info['chars']} 字")
+
+    rec["audio"] = audio_info
+    rec["generated_at"] = datetime.now(CST).replace(microsecond=0).isoformat()
+    write_record(rec)
+
+    log("[2/3] 渲染静态页面与 RSS…")
+    records = render_all()
+
+    log("[3/3] 完成。")
+    log(f"      页面：{DOCS / 'index.html'}")
+    log(f"      期数：{len(records)} 期，保留 {CONFIG.keep_days} 天")
+    return 0
+
+
 async def run(args: argparse.Namespace) -> int:
     today = datetime.now(CST)
     date_str = args.date or today.strftime("%Y-%m-%d")
@@ -297,6 +330,8 @@ async def run(args: argparse.Namespace) -> int:
 
     if args.incremental:
         return await run_incremental(date_str, existing, args)
+    if args.rerender:
+        return await run_rerender(date_str, existing, args)
 
     log(f"===== 每日早间情报简报 {date_str} =====")
     return await run_full(date_str, existing, args)
@@ -310,6 +345,8 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="同日已存在时覆盖")
     parser.add_argument("--skip-if-exists", action="store_true", help="同日已存在时直接退出（定时任务用）")
     parser.add_argument("--no-tts", action="store_true", help="复用已有音频，仅重渲染")
+    parser.add_argument("--rerender", action="store_true",
+                        help="读取已有内容，仅重跑语音与渲染（不采集、不调模型）")
     parser.add_argument("--no-upload", action="store_true", help="不传 Release，音频留本地")
     args = parser.parse_args()
     try:

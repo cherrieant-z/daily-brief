@@ -18,6 +18,10 @@ on:
         type: choice
         options: [full, incremental]
         default: full
+      demo:
+        description: '样例模式：不调模型，用本地样例数据部署一次（验证手机端播放）'
+        type: boolean
+        default: false
       force:
         description: '已存在时强制覆盖'
         type: boolean
@@ -65,16 +69,19 @@ jobs:
           ARGS=""
           MODE="${{ github.event.inputs.mode }}"
           SCHED="${{ github.event.schedule }}"
+          DEMO="${{ github.event.inputs.demo }}"
 
-          if [ "$MODE" = "incremental" ] || [ "$SCHED" = "30 23 * * *" ]; then
+          if [ "$DEMO" = "true" ]; then
+            ARGS="--fixture --force --date 2026-11-30"
+          elif [ "$MODE" = "incremental" ] || [ "$SCHED" = "30 23 * * *" ]; then
             ARGS="--incremental"
           fi
-          if [ -n "${{ github.event.inputs.date }}" ]; then
+          if [ "$DEMO" != "true" ] && [ -n "${{ github.event.inputs.date }}" ]; then
             ARGS="$ARGS --date ${{ github.event.inputs.date }}"
           fi
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
             ARGS="$ARGS --force"
-          elif [ "$ARGS" = "" ]; then
+          elif [ -z "$ARGS" ]; then
             ARGS="--skip-if-exists"
           fi
 

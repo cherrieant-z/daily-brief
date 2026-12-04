@@ -1,0 +1,89 @@
+{
+  "quote": {
+    "text": "把判断力变成流程，才配得上一个人的规模。",
+    "note": "能被流程复用的判断才有复利，否则只是每天重新做一次决定。"
+  },
+  "features": [
+    {
+      "field": "AI",
+      "title": "样例：模型厂商把竞争重心移向推理成本",
+      "dek": "这是一条用于本地链路验证的样例内容，真实生成时会替换为过去 24 小时的事件。",
+      "evolution": [
+        "过去 24 小时，多家模型厂商在同一时间窗口下调推理接口价格，降幅集中在长上下文与批量调用场景。",
+        "部分厂商同步开放了新的批处理队列，允许把非实时任务排队到低谷时段执行，单价进一步下探。",
+        "开发者社区的反应集中在迁移成本：接口兼容性成为选择供应商的首要条件，而不是单次报价。"
+      ],
+      "context": [
+        "推理价格下行的直接后果是应用层的毛利结构被改写。过去因成本被搁置的长文本、多轮代理类产品重新具备可行性。",
+        "更长期的影响在于议价权转移。当模型能力差距收窄，采购方会按单位任务成本而非品牌做决策，供应商的护城河转向工程效率与生态锁定。"
+      ],
+      "sources": [
+        {"title": "OpenAI News", "url": "https://openai.com/news/", "source": "OpenAI"},
+        {"title": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/", "source": "TechCrunch"}
+      ]
+    },
+    {
+      "field": "国际经济",
+      "title": "样例：主要央行维持利率并上调通胀预期",
+      "dek": "样例内容：用于验证页面排版与语音合成链路。",
+      "evolution": [
+        "议息会议维持政策利率不变，声明措辞删除了此前关于就业市场降温的表述。",
+        "季度经济预测上调了未来一年的通胀中枢，同时下调了增长预测，滞胀讨论重新回到市场视野。",
+        "会后两年期国债收益率上行，美元指数短线走强，权益市场对降息时点的定价后移。"
+      ],
+      "context": [
+        "利率长期停留高位会持续压缩高杠杆部门的现金流，商业地产与中小企业的再融资压力最先暴露。",
+        "对跨境经营者而言，汇率波动重新成为定价变量。以美元计价的成本项需要在合同里设置调整条款，而不是按季度被动接受。"
+      ],
+      "sources": [
+        {"title": "Federal Reserve Press Releases", "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm", "source": "Federal Reserve"},
+        {"title": "CNBC Economy", "url": "https://www.cnbc.com/economy/", "source": "CNBC"}
+      ]
+    }
+  ],
+  "macro": {
+    "summary": "样例段落：国内政策端继续以结构性工具为主，公开市场操作保持流动性合理充裕；海外主要经济体维持限制性利率，通胀回落速度慢于预期。两端叠加的结果是，外向型业务的汇率与融资成本同时抬升，内需型业务的竞争转向效率而非规模。",
+    "trends": [
+      {"label": "流动性", "text": "公开市场连续净投放，短端资金利率围绕政策利率波动，实体融资成本小幅下行。"},
+      {"label": "汇率", "text": "美元走强阶段，出口企业结汇意愿上升，进口成本与外币债务负担同步增加。"},
+      {"label": "产业政策", "text": "制造业数字化改造补贴向中小企业倾斜，申报门槛从设备投入转向数据打通。"}
+    ],
+    "briefs": [
+      {"title": "样例：结构性货币政策工具延续", "text": "政策端强调精准投放，重点支持技术改造与绿色项目，新增额度低于市场预期。", "sources": [{"title": "中国人民银行", "url": "http://www.pbc.gov.cn/", "source": "中国人民银行"}]},
+      {"title": "样例：制造业景气指数回升", "text": "新订单分项改善，但从业人员分项仍处收缩区间，复苏呈现结构性特征。", "sources": [{"title": "国家统计局", "url": "https://www.stats.gov.cn/", "source": "国家统计局"}]},
+      {"title": "样例：欧元区通胀黏性仍在", "text": "服务业价格涨幅回落缓慢，市场对年内降息的押注继续降温。", "sources": [{"title": "ECB Press", "url": "https://www.ecb.europa.eu/press/html/index.en.html", "source": "ECB"}]}
+    ]
+  },
+  "opc": {
+    "name": "样例主体：垂直行业文档自动化服务",
+    "one_liner": "一个人运营，为工程投标企业提供标书解析与初稿生成。",
+    "acquisition": "不做投放，靠在行业社群持续输出废标案例复盘，把搜索流量导入私域，再用一次免费诊断换取试用，获客成本接近于零。",
+    "delivery": "交付完全依赖模板库加模型流水线，人工只做终审。单份标书的边际成本主要是模型调用费，规模扩大不需要增加人手。",
+    "monetization": "按份收费加年费会员，年费客户贡献主要收入。定价锚定的是替代一名专职写手的成本，而不是软件订阅价。",
+    "reusable": [
+      "选一个格式高度标准化、错误代价极高的文档品类切入。",
+      "把行业规则沉淀成可检索的模板库，模型只负责填充。",
+      "用免费诊断替代免费试用，把专业判断前置成获客手段。"
+    ],
+    "sources": [{"title": "36氪", "url": "https://36kr.com/", "source": "36氪"}]
+  },
+  "github": [
+    {"repo": "microsoft/markitdown", "url": "https://github.com/microsoft/markitdown", "what": "把 PDF、Office 文档转换为结构化 Markdown，便于送入模型。", "tech": "保留标题层级与表格结构，减少解析损失。", "usecase": "文档类 RAG 与批量内容清洗。"},
+    {"repo": "langgenius/dify", "url": "https://github.com/langgenius/dify", "what": "可视化编排智能体与知识库应用。", "tech": "工作流与 RAG 一体化，支持自托管。", "usecase": "快速搭建行业问答与自动化流程。"}
+  ],
+  "quick": [
+    {"channel": "OPC / 工业互联", "items": [
+      {"text": "样例：某工业软件厂商开放设备数据接口，允许第三方按订阅调用。", "sources": [{"title": "36氪", "url": "https://36kr.com/", "source": "36氪"}]},
+      {"text": "样例：独立开发者用开源工作流承接中小企业报表自动化，按月收费。", "sources": [{"title": "Hacker News", "url": "https://news.ycombinator.com/", "source": "Hacker News"}]}
+    ]},
+    {"channel": "YouTube", "items": [
+      {"text": "样例：多支科技频道围绕本地部署模型做横向评测，播放量集中在前 48 小时。", "sources": [{"title": "YouTube 热门", "url": "https://www.youtube.com/feed/trending", "source": "YouTube"}]}
+    ]},
+    {"channel": "X", "items": [
+      {"text": "样例：开发者围绕接口定价与限流规则展开讨论，暂无可靠报道。", "sources": [{"title": "X 趋势", "url": "https://trends24.in/", "source": "trends24"}]}
+    ]},
+    {"channel": "TikTok", "items": [
+      {"text": "样例：AI 工具类短视频以工作流演示为主，带货转化集中在模板销售。", "sources": [{"title": "TikTok", "url": "https://www.tiktok.com/", "source": "TikTok"}]}
+    ]}
+  ]
+}

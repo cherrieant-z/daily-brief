@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>每日调查简报</title>
+<link>/</link>
+<language>zh-CN</language>
+<description>每日 6:00 自动生成的调查简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览。</description>
+<itunes:author>每日调查简报</itunes:author>
+<itunes:category text="News"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="/icons/icon-512.png"/>
+<image><url>/icons/icon-512.png</url><title>每日调查简报</title><link>/</link></image>
+<item>
+<title>12月4日｜样例：模型厂商把竞争重心移向推理成本</title>
+<link>/</link>
+<guid isPermaLink="false">daily-brief-2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 11:50:25 +0800</pubDate>
+<description>把判断力变成流程，才配得上一个人的规模。｜样例：模型厂商把竞争重心移向推理成本</description>
+<enclosure url="/audio/brief-2026-12-04.mp3" length="2333808" type="audio/mpeg"/>
+<itunes:duration>06:29</itunes:duration>
+</item>
+</channel>
+</rss>

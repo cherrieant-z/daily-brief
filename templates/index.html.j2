@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f4ee">
+<meta name="description" content="{{ date_text }}每日调查简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览。">
+<title>{{ date_text }}｜每日调查简报</title>
+<link rel="manifest" href="{{ base }}manifest.json">
+<link rel="apple-touch-icon" href="{{ base }}icons/icon-192.png">
+<link rel="alternate" type="application/rss+xml" title="每日调查简报" href="{{ base }}feed.xml">
+<link rel="stylesheet" href="{{ base }}style.css">
+</head>
+<body>
+{% macro source_links(list) -%}
+{% if list %}<p class="src">来源：{% for s in list %}<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.title }}</a>{% if not loop.last %}<span class="sep">·</span>{% endif %}{% endfor %}</p>{% endif %}
+{%- endmacro %}
+<div class="wrap">
+
+<header class="masthead">
+  <div class="kicker">DAILY INVESTIGATION BRIEF</div>
+  <h1>{{ date_text }}<span class="weekday">{{ weekday }}</span></h1>
+  <div class="tools">
+    <select id="dateSelect" aria-label="选择历史日期">
+      {% for n in nav %}<option value="{{ n.href }}"{% if n.active %} selected{% endif %}>{{ n.label }}</option>{% endfor %}
+    </select>
+    <a class="rss" href="{{ base }}feed.xml">播客订阅</a>
+  </div>
+</header>
+
+<section class="player" id="player"
+  data-audio="{{ audio_url }}"
+  data-title="{{ brief.features[0].title }}"
+  data-date="{{ rec.date }}"
+  data-duration="{{ rec.audio.duration }}">
+  <div class="player-row">
+    <button id="playBtn" class="play" aria-label="播放">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+    </button>
+    <div class="player-body">
+      <div class="player-title">{{ brief.quote.text }}</div>
+      <div class="player-meta">{{ duration_text }} · {{ rec.audio.chars }} 字 · 云希播讲</div>
+      <input id="seek" class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="播放进度">
+      <div class="time-row"><span id="cur">00:00</span><span id="dur">{{ duration_text }}</span></div>
+    </div>
+  </div>
+  <div class="player-actions">
+    <button class="skip" data-skip="-15" aria-label="后退 15 秒">−15s</button>
+    <button class="skip" data-skip="15" aria-label="前进 15 秒">+15s</button>
+    <div class="speeds" role="group" aria-label="播放速度">
+      <button class="speed" data-rate="0.75">0.75x</button>
+      <button class="speed on" data-rate="1">1.0x</button>
+      <button class="speed" data-rate="1.25">1.25x</button>
+      <button class="speed" data-rate="1.5">1.5x</button>
+      <button class="speed" data-rate="2">2.0x</button>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<section class="block quote-block">
+  <div class="sec-head"><span class="num">01</span><h2>每日励志金句</h2></div>
+  <blockquote>{{ brief.quote.text }}</blockquote>
+  <p class="note">{{ brief.quote.note }}</p>
+</section>
+
+<section class="block">
+  <div class="sec-head"><span class="num">02</span><h2>主打报道</h2></div>
+  {% for feat in brief.features %}
+  <article class="feature">
+    <div class="tag">{{ feat.field }}</div>
+    <h3>{{ feat.title }}</h3>
+    {% if feat.dek %}<p class="dek">{{ feat.dek }}</p>{% endif %}
+    <h4>动态演变</h4>
+    <ul class="evo">
+      {% for line in feat.evolution %}<li>{{ line }}</li>{% endfor %}
+    </ul>
+    <h4>背景与长期影响</h4>
+    <ul class="ctx">
+      {% for line in feat.context %}<li>{{ line }}</li>{% endfor %}
+    </ul>
+    {{ source_links(feat.sources) }}
+  </article>
+  {% endfor %}
+</section>
+
+<section class="block">
+  <div class="sec-head"><span class="num">03</span><h2>宏观大势与权威要闻</h2></div>
+  <p class="lead">{{ brief.macro.summary }}</p>
+  <div class="trends">
+    {% for t in brief.macro.trends %}
+    <div class="trend"><div class="trend-label">{{ t.label }}</div><p>{{ t.text }}</p></div>
+    {% endfor %}
+  </div>
+  <h4>要闻简报</h4>
+  <ol class="briefs">
+    {% for b in brief.macro.briefs %}
+    <li><strong>{{ b.title }}</strong><span>{{ b.text }}</span>{{ source_links(b.sources) }}</li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="block">
+  <div class="sec-head"><span class="num">04</span><h2>一人公司案例拆解</h2></div>
+  <div class="opc">
+    <div class="opc-name">{{ brief.opc.name }}</div>
+    <p class="opc-line">{{ brief.opc.one_liner }}</p>
+    <div class="opc-grid">
+      <div><h5>获客</h5><p>{{ brief.opc.acquisition }}</p></div>
+      <div><h5>交付</h5><p>{{ brief.opc.delivery }}</p></div>
+      <div><h5>变现</h5><p>{{ brief.opc.monetization }}</p></div>
+    </div>
+    <h5 class="reuse-title">可复用经验</h5>
+    <ul class="reuse">{% for r in brief.opc.reusable %}<li>{{ r }}</li>{% endfor %}</ul>
+    {{ source_links(brief.opc.sources) }}
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><span class="num">05</span><h2>GitHub 热点项目</h2></div>
+  <div class="repos">
+    {% for repo in brief.github %}
+    <article class="repo">
+      <a class="repo-name" href="{{ repo.url }}" target="_blank" rel="noopener noreferrer">{{ repo.repo }}</a>
+      <p class="repo-what">{{ repo.what }}</p>
+      <dl>
+        {% if repo.tech %}<dt>技术亮点</dt><dd>{{ repo.tech }}</dd>{% endif %}
+        {% if repo.usecase %}<dt>适用场景</dt><dd>{{ repo.usecase }}</dd>{% endif %}
+      </dl>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="block">
+  <div class="sec-head"><span class="num">06</span><h2>简讯速览</h2></div>
+  {% for group in brief.quick %}
+  <div class="quick-group">
+    <h5>{{ group.channel }}</h5>
+    <ul class="quick">
+      {% for item in group['items'] %}
+      <li>{{ item.text }}{% if item.sources %}<a class="qlink" href="{{ item.sources[0].url }}" target="_blank" rel="noopener noreferrer">原文</a>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>
+
+</main>
+
+<footer>
+  <p>本期生成于 {{ generated_at|human_time }}　·　<a href="{{ base }}feed.xml">RSS / 播客订阅</a>　·　<a href="{{ base }}index.html">最新一期</a></p>
+  <p class="fine">内容由公开信源自动检索并由大模型整理，事实以原文链接为准。</p>
+</footer>
+
+</div>
+<script src="{{ base }}app.js"></script>
+</body>
+</html>

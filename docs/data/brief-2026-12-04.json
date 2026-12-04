@@ -1,435 +1,631 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T14:32:30+08:00",
+  "generated_at": "2026-12-04T14:36:29+08:00",
   "brief": {
     "quote": {
-      "text": "规则写清楚成本边界，比喊增长口号更能筛出真参赛者。",
-      "note": "做活动、做定价、做渠道，先把不可计入的成本写进条款，否则规模越大亏得越隐蔽。"
+      "text": "营收增速是AI泡沫唯一诚实的体检指标，其余都是估值叙事。",
+      "note": "独立经营者判断上游供应商时，看其收入曲线而非融资额，客户预算收缩先于合同取消。"
     },
     "features": [
       {
         "field": "AI",
         "tier": "main",
-        "title": "黄仁勋出席参议院听证，芯片流向与可信度同受质询",
-        "dek": "12月3日，Nvidia CEO 黄仁勋在参议院银行委员会作证约三小时，就芯片走私、与特朗普的关系及一名前 Megaspeed 高管相关私事接受两党质询；特朗普随后表态支持国会展开调查，沃伦称应移交司法部。",
+        "title": "OpenAI 11月年化收入500亿美元 低于内部目标20%",
+        "dek": "12月4日，OpenAI披露11月年化收入约500亿美元，较内部目标低约20%，GPT-6.2未能延续销售高增长。消息触发亚太股市与AI芯片股集体下挫，软银日内一度回撤20%，韩国股市触发熔断机制。",
         "evolution": [
           {
-            "text": "12月3日，黄仁勋在参议院银行委员会出席约三小时听证，这是他相关私事曝光后的首次公开作证。两党参议员围绕对华芯片走私、他与特朗普的关系，以及他与一名前 Megaspeed 高管的私事提出质询。",
+            "text": "12月4日，多家媒体报道OpenAI 11月年化收入约500亿美元，比内部预期少约20%。公司随后公开回应营收增长放缓，未否认缺口数字。此前市场普遍按其融资材料推算的增速定价。",
             "kind": "fact",
             "source_ids": [
-              "s109",
-              "s111"
+              "s090",
+              "s075",
+              "s098"
             ],
             "sources": [
               {
-                "title": "9 big moments from Jensen Huang’s hearing",
-                "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-                "source": "The Verge"
+                "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3JxdGo4elZnSC1rYlNqVDhtZzJxSHRFR3EwVF9LeUtVRUlXM1hlazRidWh1b3hGb0hmQnBVSWRPeDFGWUF4NWtVbHBUUUJpakZxa2hoRV9idFhlZjBidERPQlZJeEUzNTNWZ0FZaVhKbUs2VC1HTE04U3FVZjRJX1IzNnE1UjFO?oc=5",
+                "source": "Sohu"
               },
               {
-                "title": "Congress to Jensen: Seriously?",
-                "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-                "source": "The Verge"
+                "title": "GPT-6.2未能延续销售高增长，OpenAI年化营收被曝增速停滞不及预期",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kRk1hdi12dE5tVkdQbktINHFmX3JNSEFhRGpFT2xEVk1fZWs2aTB4MU8ydjFqT3VCZnVyZnhDYk0wZnRSaXVURWxaRWVycEUyRVZic19FTHNTdlYtWDhZNQ?oc=5",
+                "source": "ThePaper.cn"
+              },
+              {
+                "title": "OpenAI回应营收增长放缓",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGRkX1I0cVRHQVNvVWZzcHJjYldPUkZtTWVXeURRSWxKaFhHbkFMcWV3Umd0MFBsSW1GRERmUTdOc3JSY1BsTndrMkFERVc0UVIzNDljM2pwcEFZYjA3U2pFQjR1ZTZkNGdfWHRIMWdwbXRhdkRuVXhqSFNsekNJeUhvTk5udEd0?oc=5",
+                "source": "Sohu"
               }
-            ],
-            "refs": []
+            ]
           },
           {
-            "text": "黄仁勋在听证中把芯片走私归因于供应链“泄漏”，称若客户转售芯片，Nvidia 无法可靠追踪其最终流向。这一表述把责任部分推向渠道环节，而非公司直接出货管控。",
+            "text": "冲击最先落在股东与供应链。软银作为OpenAI主要投资方，股价回吐此前涨幅并一度下跌10%，盘中最大回撤达20%。Anthropic夜盘跳水2.5%，被明确归因为受OpenAI营收不及预期波及。",
             "kind": "fact",
             "source_ids": [
-              "s118"
+              "s089",
+              "s050",
+              "s119"
             ],
             "sources": [
               {
-                "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-                "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-                "source": "TechCrunch"
+                "title": "OpenAI营收增长不及预期，软银股价回吐涨幅并一度跌10%",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmpSZUFycWxLbnJJR2RkTU1weTVFbU80NXZFWFRYdlRPdmgtaU1lVHdHRXBFVHNVLTM3d3h3MERJOXAtbV81NjlIeHBaanhPRmhvU1hvOXpiRXkya0RMalU1QlBtZ2J1VjBiT3hqb25lbmR4cEtmSTNtU3o3MGtuZzB5WkxFWHVWTjh5OQ?oc=5",
+                "source": "Sohu"
+              },
+              {
+                "title": "营收大幅不及预期，OpenAI“一己之力”干崩全球市场，黑色星期五来了，日韩股市跌麻了、软银集团日内回撤20%，A股创业板重挫4%",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlFreEQtWG52ODFwT3gyODRkZWJ6Z1hLZVJ4Y2NRbmZpRnFhZnNrdGhrRkx0eFpXNFJESGhIUHlqU2hqWlpsZDhWcVhLZGxzNDQ1NjVOeExHMVJkTHAwZ09MdF9aTGRGX1lUYlMzcTJaZmkzQU9QWDBPcEZmc2NMTmhsam8zUVNf?oc=5",
+                "source": "Sohu"
+              },
+              {
+                "title": "Anthropic夜盘跳水跌2.5%，受OpenAI营收不及预期波及",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUW5tNzI3WWFtMVRkZzJWQ3BsTTNFdzlqVXBVWVJvV2UtTDZFR1VUcXBzUmJrTEdnSXZiLXdxX3VIblNTZ3JLYUpTU2l0SXJHTTRORVAxUzhiSmhjUmplZG0ybzNoY2htVnRsSGdwcjBnWnRTNW42RVlGbmN1VEY1bHcxNFJCN1ZKd0c1SQ?oc=5",
+                "source": "Sohu"
               }
-            ],
-            "refs": []
+            ]
           },
           {
-            "text": "12月4日，参议院银行委员会民主党首席成员沃伦表示，将与同僚讨论把黄仁勋移交司法部、评估刑事追诉可能，并称其在国会作证内容不实。",
+            "text": "亚太市场同步转向。韩国股市由涨转跌近5%并触发Sidecar熔断，日韩股市普跌，A股创业板重挫4%，美股期指走低。AI芯片股与内存股成为抛售集中区，黄金、比特币同步跳水。",
             "kind": "fact",
             "source_ids": [
-              "s097"
+              "s048",
+              "s056",
+              "s109",
+              "s033"
             ],
             "sources": [
               {
-                "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-                "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-                "source": "TechCrunch"
+                "title": "韩股剧烈反转，由涨转跌近5%，OpenAI营收不及目标，特朗普对黄仁勋的支持“有所松动”",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDJGSnk0ck5wNXpubFRNMXIycEsxOEdnbE5UQlV4OUp5S29ZREJsbEhMQ3VFQkpBZkNaSVh1ZzRXNlZqbVdYUVIyOEhIanhvZGMwR1B6Y3I5VHEtUTNmc3Q5MWN1WnZJaUg2YWJkSWxyR1Nqb2U4V2NRR0pSV1NKMkhKa0g4MDlrM2pycQ?oc=5",
+                "source": "Sohu"
+              },
+              {
+                "title": "韩股大跌！触发Sidecar，OpenAI 不及预期冲击AI链，大摩看多同时预警寒冬",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUI2OVM2RHlMRDRtT3RlX2V4XzF2YWM2ZmJwOGtCQWFseGFQdWhwVVJ5eDJVTmM2YlZYVENqbnVEaTBBVmNaTlp5UnpjbmNDOGlWemtSbUZGV2RISmxvNHJ1cnRuTG5mVzJTVE9PVlY3RG5xS2hKRG5UdWZwb253Rm5FR1pJSkd0eFNRZw?oc=5",
+                "source": "Sohu"
+              },
+              {
+                "title": "亚太股市、美股期指跳水",
+                "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiWEM2cDlvb1VScGtON3R3cDlmM1FERV9ZRFd5eGNoaDY5T3J2ZTlOZDRDTWZMS0VBT0E4ZUFWcnpBNkM1U3k3MUJBdkFqcVF4ZkZCSVEzYm5LeGVGUTN5bnF4SHMyaTJwSG1TcEZMSTR6LVNwNEJoX25R?oc=5",
+                "source": "中国基金报"
+              },
+              {
+                "title": "【直击亚市】OpenAI突然爆雷！全球股市、黄金、比特币集体跳水",
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVhMa1F0UGktdVFBblg2aWdoMGc1enQ5WHJtaml0RkgzNjJUQU82X21XZUF5SmNRVTU2UjdTbjR3UEF3QXlOLU5QTjlUckxWRWhISGdFYzlJVFluZWtGT0hBN3ZGZVpHQTF2Q2VfWURRTEtYNElsdmJIVXVxbnVzTkxic0Q?oc=5",
+                "source": "FX168财经"
               }
-            ],
-            "refs": []
+            ]
           },
           {
-            "text": "特朗普公开表示支持对 Nvidia 展开“有力、强硬、简明”的调查。黄仁勋此前一直是特朗普政府的关键企业盟友，这一表态改变了公司面对的政治环境。",
+            "text": "同日另有两条反向信息。阿里巴巴向全球科学家开放「百慕大」科研大模型；MiniMax发布M4模型后股价大涨逾35%。资金并未撤离AI，而是在重新分配对具体标的的定价。",
             "kind": "fact",
             "source_ids": [
-              "s105"
+              "s040",
+              "s120"
             ],
             "sources": [
               {
-                "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-                "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-                "source": "TechCrunch"
+                "title": "阿里巴巴向全球科学家开放“百慕大”科研大模型 加码AI科研赛道",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5scTVlRDdTeC1kYWlwVG9MZnRaby04eGRzOU1DaWdSUy1NVWlvdkhMb1pkRmR0YTJBRElVdjFiYkUybUFMV1ZOQ0J2dDdWcV9BU2FiMm5pT2o1Ri1WT1BhWXdEOVZsNUU5bnhB?oc=5",
+                "source": "联合早报"
+              },
+              {
+                "title": "MiniMax shares surge over 35% after launch of new M4 model | Lianhe Zaobao",
+                "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVHJRNDNhTEZ2OThNYlBOa3VtVnkyNVdPTWNxcWVnYmg1a3BBTTNmeTRhSUZZVW9rUTNwVE5HOGFlbEVLbFJERFM3cGFXaFZNTC1STFJWZjRlOW5RZXctVEFCc1hDZUU2R1Jqblg3XzhMZDRpQ1RuSE5YNDBZVWxZdVBEYlJLSk83QTZxREVtOE5pd2hxZXlIcVR3?oc=5",
+                "source": "联合早报"
               }
-            ],
-            "refs": []
+            ]
           }
         ],
         "context": [
           {
-            "text": "对使用 Nvidia 算力做产品的中小团队，风险不在芯片本身，而在供货节奏与合规审查的不确定性。采购合同中的交付条款、替代供应商预案，需要在下一轮续约前重新评估。",
+            "text": "这次缺口的性质不是需求消失，而是增速定价被修正。过去两年AI基础设施投资以OpenAI的增速曲线为锚，一旦该锚点下移20%，上游算力采购、数据中心债券与芯片订单的回收周期都要重算。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": [],
-            "refs": []
+            "sources": []
           },
           {
-            "text": "据一项估算，标普500中约每10美元市值有4美元直接押在 AI 基建上。黄仁勋个人可信度受质疑，会通过估值渠道传导至整条算力产业链，而非仅影响 Nvidia 一家。",
+            "text": "对独立经营者，直接风险在依赖单一模型供应商的产品结构。若上游收紧免费额度、上调API价格或延缓模型迭代，成本与体验会同时受压。建议本周核对自身API支出占比与备用模型清单。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "可核实的连锁反应已出现：Anthropic数据中心合作方TeraWulf拟发债50亿美元建设肯塔基州设施，融资动作在抛售日继续推进，说明算力资本开支尚未刹车。",
             "kind": "fact",
             "source_ids": [
-              "s096"
+              "s103"
             ],
             "sources": [
               {
-                "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-                "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-                "source": "MarketWatch"
+                "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+                "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+                "source": "Financial Times"
               }
-            ],
-            "refs": []
+            ]
           },
           {
-            "text": "同日，被密切跟踪的 GPU 租赁价格保持稳定，尚未出现转向信号。算力现货价格是判断这轮 AI 资本开支是否见顶的最直接指标，后续需逐周对照租赁报价与云厂商订单。",
-            "kind": "fact",
-            "source_ids": [
-              "s117"
-            ],
-            "sources": [
-              {
-                "title": "The most important indicator in AI hasn’t turned red yet",
-                "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-                "source": "TechCrunch"
-              }
-            ],
-            "refs": []
-          },
-          {
-            "text": "听证把芯片出口管制从行政执行层面推到国会公开审查层面。若调查推进，对华销售路径、客户尽调义务与披露要求都可能收紧，依赖跨境算力转售的中间商首当其冲。",
+            "text": "后续观察三个节点：OpenAI下一轮融资的估值条款、12月非农数据对风险偏好的二次冲击、以及大摩在维持看多的同时发出的行业寒冬预警是否被更多机构跟进。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": [],
-            "refs": []
+            "sources": []
           }
         ],
         "downgrade_note": "",
         "source_ids": [
-          "s096",
-          "s097",
-          "s105",
+          "s033",
+          "s040",
+          "s048",
+          "s050",
+          "s056",
+          "s075",
+          "s089",
+          "s090",
+          "s098",
+          "s103",
           "s109",
-          "s111",
-          "s117",
-          "s118"
+          "s119",
+          "s120"
         ],
         "sources": [
           {
-            "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-            "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-            "source": "MarketWatch"
+            "title": "【直击亚市】OpenAI突然爆雷！全球股市、黄金、比特币集体跳水",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVhMa1F0UGktdVFBblg2aWdoMGc1enQ5WHJtaml0RkgzNjJUQU82X21XZUF5SmNRVTU2UjdTbjR3UEF3QXlOLU5QTjlUckxWRWhISGdFYzlJVFluZWtGT0hBN3ZGZVpHQTF2Q2VfWURRTEtYNElsdmJIVXVxbnVzTkxic0Q?oc=5",
+            "source": "FX168财经"
           },
           {
-            "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-            "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-            "source": "TechCrunch"
+            "title": "阿里巴巴向全球科学家开放“百慕大”科研大模型 加码AI科研赛道",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5scTVlRDdTeC1kYWlwVG9MZnRaby04eGRzOU1DaWdSUy1NVWlvdkhMb1pkRmR0YTJBRElVdjFiYkUybUFMV1ZOQ0J2dDdWcV9BU2FiMm5pT2o1Ri1WT1BhWXdEOVZsNUU5bnhB?oc=5",
+            "source": "联合早报"
           },
           {
-            "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-            "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-            "source": "TechCrunch"
+            "title": "韩股剧烈反转，由涨转跌近5%，OpenAI营收不及目标，特朗普对黄仁勋的支持“有所松动”",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDJGSnk0ck5wNXpubFRNMXIycEsxOEdnbE5UQlV4OUp5S29ZREJsbEhMQ3VFQkpBZkNaSVh1ZzRXNlZqbVdYUVIyOEhIanhvZGMwR1B6Y3I5VHEtUTNmc3Q5MWN1WnZJaUg2YWJkSWxyR1Nqb2U4V2NRR0pSV1NKMkhKa0g4MDlrM2pycQ?oc=5",
+            "source": "Sohu"
           },
           {
-            "title": "9 big moments from Jensen Huang’s hearing",
-            "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-            "source": "The Verge"
+            "title": "营收大幅不及预期，OpenAI“一己之力”干崩全球市场，黑色星期五来了，日韩股市跌麻了、软银集团日内回撤20%，A股创业板重挫4%",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlFreEQtWG52ODFwT3gyODRkZWJ6Z1hLZVJ4Y2NRbmZpRnFhZnNrdGhrRkx0eFpXNFJESGhIUHlqU2hqWlpsZDhWcVhLZGxzNDQ1NjVOeExHMVJkTHAwZ09MdF9aTGRGX1lUYlMzcTJaZmkzQU9QWDBPcEZmc2NMTmhsam8zUVNf?oc=5",
+            "source": "Sohu"
           },
           {
-            "title": "Congress to Jensen: Seriously?",
-            "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-            "source": "The Verge"
+            "title": "韩股大跌！触发Sidecar，OpenAI 不及预期冲击AI链，大摩看多同时预警寒冬",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUI2OVM2RHlMRDRtT3RlX2V4XzF2YWM2ZmJwOGtCQWFseGFQdWhwVVJ5eDJVTmM2YlZYVENqbnVEaTBBVmNaTlp5UnpjbmNDOGlWemtSbUZGV2RISmxvNHJ1cnRuTG5mVzJTVE9PVlY3RG5xS2hKRG5UdWZwb253Rm5FR1pJSkd0eFNRZw?oc=5",
+            "source": "Sohu"
           },
           {
-            "title": "The most important indicator in AI hasn’t turned red yet",
-            "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-            "source": "TechCrunch"
+            "title": "GPT-6.2未能延续销售高增长，OpenAI年化营收被曝增速停滞不及预期",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kRk1hdi12dE5tVkdQbktINHFmX3JNSEFhRGpFT2xEVk1fZWs2aTB4MU8ydjFqT3VCZnVyZnhDYk0wZnRSaXVURWxaRWVycEUyRVZic19FTHNTdlYtWDhZNQ?oc=5",
+            "source": "ThePaper.cn"
           },
           {
-            "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-            "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-            "source": "TechCrunch"
+            "title": "OpenAI营收增长不及预期，软银股价回吐涨幅并一度跌10%",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmpSZUFycWxLbnJJR2RkTU1weTVFbU80NXZFWFRYdlRPdmgtaU1lVHdHRXBFVHNVLTM3d3h3MERJOXAtbV81NjlIeHBaanhPRmhvU1hvOXpiRXkya0RMalU1QlBtZ2J1VjBiT3hqb25lbmR4cEtmSTNtU3o3MGtuZzB5WkxFWHVWTjh5OQ?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3JxdGo4elZnSC1rYlNqVDhtZzJxSHRFR3EwVF9LeUtVRUlXM1hlazRidWh1b3hGb0hmQnBVSWRPeDFGWUF4NWtVbHBUUUJpakZxa2hoRV9idFhlZjBidERPQlZJeEUzNTNWZ0FZaVhKbUs2VC1HTE04U3FVZjRJX1IzNnE1UjFO?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "OpenAI回应营收增长放缓",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGRkX1I0cVRHQVNvVWZzcHJjYldPUkZtTWVXeURRSWxKaFhHbkFMcWV3Umd0MFBsSW1GRERmUTdOc3JSY1BsTndrMkFERVc0UVIzNDljM2pwcEFZYjA3U2pFQjR1ZTZkNGdfWHRIMWdwbXRhdkRuVXhqSFNsekNJeUhvTk5udEd0?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+            "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "亚太股市、美股期指跳水",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiWEM2cDlvb1VScGtON3R3cDlmM1FERV9ZRFd5eGNoaDY5T3J2ZTlOZDRDTWZMS0VBT0E4ZUFWcnpBNkM1U3k3MUJBdkFqcVF4ZkZCSVEzYm5LeGVGUTN5bnF4SHMyaTJwSG1TcEZMSTR6LVNwNEJoX25R?oc=5",
+            "source": "中国基金报"
+          },
+          {
+            "title": "Anthropic夜盘跳水跌2.5%，受OpenAI营收不及预期波及",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUW5tNzI3WWFtMVRkZzJWQ3BsTTNFdzlqVXBVWVJvV2UtTDZFR1VUcXBzUmJrTEdnSXZiLXdxX3VIblNTZ3JLYUpTU2l0SXJHTTRORVAxUzhiSmhjUmplZG0ybzNoY2htVnRsSGdwcjBnWnRTNW42RVlGbmN1VEY1bHcxNFJCN1ZKd0c1SQ?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "MiniMax shares surge over 35% after launch of new M4 model | Lianhe Zaobao",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVHJRNDNhTEZ2OThNYlBOa3VtVnkyNVdPTWNxcWVnYmg1a3BBTTNmeTRhSUZZVW9rUTNwVE5HOGFlbEVLbFJERFM3cGFXaFZNTC1STFJWZjRlOW5RZXctVEFCc1hDZUU2R1Jqblg3XzhMZDRpQ1RuSE5YNDBZVWxZdVBEYlJLSk83QTZxREVtOE5pd2hxZXlIcVR3?oc=5",
+            "source": "联合早报"
           }
         ]
       },
       {
         "field": "国际经济",
         "tier": "main",
-        "title": "印度央行意外加息50个基点，通胀压力延续至2027年中",
-        "dek": "12月4日，印度央行加息50个基点，幅度超出市场预期。10月印度零售通胀达6.09%，多位经济学家预计该水平将维持到2027年中，加息是对通胀风险的前置反应。",
+        "title": "印度央行意外加息50个基点 回购利率升至6%",
+        "dek": "12月4日，印度央行将关键回购利率上调50个基点至6%，幅度超出市场预期。10月印度零售通胀达6.09%，货币政策委员会6名成员中5人投赞成票。行长称通胀压力已促使多个经济体同步收紧。",
         "evolution": [
           {
-            "text": "12月4日，印度央行宣布加息50个基点，幅度高于市场预期。央行给出的直接理由是通胀风险上升，而非增长过热。",
+            "text": "12月4日，印度央行宣布上调关键回购利率50个基点至6%，加息幅度高于市场预期。货币政策委员会6名成员中有5人投票支持该决定，构成明显多数。",
             "kind": "fact",
             "source_ids": [
-              "s085"
+              "s080",
+              "s074",
+              "s082"
             ],
             "sources": [
               {
-                "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-                "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-                "source": "CNBC"
-              }
-            ],
-            "refs": []
-          },
-          {
-            "text": "印度10月零售通胀为6.09%。多名经济学家预计，该读数将在这一水平附近维持到2027年中，意味着本轮紧缩不会是一次性动作。",
-            "kind": "fact",
-            "source_ids": [
-              "s085"
-            ],
-            "sources": [
-              {
-                "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-                "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-                "source": "CNBC"
-              }
-            ],
-            "refs": []
-          },
-          {
-            "text": "同日，摩根大通发布2027年展望，预计美国核心PCE季度环比年化增速将由明年一季度的3.2%降至四季度的2.5%，并判断美联储将在明年3月完成本轮加息后维持利率不变。",
-            "kind": "fact",
-            "source_ids": [
-              "s046",
-              "s048"
-            ],
-            "sources": [
-              {
-                "title": "海外研选 | 摩根大通2027年展望：AI超级周期延续 货币紧缩成最大风险|加息|央行|美联储|新兴市场|美元汇率_网易订阅",
-                "url": "https://www.163.com/dy/article/LD8K9DTP05198CJN.html",
-                "source": "163.com"
+                "title": "印度央行意外加息50个基点，基准回购利率升至6%",
+                "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblk5NUdvNFFIUkJ0SXVXczZxdWo5ZDJlZ2FtR3BLU2NQajJkZlFPY3AtNVpobm5OTXdIQkhfOTE1bXg1bFc1Q2hiSjZyZ1dCLUVQTnFmYmdublFFZmNLdHZSamd2dzZvRkF4VmZSdHQ0bThZcVY3Nll4dGl0cGNTUnJCUi0wN0x6QjN4WW5hbkpjd3I1S1QyTkFlMklXMktLb25nTDJR?oc=5",
+                "source": "富途牛牛"
               },
               {
-                "title": "海外研选 | 摩根大通2027年展望：AI超级周期延续 货币紧缩成最大风险|联邦基金利率|全球经济|美联储|加息|通胀_新浪新闻",
-                "url": "https://k.sina.com.cn/article_2868676035_aafc85c3020020aj9.html",
-                "source": "k.sina.com.cn"
+                "title": "印度央行行长：货币政策委员会6名成员中有5人投票支持回购利率决定。",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCcUZnR0ZObnU3dThybk5GSFpobHBOWkdZWEl3c3BoRjRJRUV6bTU3MEdZNVVIQlBFUTRUdkJjeXVuS01FMm5MRHltYw?oc=5",
+                "source": "新浪网"
+              },
+              {
+                "title": "印度央行行长：货币政策委员会上调关键回购利率。",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aREtrckFfQWtEY2tqQlRhNEljLXVuVFNJdkZmcVlaMTVfcDRfSUY1emlXb1F1RzBoSkF2dTFUamlqT0ZBSkFmUTRIbw?oc=5",
+                "source": "新浪网"
               }
-            ],
-            "refs": []
+            ]
           },
           {
-            "text": "摩根大通同时预计，欧洲央行将在今年12月和明年3月各加息一次，英国央行在明年2月和4月加息，日本央行在今年12月至明年10月间再加息四次。该行对美联储与日本央行的判断比当前市场定价更鹰派。",
+            "text": "触发因素是通胀读数。印度10月零售通胀达到6.09%，突破6%阈值，多名经济学家预计该水平将维持至2027年年中。央行行长表态称，通胀压力及上升的通胀风险已促使多个经济体收紧货币政策。",
             "kind": "fact",
             "source_ids": [
-              "s048"
+              "s038",
+              "s059",
+              "s083"
             ],
             "sources": [
               {
-                "title": "海外研选 | 摩根大通2027年展望：AI超级周期延续 货币紧缩成最大风险|联邦基金利率|全球经济|美联储|加息|通胀_新浪新闻",
-                "url": "https://k.sina.com.cn/article_2868676035_aafc85c3020020aj9.html",
-                "source": "k.sina.com.cn"
+                "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+                "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+                "source": "CNBC"
+              },
+              {
+                "title": "印度通胀突破6%阈值！央行一次性加息50个基点超预期",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jU2ZuQ293OGNlbUxsaXhheFRBNF9DLTRMdEE3VTdHdG9hOXRfRDhfMTFDa3dKZXVlNmtSN2gzdGo2QWptWTFqYg?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "印度央行行长：通胀压力及不断上升的通胀风险已促使多个经济体收紧货币政策。",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWNHV2bXdBbG02akFjaWZfRDBQUVVUVkNYZzQzbW1UR3IxME5NY0xoS1JfUGpuWFJkUjhNTmRhOHhWV0NQTWU3bFBuRQ?oc=5",
+                "source": "新浪网"
               }
+            ]
+          },
+          {
+            "text": "同日中国央行开展8000亿元买断式逆回购，加量续作3000亿元；市场解读为短期大幅降息必要性降低。两家央行方向相反，但都指向同一件事：通胀与流动性管理重新压过增长刺激。",
+            "kind": "fact",
+            "source_ids": [
+              "s128",
+              "s034"
             ],
-            "refs": []
+            "sources": [
+              {
+                "title": "央行今日开展8000亿元买断式逆回购，加量续作3000亿元｜快讯",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVluUF9Xdzd5dDBZNC1uRGlzeG16S1BpMHJhV0VkMGtYWDI4R0FyaUFNY19BZC0xZ1FHZklCTHh0YkZSa2IxLXFXRHBWZDFqYlhnM3FYdkMwMHNmNW9HMkYycE5hX1IwbmFpSjBkNEtQX2RMLXZMZXN3Xzl6U0JIR1JuejU1dnB3?oc=5",
+                "source": "Sohu"
+              },
+              {
+                "title": "央行，大手笔！专家：短期内大幅降息必要性降低",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHl2cUJ3VkVEZk1DTFhJbHdfazZYM1QwNzZ1UXdtSXMwdWNTLWpVWXE1bnNZcm9tenIzRjU1YWhCb00xVXFwX3ZjcGszZFNSbjVSeUs5djN0RHVNc3V0VkgtRzRoeUFQbU9ZZUN4SmdXTm9paC1uemJPc3RDakVKamNpenlxM01IRV9FSw?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          },
+          {
+            "text": "美元与贵金属同步异动。黄金跌破3700美元关口，机构看空美元明年走势、给出欧元兑美元年末1.17的预测；美银下调2027年金价预测，认为黄金重返5000美元不会很快。",
+            "kind": "fact",
+            "source_ids": [
+              "s079",
+              "s039",
+              "s047"
+            ],
+            "sources": [
+              {
+                "title": "黄金跌破3700美元关口 美联储加息预期与中东避险美元施压",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyczZQSVFXX1M3WTdqVG82WkYtRVNHRjNWempRWmdKckFYYklFWFBGWFBvcDdmZmhNMHRreklZMHFGdFowa0Y4M3FxZHZsOVp0aU9XUmdORVJPOENQS1R5dmVnbEw?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "机构看空美元明年走势，欧元兑美元明年末看向1.17",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lanZwT2RGb2RILTk4QzZYd200cVEycW16WXlNeF9Pbk9SQi1sWThlekpsSzJoUmh0c0p0MnNyWDZjbUoxM3JNWFUzOXk1REt1MDVSNHJ4ZUlZQVE?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "黄金重返5000美元没那么快？美银下调2027年金价预测，白银前景更谨慎",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG5iMDgzcTF0cFBTSG9uLTRqYzJnOVFZVkdXSUtXTFluQXV3ajZZS1JUV2pHcVFrVHJYUzNxeDVPRkhSQXpvYUJrZFFNLURKYlNYVVRZZXIwQWxTbnJQTG8zVmVLQVdkYXV6MEpIVVBXX09vZmVPWFVtRm9ublR2M2JadE5QN2h3?oc=5",
+                "source": "Sohu"
+              }
+            ]
           }
         ],
         "context": [
           {
-            "text": "印度是少数在增长未明显失速时仍选择大幅加息的经济体，说明其政策优先级已从稳增长转向压通胀。对以印度为制造或外包基地的经营者，本地融资成本与用工成本将同步上行。",
+            "text": "印度是少数在增长尚可时主动加息的经济体，其逻辑是防止通胀预期固化。对以印度为制造或外包基地的经营主体，融资成本与本地用工成本将同步上行，报价合同中的调价条款需要提前写入。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": [],
-            "refs": []
+            "sources": []
           },
           {
-            "text": "华尔街大行预计明年美债回暖，10年期收益率下行，但同时判断多数银行要到2028年才预测降息，货币紧缩结束本身即可缓解美债压力。",
+            "text": "全球利率不再同向。印度收紧、中国加量投放、美联储下周加息预期升温，三股力量并存意味着汇率波动将取代利率水平成为跨境经营的主要成本项。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "可核实的关联事实：美国两进口商就关税提起集体诉讼，追讨310亿美元税款；此前10%关税已被判违法。贸易成本的法律不确定性正在上升，与货币政策收紧叠加。",
             "kind": "fact",
             "source_ids": [
-              "s045"
+              "s112",
+              "s077"
             ],
             "sources": [
               {
-                "title": "华尔街大行看好明年美债回暖 预测10Y收益率将下行 提供者 智通财经",
-                "url": "https://cn.investing.com/news/stock-market-news/article-3699425",
-                "source": "cn.investing.com"
-              }
-            ],
-            "refs": []
-          },
-          {
-            "text": "多家机构预计中短久期美债将跑赢长久期品种，高盛建议做多收益率曲线五年期部分，瑞银建议押注五年期利率相对30年期下行。这反映市场对期限溢价的判断仍偏谨慎。",
-            "kind": "fact",
-            "source_ids": [
-              "s045"
-            ],
-            "sources": [
+                "title": "美国两进口商提集体诉讼追讨310亿美元“非法税款”",
+                "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBETmE0b2xhUXBxTkdrQUFiZDVIOFNZWExpU3YzOE8yUXRreGVHVWFWUlpBNk1pRnNSSXY1b1RTTEI3QjgzWWR5ekZjVVcwSG5rM1c4WWxIZzlPQUF2d1l2cURILWJlc1hBS3AtOWotbl9UUUU?oc=5",
+                "source": "www.hkcna.hk"
+              },
               {
-                "title": "华尔街大行看好明年美债回暖 预测10Y收益率将下行 提供者 智通财经",
-                "url": "https://cn.investing.com/news/stock-market-news/article-3699425",
-                "source": "cn.investing.com"
+                "title": "川普征10%关税被判违法美国进口商诉求退款",
+                "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81N2YwblFhNHliOXpzUEdXR1lRUDNFVzgwdTFlRmRoaE9lLThvdENnODl1U2tTdnRtM0xOMmxkeXctZGR3T0hlRUM2dTU3aW1i?oc=5",
+                "source": "VanPeople"
               }
-            ],
-            "refs": []
+            ]
           },
           {
-            "text": "全球主要央行同步偏紧，意味着依赖低成本美元或本币融资扩张的业务，明年现金流模型需要按更高利率重算。定价与账期比增速更值得优先调整。",
+            "text": "后续看两点：印度通胀能否在2027年中前回落至目标区间，以及美联储下周决议是否落地加息。若两者同时确认紧缩，跨境收款与库存周转的现金流压力会在明年一季度集中显现。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": [],
-            "refs": []
+            "sources": []
           }
         ],
         "downgrade_note": "",
         "source_ids": [
-          "s045",
-          "s046",
-          "s048",
-          "s085"
+          "s034",
+          "s038",
+          "s039",
+          "s047",
+          "s059",
+          "s074",
+          "s077",
+          "s079",
+          "s080",
+          "s082",
+          "s083",
+          "s112",
+          "s128"
         ],
         "sources": [
           {
-            "title": "华尔街大行看好明年美债回暖 预测10Y收益率将下行 提供者 智通财经",
-            "url": "https://cn.investing.com/news/stock-market-news/article-3699425",
-            "source": "cn.investing.com"
-          },
-          {
-            "title": "海外研选 | 摩根大通2027年展望：AI超级周期延续 货币紧缩成最大风险|加息|央行|美联储|新兴市场|美元汇率_网易订阅",
-            "url": "https://www.163.com/dy/article/LD8K9DTP05198CJN.html",
-            "source": "163.com"
-          },
-          {
-            "title": "海外研选 | 摩根大通2027年展望：AI超级周期延续 货币紧缩成最大风险|联邦基金利率|全球经济|美联储|加息|通胀_新浪新闻",
-            "url": "https://k.sina.com.cn/article_2868676035_aafc85c3020020aj9.html",
-            "source": "k.sina.com.cn"
+            "title": "央行，大手笔！专家：短期内大幅降息必要性降低",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHl2cUJ3VkVEZk1DTFhJbHdfazZYM1QwNzZ1UXdtSXMwdWNTLWpVWXE1bnNZcm9tenIzRjU1YWhCb00xVXFwX3ZjcGszZFNSbjVSeUs5djN0RHVNc3V0VkgtRzRoeUFQbU9ZZUN4SmdXTm9paC1uemJPc3RDakVKamNpenlxM01IRV9FSw?oc=5",
+            "source": "Sohu"
           },
           {
             "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
             "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
             "source": "CNBC"
+          },
+          {
+            "title": "机构看空美元明年走势，欧元兑美元明年末看向1.17",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lanZwT2RGb2RILTk4QzZYd200cVEycW16WXlNeF9Pbk9SQi1sWThlekpsSzJoUmh0c0p0MnNyWDZjbUoxM3JNWFUzOXk1REt1MDVSNHJ4ZUlZQVE?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "黄金重返5000美元没那么快？美银下调2027年金价预测，白银前景更谨慎",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG5iMDgzcTF0cFBTSG9uLTRqYzJnOVFZVkdXSUtXTFluQXV3ajZZS1JUV2pHcVFrVHJYUzNxeDVPRkhSQXpvYUJrZFFNLURKYlNYVVRZZXIwQWxTbnJQTG8zVmVLQVdkYXV6MEpIVVBXX09vZmVPWFVtRm9ublR2M2JadE5QN2h3?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "印度通胀突破6%阈值！央行一次性加息50个基点超预期",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jU2ZuQ293OGNlbUxsaXhheFRBNF9DLTRMdEE3VTdHdG9hOXRfRDhfMTFDa3dKZXVlNmtSN2gzdGo2QWptWTFqYg?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "印度央行行长：货币政策委员会6名成员中有5人投票支持回购利率决定。",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCcUZnR0ZObnU3dThybk5GSFpobHBOWkdZWEl3c3BoRjRJRUV6bTU3MEdZNVVIQlBFUTRUdkJjeXVuS01FMm5MRHltYw?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "川普征10%关税被判违法美国进口商诉求退款",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81N2YwblFhNHliOXpzUEdXR1lRUDNFVzgwdTFlRmRoaE9lLThvdENnODl1U2tTdnRtM0xOMmxkeXctZGR3T0hlRUM2dTU3aW1i?oc=5",
+            "source": "VanPeople"
+          },
+          {
+            "title": "黄金跌破3700美元关口 美联储加息预期与中东避险美元施压",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyczZQSVFXX1M3WTdqVG82WkYtRVNHRjNWempRWmdKckFYYklFWFBGWFBvcDdmZmhNMHRreklZMHFGdFowa0Y4M3FxZHZsOVp0aU9XUmdORVJPOENQS1R5dmVnbEw?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "印度央行意外加息50个基点，基准回购利率升至6%",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblk5NUdvNFFIUkJ0SXVXczZxdWo5ZDJlZ2FtR3BLU2NQajJkZlFPY3AtNVpobm5OTXdIQkhfOTE1bXg1bFc1Q2hiSjZyZ1dCLUVQTnFmYmdublFFZmNLdHZSamd2dzZvRkF4VmZSdHQ0bThZcVY3Nll4dGl0cGNTUnJCUi0wN0x6QjN4WW5hbkpjd3I1S1QyTkFlMklXMktLb25nTDJR?oc=5",
+            "source": "富途牛牛"
+          },
+          {
+            "title": "印度央行行长：货币政策委员会上调关键回购利率。",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aREtrckFfQWtEY2tqQlRhNEljLXVuVFNJdkZmcVlaMTVfcDRfSUY1emlXb1F1RzBoSkF2dTFUamlqT0ZBSkFmUTRIbw?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "印度央行行长：通胀压力及不断上升的通胀风险已促使多个经济体收紧货币政策。",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWNHV2bXdBbG02akFjaWZfRDBQUVVUVkNYZzQzbW1UR3IxME5NY0xoS1JfUGpuWFJkUjhNTmRhOHhWV0NQTWU3bFBuRQ?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "美国两进口商提集体诉讼追讨310亿美元“非法税款”",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBETmE0b2xhUXBxTkdrQUFiZDVIOFNZWExpU3YzOE8yUXRreGVHVWFWUlpBNk1pRnNSSXY1b1RTTEI3QjgzWWR5ekZjVVcwSG5rM1c4WWxIZzlPQUF2d1l2cURILWJlc1hBS3AtOWotbl9UUUU?oc=5",
+            "source": "www.hkcna.hk"
+          },
+          {
+            "title": "央行今日开展8000亿元买断式逆回购，加量续作3000亿元｜快讯",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVluUF9Xdzd5dDBZNC1uRGlzeG16S1BpMHJhV0VkMGtYWDI4R0FyaUFNY19BZC0xZ1FHZklCTHh0YkZSa2IxLXFXRHBWZDFqYlhnM3FYdkMwMHNmNW9HMkYycE5hX1IwbmFpSjBkNEtQX2RMLXZMZXN3Xzl6U0JIR1JuejU1dnB3?oc=5",
+            "source": "Sohu"
           }
         ]
       }
     ],
     "_usage": {
-      "prompt_tokens": 27329,
-      "completion_tokens": 2926
+      "prompt_tokens": 20374,
+      "completion_tokens": 2902
     },
     "_attempts": {
       "part_a": 1,
       "part_b": 1
     },
     "macro": {
-      "summary": "美联储12月加息概率升至91.9%，核心PCE同比3.1%，10年期美债收益率突破5%，全球资本回流美元资产，新兴市场承压。国内9月制造业PMI回升至50.1%，非制造业与综合PMI重回扩张区间，财政政策更积极、货币适度宽松。工信部12月4日公布2026年国家先进制造业集群名单，上海人工智能集群等16个集群入选。AI服务从免费试用转向按量结算，词元经济雏形显现，中小开发者可按需采购算力，无需自建集群。",
+      "summary": "OpenAI 11月年化营收500亿美元，比内部目标低20%，GPT-6.2未能延续销售高增长，全球风险资产同步重估：韩国股市触发熔断与Sidecar，软银日内回撤20%，A股创业板重挫4%，黄金跌破3700美元。国内央行当日开展8000亿元买断式逆回购，加量续作3000亿元，并表态完善人工智能企业融资支持体系。印度央行加息50个基点至6%，超出市场预期，全球货币政策转向收紧。",
       "trends": [
         {
-          "label": "美元抽水",
-          "text": "12月加息预期91.9%推高短端美债收益率，美元资产回报优势放大，新兴市场资本回流美国，外币负债型中小企业融资成本上行。"
+          "label": "AI估值重定价",
+          "text": "OpenAI年化营收500亿美元、缺口20%，直接压缩算力采购预期，软银、Anthropic夜盘与AI芯片股同步下跌，传导路径为营收缺口→资本开支下修→上游硬件订单延迟。"
         },
         {
-          "label": "算力按量",
-          "text": "词元经济推动算力从租赁转向按量结算，中小开发者无需自建集群，边际成本随调用量线性变化，现金流可预测性提高。"
+          "label": "流动性加量对冲",
+          "text": "央行12月4日以8000亿元买断式逆回购加量续作3000亿元，跨月资金面获支撑；在外部加息预期升温下，国内操作偏向数量工具而非价格工具。"
         },
         {
-          "label": "集群落地",
-          "text": "16个国家级集群入选，AI训练推理与行业大模型向集群集中，配套算力与网络订单向入选区域倾斜，非集群地区服务商议价空间收窄。"
+          "label": "全球紧缩回摆",
+          "text": "印度央行加息50个基点至6%，通胀6.09%；瑞银预计美联储年内加息两次，非农强劲叠加鹰派表态，美元资产与新兴市场汇率承压，日元走弱促使日美准备联合干预。"
         }
       ],
       "briefs": [
         {
-          "title": "美联储12月加息概率91.9%",
-          "text": "核心PCE升至3.1%，市场对12月加息定价达91.9%，两名委员坚持加息，多数委员10月曾暂停以顾虑金融稳定副作用。",
+          "title": "OpenAI 11月年化营收500亿美元",
+          "text": "OpenAI 11月年化收入约500亿美元，比内部目标低20%，GPT-6.2未延续销售高增长；公司已就营收放缓作出回应。",
           "source_ids": [
-            "s047"
+            "s090",
+            "s075",
+            "s098"
           ],
           "sources": [
             {
-              "title": "核心PCE升至3．1％，美联储12月加息概率飙至91．9％ - 重点解读 - BT财经",
-              "url": "https://businesstimescn.com/articles/634510.html",
-              "source": "businesstimescn.com"
+              "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3JxdGo4elZnSC1rYlNqVDhtZzJxSHRFR3EwVF9LeUtVRUlXM1hlazRidWh1b3hGb0hmQnBVSWRPeDFGWUF4NWtVbHBUUUJpakZxa2hoRV9idFhlZjBidERPQlZJeEUzNTNWZ0FZaVhKbUs2VC1HTE04U3FVZjRJX1IzNnE1UjFO?oc=5",
+              "source": "Sohu"
+            },
+            {
+              "title": "GPT-6.2未能延续销售高增长，OpenAI年化营收被曝增速停滞不及预期",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kRk1hdi12dE5tVkdQbktINHFmX3JNSEFhRGpFT2xEVk1fZWs2aTB4MU8ydjFqT3VCZnVyZnhDYk0wZnRSaXVURWxaRWVycEUyRVZic19FTHNTdlYtWDhZNQ?oc=5",
+              "source": "ThePaper.cn"
+            },
+            {
+              "title": "OpenAI回应营收增长放缓",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGRkX1I0cVRHQVNvVWZzcHJjYldPUkZtTWVXeURRSWxKaFhHbkFMcWV3Umd0MFBsSW1GRERmUTdOc3JSY1BsTndrMkFERVc0UVIzNDljM2pwcEFZYjA3U2pFQjR1ZTZkNGdfWHRIMWdwbXRhdkRuVXhqSFNsekNJeUhvTk5udEd0?oc=5",
+              "source": "Sohu"
             }
           ]
         },
         {
-          "title": "工信部公布16个国家级集群",
-          "text": "12月4日工信部公布2026年国家先进制造业集群名单，上海人工智能集群等16个集群入选，聚焦训练推理与行业大模型。",
+          "title": "韩股触发熔断与Sidecar",
+          "text": "受OpenAI营收不及预期冲击，韩国股市由涨转跌近5%，触发Sidecar，软银集团日内回撤20%，Anthropic夜盘跌2.5%。",
           "source_ids": [
-            "s030"
+            "s048",
+            "s056",
+            "s119"
           ],
           "sources": [
             {
-              "title": "16个国家级集群公布：通信设备与数字产业迎来哪些布局变量 - 微博",
-              "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405372368217571403?domain=local",
-              "source": "weibo.com"
+              "title": "韩股剧烈反转，由涨转跌近5%，OpenAI营收不及目标，特朗普对黄仁勋的支持“有所松动”",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDJGSnk0ck5wNXpubFRNMXIycEsxOEdnbE5UQlV4OUp5S29ZREJsbEhMQ3VFQkpBZkNaSVh1ZzRXNlZqbVdYUVIyOEhIanhvZGMwR1B6Y3I5VHEtUTNmc3Q5MWN1WnZJaUg2YWJkSWxyR1Nqb2U4V2NRR0pSV1NKMkhKa0g4MDlrM2pycQ?oc=5",
+              "source": "Sohu"
+            },
+            {
+              "title": "韩股大跌！触发Sidecar，OpenAI 不及预期冲击AI链，大摩看多同时预警寒冬",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUI2OVM2RHlMRDRtT3RlX2V4XzF2YWM2ZmJwOGtCQWFseGFQdWhwVVJ5eDJVTmM2YlZYVENqbnVEaTBBVmNaTlp5UnpjbmNDOGlWemtSbUZGV2RISmxvNHJ1cnRuTG5mVzJTVE9PVlY3RG5xS2hKRG5UdWZwb253Rm5FR1pJSkd0eFNRZw?oc=5",
+              "source": "Sohu"
+            },
+            {
+              "title": "Anthropic夜盘跳水跌2.5%，受OpenAI营收不及预期波及",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUW5tNzI3WWFtMVRkZzJWQ3BsTTNFdzlqVXBVWVJvV2UtTDZFR1VUcXBzUmJrTEdnSXZiLXdxX3VIblNTZ3JLYUpTU2l0SXJHTTRORVAxUzhiSmhjUmplZG0ybzNoY2htVnRsSGdwcjBnWnRTNW42RVlGbmN1VEY1bHcxNFJCN1ZKd0c1SQ?oc=5",
+              "source": "Sohu"
             }
           ]
         },
         {
-          "title": "国内9月PMI重回扩张区间",
-          "text": "9月制造业PMI为50.1%，环比升0.3个百分点，非制造业商务活动指数与综合PMI产出指数均回到扩张区间，装备与高技术制造业位于扩张区间。",
+          "title": "央行8000亿元买断式逆回购",
+          "text": "央行12月4日开展8000亿元买断式逆回购，加量续作3000亿元；专家称短期内大幅降息必要性降低。",
           "source_ids": [
-            "s049"
+            "s128",
+            "s034"
           ],
           "sources": [
             {
-              "title": "基金详情页 - 易方达基金管理有限公司",
-              "url": "https://www.efunds.com.cn/Mobile/fund/021893.shtml",
-              "source": "efunds.com.cn"
+              "title": "央行今日开展8000亿元买断式逆回购，加量续作3000亿元｜快讯",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVluUF9Xdzd5dDBZNC1uRGlzeG16S1BpMHJhV0VkMGtYWDI4R0FyaUFNY19BZC0xZ1FHZklCTHh0YkZSa2IxLXFXRHBWZDFqYlhnM3FYdkMwMHNmNW9HMkYycE5hX1IwbmFpSjBkNEtQX2RMLXZMZXN3Xzl6U0JIR1JuejU1dnB3?oc=5",
+              "source": "Sohu"
+            },
+            {
+              "title": "央行，大手笔！专家：短期内大幅降息必要性降低",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHl2cUJ3VkVEZk1DTFhJbHdfazZYM1QwNzZ1UXdtSXMwdWNTLWpVWXE1bnNZcm9tenIzRjU1YWhCb00xVXFwX3ZjcGszZFNSbjVSeUs5djN0RHVNc3V0VkgtRzRoeUFQbU9ZZUN4SmdXTm9paC1uemJPc3RDakVKamNpenlxM01IRV9FSw?oc=5",
+              "source": "Sohu"
             }
           ]
         },
         {
-          "title": "摩根大通预计美联储明年3月完成加息",
-          "text": "摩根大通预计美联储明年3月结束本轮加息后维持利率不变，美国核心PCE季度环比年化增速由一季度3.2%降至四季度2.5%。",
+          "title": "印度央行加息50个基点",
+          "text": "印度央行将回购利率上调50个基点至6%，6名货币政策委员会成员中5人支持；10月零售通胀达6.09%。",
           "source_ids": [
-            "s046"
+            "s080",
+            "s074",
+            "s038"
           ],
           "sources": [
             {
-              "title": "海外研选 | 摩根大通2027年展望：AI超级周期延续 货币紧缩成最大风险|加息|央行|美联储|新兴市场|美元汇率_网易订阅",
-              "url": "https://www.163.com/dy/article/LD8K9DTP05198CJN.html",
-              "source": "163.com"
-            }
-          ]
-        },
-        {
-          "title": "新华社：AI服务转向按量结算",
-          "text": "新华社经济随笔指出，AI服务从免费试用走向按量结算，词元经济雏形渐显，多地词元工厂形成上游算力、中游服务、下游应用链条。",
-          "source_ids": [
-            "s035"
-          ],
-          "sources": [
+              "title": "印度央行意外加息50个基点，基准回购利率升至6%",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblk5NUdvNFFIUkJ0SXVXczZxdWo5ZDJlZ2FtR3BLU2NQajJkZlFPY3AtNVpobm5OTXdIQkhfOTE1bXg1bFc1Q2hiSjZyZ1dCLUVQTnFmYmdublFFZmNLdHZSamd2dzZvRkF4VmZSdHQ0bThZcVY3Nll4dGl0cGNTUnJCUi0wN0x6QjN4WW5hbkpjd3I1S1QyTkFlMklXMktLb25nTDJR?oc=5",
+              "source": "富途牛牛"
+            },
             {
-              "title": "新华社经济随笔：“小词元”丈量发展大空间-新华网",
-              "url": "http://www.xinhuanet.com/fortune/20261203/82692acdf94f4618910099cdce7fbbac/c.html",
-              "source": "xinhuanet.com"
-            }
-          ]
-        },
-        {
-          "title": "印度央行意外加息50个基点",
-          "text": "印度央行加息50个基点，幅度超预期，10月零售通胀达6.09%，多名经济学家预计该水平将持续至2027年中。",
-          "source_ids": [
-            "s085"
-          ],
-          "sources": [
+              "title": "印度央行行长：货币政策委员会6名成员中有5人投票支持回购利率决定。",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCcUZnR0ZObnU3dThybk5GSFpobHBOWkdZWEl3c3BoRjRJRUV6bTU3MEdZNVVIQlBFUTRUdkJjeXVuS01FMm5MRHltYw?oc=5",
+              "source": "新浪网"
+            },
             {
               "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
               "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
               "source": "CNBC"
+            }
+          ]
+        },
+        {
+          "title": "央行支持AI企业融资",
+          "text": "央行表态进一步完善人工智能企业融资支持体系，并就人工智能在金融领域应用作出说明。",
+          "source_ids": [
+            "s125",
+            "s088"
+          ],
+          "sources": [
+            {
+              "title": "央行：进一步完善人工智能企业融资支持体系",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaDFUZkRYQ1RlckpZV2hNcUpnSFRIRjl0SWlrMWR5anllMWFsenZGdFpYTFhwOExJNE1YZVpaZ3RYSE9tMDhaeGY1eGY1VjJfdmYxdmUyQWd1TEZYdlA1RjVTVmE3RjJWU1ZOeHVaRjBwTFNJa2VVcVRRejJhdW1EekpR?oc=5",
+              "source": "新浪网"
+            },
+            {
+              "title": "人工智能如何在金融领域应用？央行表态了",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjRqcTRmSnhlU2RIaHV6ei1lZHdYckRIMFExYUhyWUtmNlRvcFZZZlRKeFFFZUs0Vmh6T0hWeXlCSXZ2RjFsdWtCXzY3d3p0dUdpN3FzTW9JVGN3NkQ5ZnNFdDNGRVJoTHF5dVY3VzQtU3FXbXJ3RFVqR1lxaFBJS0RxODJ0U191SHBVS3hoUjU?oc=5",
+              "source": "新浪网"
+            }
+          ]
+        },
+        {
+          "title": "阿里开放科研大模型",
+          "text": "阿里巴巴向全球科学家开放“百慕大”科研大模型，加码AI科研赛道。",
+          "source_ids": [
+            "s040",
+            "s049"
+          ],
+          "sources": [
+            {
+              "title": "阿里巴巴向全球科学家开放“百慕大”科研大模型 加码AI科研赛道",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5scTVlRDdTeC1kYWlwVG9MZnRaby04eGRzOU1DaWdSUy1NVWlvdkhMb1pkRmR0YTJBRElVdjFiYkUybUFMV1ZOQ0J2dDdWcV9BU2FiMm5pT2o1Ri1WT1BhWXdEOVZsNUU5bnhB?oc=5",
+              "source": "联合早报"
+            },
+            {
+              "title": "阿里巴巴向全球科学家开放科研大模型服务",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0cFVpeHMtM1VXUzlibHp5RDIxS0FNck5QR1hzRVNXU2R6aWM1Zmw1dG9kcGhVdmp5VEdXWHRsbmhIQ3h1X0xVb0RzZUpSbTRSY0NVVUlSOWVqSkQyMDdNc19MSjN1bUZ0NTc4cHl4eEVpVnlxT3JmdGZ4SXF3dw?oc=5",
+              "source": "国际科技创新中心"
             }
           ]
         }
@@ -437,14 +633,14 @@
     },
     "opc": {
       "name": "Postiz",
-      "one_liner": "开源社交媒体排期工具，面向团队与AI智能体调度多平台发布。",
-      "acquisition": "以开源仓库分发获客，代码公开可自部署，降低试用门槛；创始人称日常主要精力放在触达而非产品本身，11月8日在X上回应增长来源。到6月使用重心转向AI智能体调用，即由Agent自动排期发布，形成新的自然传播入口。素材未披露获客成本与转化率。",
-      "delivery": "开源模式交付，用户自行部署或使用托管服务，团队规模未披露；产品迭代依赖社区反馈与创始人维护，边际交付成本随托管用户增长而增加，自部署用户不占用其服务器。",
-      "monetization": "创始人称MRR已突破40万美元，按订阅制向托管用户收费，开源版本免费；收入量级来自Indie Hackers页面11月17日数据，客单价与付费转化率素材未披露。",
+      "one_liner": "开源社交媒体排期工具，支持AI代理调用",
+      "acquisition": "以开源分发获取用户，代码公开带来自然流量与开发者口碑；创始人称日常主要精力放在“reach”而非产品know-how，即分发与触达。11月8日他在X上回应日常安排问题。素材未披露获客成本与转化率。",
+      "delivery": "开源代码库由社区贡献与自托管部署分担交付压力；6月起产品转向“agentic use”，即由AI代理调用排期能力，降低人工运营环节。素材未披露团队人数。",
+      "monetization": "创始人称MRR已突破40万美元，按订阅制收费，开源版免费、托管版付费；素材未披露具体档位定价与客单价。",
       "reusable": [
-        "把核心代码开源，用可自部署版本换取试用与传播，付费点放在托管与运维。",
-        "把产品接口开放给AI智能体调用，让Agent成为新的分发渠道而非仅服务人类用户。",
-        "创始人把时间投在触达渠道而非功能堆叠，增长瓶颈先查渠道再查产品。"
+        "把核心代码开源，用仓库与文档承接获客，减少投放预算",
+        "把产品改造成可被AI代理调用的接口，抢占agentic使用场景",
+        "创始人把时间投在分发与触达，而非继续堆功能"
       ],
       "source_ids": [
         "s006"
@@ -461,23 +657,23 @@
       {
         "repo": "elementalsouls/Claude-BugHunter",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "what": "面向漏洞挖掘与外部红队工作的Claude Code技能包，含85个技能、16个斜杠命令。",
-        "tech": "以技能包形式挂载到Claude Code，复用其工具调用与命令解析，不另建运行时。",
-        "usecase": "安全团队做外部红队与漏洞复现。"
-      },
-      {
-        "repo": "firecrawl/firecrawl",
-        "url": "https://github.com/firecrawl/firecrawl",
-        "what": "为智能体提供网页抓取与知识接入的基础设施，把网页内容转为可用数据。",
-        "tech": "TypeScript实现，面向Agent的抓取与解析管线，输出结构化内容。",
-        "usecase": "给自建智能体接入实时网页知识。"
+        "what": "面向漏洞挖掘与外部红队工作的Claude Code技能包，含85个技能、16个斜杠命令",
+        "tech": "以技能包与命令组合封装红队流程，依赖已披露仓库语料",
+        "usecase": "安全团队做外部红队与漏洞排查"
       },
       {
         "repo": "jingyaogong/minimind",
         "url": "https://github.com/jingyaogong/minimind",
-        "what": "两小时从零训练64M参数大模型的教学与复现项目。",
-        "tech": "Python实现，压缩训练流程与算力需求，单机可完成全流程。",
-        "usecase": "个人开发者学习大模型训练全链路。"
+        "what": "从零训练64M参数大模型的教学项目",
+        "tech": "两小时内完成训练，压低算力与数据门槛",
+        "usecase": "个人开发者理解大模型训练全流程"
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "what": "为AI代理提供网页抓取与知识接入的基础设施",
+        "tech": "TypeScript实现，将网页转为代理可用的结构化知识",
+        "usecase": "给代理补充实时网页数据"
       }
     ],
     "quick": [
@@ -485,80 +681,41 @@
         "channel": "OPC / 工业互联",
         "items": [
           {
-            "text": "Postiz创始人称该开源社媒排期工具MRR已突破40万美元，使用重心在6月转向AI智能体调用。",
+            "text": "南沙搭建创业服务平台，赋能OPC新业态。",
             "source_ids": [
-              "s006"
+              "s084"
             ],
             "sources": [
               {
-                "title": "An open-source social media scheduler has passed $400K MRR, its founder says - Indie Hackers",
-                "url": "https://www.indiehackers.com/post/numbers/an-open-source-social-media-scheduler-has-passed-400k-mrr-its-founder-says-oP6Ojv6lcrtLTEBWbl9h",
-                "source": "案例检索"
+                "title": "南沙搭建创业服务平台，赋能OPC新业态",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVQ0QWVyNDh3RlJGQy1DMWJKek4zaWozUVhsRkJoWnNBMzhvM3RFV3Y3TGt1eUxHbHRHUzBXMUZOd2FFcGdUMElnZHB2emdmZVVrTERBdUJhblh3VVJSNS1jUFNidko3UTdxMEFjU2hxUFFTbU1jTEppd3VhWXEyRko0SWZkbTFwU3ItaA?oc=5",
+                "source": "Sohu"
               }
             ]
           },
           {
-            "text": "Adithyan Ilangovan辞职后先做产品失败，转而做技术赋能服务，月收入达1.45万美元。",
+            "text": "欣旺达机器人电池首秀，切入具身智能电池环节。",
             "source_ids": [
-              "s008"
+              "s086"
             ],
             "sources": [
               {
-                "title": "Quitting his job with no plan and hitting $14.5k MRR with a hybrid agency - Indie Hackers",
-                "url": "https://indiehackers.com/post/services/quitting-his-job-with-no-plan-and-hitting-14-5k-mrr-with-a-hybrid-agency-UUli0CBF6udTPE8aANJu",
-                "source": "案例检索"
+                "title": "欣旺达机器人电池首秀，抢滩具身智能「心脏」",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmajE3VHBxREhCVi1kSmtFZF9BbVpySmhuOGw3dnI5anN1SDc5TGxUVHlXaTNHcjA5YWtvZ0t4NkF4YmQ1aGJpeEVDNGk?oc=5",
+                "source": "爱范儿"
               }
             ]
           },
           {
-            "text": "有创始人借Lovable与Claude在无开发团队情况下建产品，经AppSumo上线后月销售达1.2万美元。",
+            "text": "四川省发布数字产业集群方案，重点培育具身智能等67个细分赛道。",
             "source_ids": [
-              "s009"
+              "s121"
             ],
             "sources": [
               {
-                "title": "Reaching $12k in monthly sales by building with AI and launching on AppSumo - Indie Hackers",
-                "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn",
-                "source": "案例检索"
-              }
-            ]
-          },
-          {
-            "text": "12月3日南京电信第五届产业数字化推进大会举行，发布政务AI数字员工“宁小TA”。",
-            "source_ids": [
-              "s031"
-            ],
-            "sources": [
-              {
-                "title": "AI启新程！南京电信第五届产业数字化推进大会开启数实融合新图景_搜狐网",
-                "url": "https://m.sohu.com/a/1110243015_121426544?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-                "source": "m.sohu.com"
-              }
-            ]
-          },
-          {
-            "text": "中国电信称过去一年AI驱动网络攻击超1.5亿次，平均42秒可对生产环境大模型发起一次成功攻击。",
-            "source_ids": [
-              "s032"
-            ],
-            "sources": [
-              {
-                "title": "南京电信第五届产业数字化推进大会开启数实融合新图景|南京市|5G|大模型|中国电信|Agent_新浪新闻",
-                "url": "https://k.sina.com.cn/article_5952915720_162d249080670588qx.html",
-                "source": "k.sina.com.cn"
-              }
-            ]
-          },
-          {
-            "text": "江苏致网科技发布“致启·Agentic Cloud智能体云平台”，统一接入GPU、NPU、CPU异构算力。",
-            "source_ids": [
-              "s061"
-            ],
-            "sources": [
-              {
-                "title": "人工智能加速落地背后：概念演示退场，能跑通业务的产品上场|中国互联网协会|北京市|Agent|智能体|模型_新浪新闻",
-                "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703ynv3.html",
-                "source": "k.sina.com.cn"
+                "title": "四川省推进数字产业集群高质量发展实施方案：聚焦智能设备、新型软件、产业互联网、数字基础设施等10个集群产业领域，重点培育具身智能等67个细分赛道– 智慧城市行业分析",
+                "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQcXdMbzZ2UEZURzJGcUtXY3F1MU1IOU1STXo0THZYVmdQWGQ5TTYtUTlpemZOczZpR3FOU2RMRHJmOVprUE5zZ01OendYT3lhblRacnh3NjZ6T3ZINEFtTE9GYWl2QUpmcUJDRzZkck8zeEUzVTBkMW54czlldEstemVNelpyWHdVQ3VSbGI2QWl3cVFDcXpmejJLQ0ZUdUtmZEhDbklDMlZGLVB0eHFWek1GZmI3M1FhRWN5N0tRWkVfTzdacjduSjhTYzBpOXZUV21SWENYbUxTT2FDcWpyazNMd3pVYmd0d1RVNHFXazh4dlJETU4yRk43WXRGWFNhZFljUzRiaVJBM1ZCZV92c19GVTdnYVpPTk9mYWRRWjBhd0lodFpKZVpzZHNScUs2U0h2bHdZc0JqR2xtMVp3ZHRjeFFLUTJSUUIyRmI4azNYZw?oc=5",
+                "source": "智慧城市行业分析"
               }
             ]
           }
@@ -567,14 +724,28 @@
       },
       {
         "channel": "YouTube",
-        "items": [],
-        "empty_note": "今日无可核实热点"
+        "items": [
+          {
+            "text": "YouTube以4.15亿美元拿下奥斯卡五年全球转播权，年均费用低于迪士尼。",
+            "source_ids": [
+              "s052"
+            ],
+            "sources": [
+              {
+                "title": "YouTube以4.15亿美元拿下奥斯卡五年全球转播权，年均费用远低于迪士尼",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkJZRmdudTRNYlhTX3JYNGRQNHBjM2dPNGE4blp6YW55dlpKeXcydHRYaFVjb2tvMkQzV0hwajh2OGp3bkVUdm1UMWg0eExieW13TDZJT2MtV0R3akczQTIzU1B4em1qU0pMdldPaXY1bHRPTkhUcUZWaFRuTjZHMzhXRmlzOHRYNTNFVw?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
       },
       {
         "channel": "X",
         "items": [
           {
-            "text": "用户John Savage称Sber的708B模型GigaChat 4以MIT许可开源，上下文窗口为100万token。",
+            "text": "Sber的708B模型GigaChat 4以MIT许可开源，上下文窗口为100万token。",
             "source_ids": [
               "s025"
             ],
@@ -585,28 +756,27 @@
                 "source": "X"
               }
             ]
+          },
+          {
+            "text": "月之暗面发布面向开发者的免费开源模型，对标Anthropic。",
+            "source_ids": [
+              "s027"
+            ],
+            "sources": [
+              {
+                "title": "Sahil Wagave on X: \"kimi (moonshot) has launched free open source model for developers that directly rivals with Anthrop…\"",
+                "url": "https://x.com/sahilwagave/status/2126141010891915403",
+                "source": "X"
+              }
+            ]
           }
         ],
         "empty_note": ""
       },
       {
         "channel": "TikTok",
-        "items": [
-          {
-            "text": "TikTok创作者账号称#tiktokgrowthchallenge最高可赚3万美元，并推荐用TikTok Studio分析观看时长。",
-            "source_ids": [
-              "s020"
-            ],
-            "sources": [
-              {
-                "title": "TikTok - Make Your Day",
-                "url": "https://www.tiktok.com/@tiktokcreators/video/7714092244986318094",
-                "source": "TikTok"
-              }
-            ]
-          }
-        ],
-        "empty_note": ""
+        "items": [],
+        "empty_note": "今日无可核实热点"
       }
     ],
     "_overlap": 0.0,
@@ -614,56 +784,31 @@
     "tier_note": ""
   },
   "audio": {
-    "url": "audio/brief-2026-12-04.mp3",
-    "duration": 778.9,
-    "size": 4673376,
-    "chars": 3889
+    "url": "https://github.com/cherrieant-z/daily-brief/releases/download/audio/brief-2026-12-04.mp3",
+    "duration": 727.5,
+    "size": 4364928,
+    "chars": 3639
   },
   "stats": {
-    "candidates": 114,
+    "candidates": 120,
     "by_channel": {
       "opc": 18,
       "tiktok": 10,
-      "x": 5,
-      "industry": 8,
-      "econ": 24,
-      "macro": 7,
+      "x": 7,
       "ai": 34,
-      "tech": 8
+      "econ": 24,
+      "industry": 10,
+      "macro": 13,
+      "tech": 4
     },
     "github": 15,
     "x_trends": 0,
-    "youtube": 6,
-    "failures": [
-      "GoogleNews:人工智能 大模型 when:1d",
-      "GoogleNews:OpenAI when:1d",
-      "GoogleNews:英伟达 算力 when:1d",
-      "GoogleNews:AI model launch when:1d",
-      "GoogleNews:美联储 when:1d",
-      "GoogleNews:通胀 利率 when:1d",
-      "GoogleNews:关税 贸易 when:1d",
-      "GoogleNews:Federal Reserve inflation when:1d",
-      "GoogleNews:央行 货币政策 when:1d",
-      "GoogleNews:中国经济 数据 when:1d",
-      "GoogleNews:财政 政策 会议 when:1d",
-      "GoogleNews:一人公司 when:1d",
-      "GoogleNews:独立开发者 when:1d",
-      "GoogleNews:solo founder business when:1d",
-      "GoogleNews:工业互联网 when:1d",
-      "GoogleNews:智能制造 when:1d",
-      "GoogleNews:YouTube when:1d",
-      "GoogleNews:YouTube 科技 when:1d",
-      "GoogleNews:X 平台 马斯克 when:1d",
-      "GoogleNews:推特 热议 when:1d",
-      "GoogleNews:TikTok 热门 when:1d",
-      "GoogleNews:TikTok 电商 when:1d",
-      "RSS:Hugging Face",
-      "RSS:Financial Times"
-    ],
+    "youtube": 55,
+    "failures": [],
     "dropped_seen": 0,
     "usage": {
-      "prompt_tokens": 27329,
-      "completion_tokens": 2926
+      "prompt_tokens": 20374,
+      "completion_tokens": 2902
     },
     "attempts": {
       "part_a": 1,

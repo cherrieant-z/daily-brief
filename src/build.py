@@ -1,5 +1,11 @@
 # -*- coding: utf-8 -*-
-"""总编排：采集 → 去重 → 生成 → 渲染 → 合成 → 打包。"""
+"""总编排：采集 → 去重 → 两段生成 → 渲染 → 合成 → 发布。
+
+三种运行模式：
+- 默认（06:00 / 06:40）：完整生成六模块；
+- --incremental（07:30）：只重写宏观模块，补国内晨间要闻，其余保持不变；
+- --fixture：用本地样例数据跑通渲染与语音链路，不花钱。
+"""
 from __future__ import annotations
 
 import argparse
@@ -10,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from . import fetch, llm, render, tts
+from . import fetch, llm, publish, render, tts
 from .config import ARCHIVE, AUDIO, CONFIG, DATA, DOCS, ROOT
 
 CST = timezone(timedelta(hours=8))
@@ -21,51 +27,19 @@ def log(message: str) -> None:
     print(message, flush=True)
 
 
+# ---------------------------------------------------------------- 记录读写
+
 def load_records() -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
     for path in DATA.glob("brief-*.json"):
         try:
-            records.append(json.loads(path.read_text(encoding="utf-8")))
+            rec = json.loads(path.read_text(encoding="utf-8"))
+            rec["brief"] = render.upgrade_brief(rec["brief"])
+            records.append(rec)
         except Exception as exc:  # noqa: BLE001
             log(f"  ! 跳过损坏的记录 {path.name}: {exc}")
     records.sort(key=lambda r: r["date"], reverse=True)
     return records
-
-
-def build_history(records: list[dict[str, Any]], days: int = 14) -> str:
-    lines: list[str] = []
-    for rec in records[:days]:
-        brief = rec["brief"]
-        titles = "；".join(f["title"] for f in brief["features"])
-        repos = "、".join(g["repo"] for g in brief["github"])
-        lines.append(f"- {rec['date']}：{titles}；案例：{brief['opc']['name']}；GitHub：{repos}")
-    return "\n".join(lines)
-
-
-def history_keys(records: list[dict[str, Any]], days: int = 14) -> tuple[set[str], set[str]]:
-    urls: set[str] = set()
-    keys: set[str] = set()
-    for rec in records[:days]:
-        brief = rec["brief"]
-        for feat in brief["features"]:
-            urls.update(s["url"] for s in feat.get("sources", []))
-            keys.add(fetch.title_key(feat["title"]))
-        for group in brief["quick"]:
-            for entry in group["items"]:
-                urls.update(s["url"] for s in entry.get("sources", []))
-        urls.update(s["url"] for s in brief["opc"].get("sources", []))
-    return urls, keys
-
-
-def filter_history(items: list[fetch.Item], urls: set[str], keys: set[str]) -> list[fetch.Item]:
-    kept = []
-    for item in items:
-        if item.url in urls:
-            continue
-        if fetch.title_key(item.title) in keys:
-            continue
-        kept.append(item)
-    return kept
 
 
 def write_record(record: dict[str, Any]) -> Path:
@@ -73,6 +47,50 @@ def write_record(record: dict[str, Any]) -> Path:
     path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
     return path
 
+
+# ---------------------------------------------------------------- 历史叙述
+
+def build_history(records: list[dict[str, Any]], days: int = 14) -> tuple[str, list[str]]:
+    """返回（提示词用的已播叙述，用于重复检测的原文）。"""
+    records = [r for r in records if not r.get("sample")]
+    lines: list[str] = []
+    texts: list[str] = []
+    for rec in records[:days]:
+        brief = rec["brief"]
+        for feat in brief["features"]:
+            narration = "".join(render.bullet_text(b) for b in feat["evolution"] + feat["context"])
+            lines.append(f"- {rec['date']}｜{feat['field']}｜{feat['title']}｜已播：{narration[:130]}")
+            texts.append(feat["title"] + narration)
+        opc = brief["opc"]
+        lines.append(f"- {rec['date']}｜案例｜{opc['name']}｜{opc.get('one_liner', '')[:60]}")
+        texts.append(f"{opc['name']}{opc.get('one_liner', '')}")
+        repos = "、".join(g["repo"] for g in brief.get("github") or [])
+        if repos:
+            lines.append(f"- {rec['date']}｜GitHub｜{repos}")
+        titles = "；".join(b["title"] for b in brief["macro"].get("briefs") or [])
+        if titles:
+            lines.append(f"- {rec['date']}｜宏观要闻｜{titles[:160]}")
+            texts.append(titles)
+    return "\n".join(lines), texts
+
+
+def history_urls(records: list[dict[str, Any]], days: int = 14) -> set[str]:
+    """只排除"同一篇文章"，不排除"同一事件"——事件允许跟进，叙述才需要去重。"""
+    urls: set[str] = set()
+    for rec in [r for r in records if not r.get("sample")][:days]:
+        brief = rec["brief"]
+        for feat in brief["features"]:
+            urls.update(s["url"] for s in feat.get("sources", []))
+        for b in brief["macro"].get("briefs") or []:
+            urls.update(s["url"] for s in b.get("sources", []))
+        for group in brief["quick"]:
+            for entry in group["items"]:
+                urls.update(s["url"] for s in entry.get("sources", []))
+        urls.update(s["url"] for s in brief["opc"].get("sources", []))
+    return urls
+
+
+# ---------------------------------------------------------------- 清理
 
 def prune(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     cutoff = (datetime.now(CST) - timedelta(days=CONFIG.keep_days)).date()
@@ -96,97 +114,118 @@ def clean_orphan_audio(records: list[dict[str, Any]]) -> None:
             log(f"  清理无引用音频 {mp3.name}")
 
 
-async def run(args: argparse.Namespace) -> int:
-    today = datetime.now(CST)
-    date_str = args.date or today.strftime("%Y-%m-%d")
-    datetime.fromisoformat(date_str)
+# ---------------------------------------------------------------- 音频
 
-    DATA.mkdir(parents=True, exist_ok=True)
-    AUDIO.mkdir(parents=True, exist_ok=True)
-
-    existing = load_records()
-    if not args.force and any(r["date"] == date_str for r in existing):
-        if args.skip_if_exists:
-            log(f"今日（{date_str}）已生成，跳过。")
-            return 0
-        log(f"  ! {date_str} 已存在，使用 --force 可覆盖")
-
-    log(f"===== 每日调查简报 {date_str} =====")
-
-    if args.fixture:
-        if not FIXTURE.exists():
-            log(f"缺少样例文件 {FIXTURE}")
-            return 1
-        brief = json.loads(FIXTURE.read_text(encoding="utf-8"))
-        stats = {"mode": "fixture", "candidates": 0}
-        log("[1/6] 样例模式，跳过采集与大模型")
-    else:
-        log("[1/6] 采集多源素材…")
-        bundle = await fetch.collect()
-        all_items = fetch.dedupe_and_filter(bundle.items + bundle.youtube)
-        urls, keys = history_keys(existing)
-        all_items = filter_history(all_items, urls, keys)
-        picked = fetch.assign_ids(all_items, CONFIG.max_candidates + 8)
-        candidates = [i for i in picked if i.channel != "youtube"]
-        youtube = [i for i in picked if i.channel == "youtube"]
-        stats = fetch.summarize_bundle(bundle, candidates)
-        log(f"      候选 {len(candidates)} 条，GitHub {len(bundle.github)} 个，"
-            f"X 趋势 {len(bundle.x_trends)} 条，失败源 {len(bundle.failures)} 个")
-        if len(candidates) < 20:
-            log("  ! 候选素材过少，检查网络或 RSS 源可用性")
-            return 1
-
-        log("[2/6] 大模型生成六模块…")
-        brief, usage = llm.generate(date_str, candidates, bundle.github, bundle.x_trends,
-                                    youtube, build_history(existing))
-        stats["usage"] = usage
-        stats["attempts"] = brief.get("_attempts")
-        if brief.get("_forbidden_hits"):
-            log(f"      已剔除口头禅：{'、'.join(brief['_forbidden_hits'])}")
-
-    brief["date"] = date_str
-
-    log("[3/6] 生成播音稿并合成语音…")
+async def produce_audio(date_str: str, brief: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]:
     tts_text = render.build_tts_text({"date": date_str, "brief": brief})
     audio_path = AUDIO / f"brief-{date_str}.mp3"
+    AUDIO.mkdir(parents=True, exist_ok=True)
+
     if args.no_tts and audio_path.exists():
         from mutagen.mp3 import MP3
         audio = MP3(audio_path)
-        audio_info = {"duration": round(float(audio.info.length), 1),
-                      "size": audio_path.stat().st_size, "chars": len(tts_text)}
+        info = {"duration": round(float(audio.info.length), 1),
+                "size": audio_path.stat().st_size, "chars": len(tts_text)}
         log("      --no-tts：复用已有音频")
     else:
-        audio_info = await tts.synthesize(tts_text, audio_path, CONFIG.voice, CONFIG.rate)
-    log(f"      音频 {render.fmt_duration(audio_info['duration'])}，"
-        f"{audio_info['size'] / 1024 / 1024:.1f} MB，播音稿 {audio_info['chars']} 字")
+        info = await tts.synthesize(tts_text, audio_path, CONFIG.voice, CONFIG.rate)
 
-    record = {
-        "date": date_str,
-        "generated_at": today.replace(microsecond=0).isoformat(),
-        "brief": brief,
-        "audio": {
-            "url": f"audio/brief-{date_str}.mp3",
-            "duration": audio_info["duration"],
-            "size": audio_info["size"],
-            "chars": audio_info["chars"],
-        },
-        "stats": stats,
-    }
-    write_record(record)
+    url = f"audio/{audio_path.name}"
+    if not args.fixture and not args.no_upload:
+        published = await publish.upload(audio_path, audio_path.name)
+        if published:
+            url = published
+            log(f"      已上传 Release：{published}")
+        elif publish.enabled():
+            log("  ! Release 上传失败，回退为 Pages 相对路径")
+        else:
+            log("  ! 未配置 GH_TOKEN，音频仅存本地 docs/audio")
+    return {"url": url, "duration": info["duration"], "size": info["size"], "chars": info["chars"]}
 
-    log("[4/6] 渲染静态页面与 RSS…")
+
+# ---------------------------------------------------------------- 渲染
+
+def render_all() -> list[dict[str, Any]]:
     records = prune(load_records())
     render.copy_web_assets()
     render.render_site(records)
     (DOCS / "feed.xml").write_text(render.render_feed(records), encoding="utf-8")
     (DATA / "index.json").write_text(render.render_index_json(records), encoding="utf-8")
     clean_orphan_audio(records)
+    return records
+
+
+# ---------------------------------------------------------------- 主流程
+
+async def run_full(date_str: str, existing: list[dict[str, Any]], args: argparse.Namespace) -> int:
+    if args.fixture:
+        if not FIXTURE.exists():
+            log(f"缺少样例文件 {FIXTURE}")
+            return 1
+        brief = render.upgrade_brief(json.loads(FIXTURE.read_text(encoding="utf-8")))
+        stats: dict[str, Any] = {"mode": "fixture", "candidates": 0}
+        log("[2/6] 样例模式，跳过采集与大模型")
+    else:
+        log("[1/6] 采集多源素材…")
+        bundle = await fetch.collect()
+        urls = history_urls(existing)
+        fresh = [i for i in bundle.items if i.url not in urls]
+        picked = fetch.assign_ids(fresh, CONFIG.max_candidates + 10)
+        candidates = [i for i in picked if i.channel != "youtube"]
+        youtube = [i for i in picked if i.channel == "youtube"] or bundle.youtube
+        stats = fetch.summarize_bundle(bundle, candidates)
+        stats["dropped_seen"] = len(bundle.items) - len(fresh)
+        log(f"      候选 {len(candidates)} 条（排除已播 {stats['dropped_seen']} 条），"
+            f"GitHub {len(bundle.github)} 个，X 趋势 {len(bundle.x_trends)} 条，"
+            f"失败源 {len(bundle.failures)} 个")
+        if bundle.failures:
+            log(f"      失败源：{'、'.join(bundle.failures[:6])}")
+        if len(candidates) < 20:
+            log("  ! 候选素材过少，检查网络或 RSS 源可用性")
+            return 1
+
+        log("[2/6] 大模型生成（两段调用）…")
+        history_prompt, history_texts = build_history(existing)
+        brief, usage = llm.generate(date_str, candidates, bundle.github, bundle.x_trends,
+                                    youtube, history_prompt, history_texts)
+        stats["usage"] = usage
+        stats["attempts"] = brief.get("_attempts")
+        stats["overlap"] = brief.get("_overlap")
+        log(f"      token 用量：输入 {usage.get('prompt_tokens', 0)} / "
+            f"输出 {usage.get('completion_tokens', 0)}，历史重合率 {brief.get('_overlap', 0):.0%}")
+        for feat in brief["features"]:
+            mark = "主打" if feat["tier"] == "main" else "次要"
+            log(f"      [{mark}] {feat['field']}：{feat['title']}")
+
+    brief["date"] = date_str
+    if not brief.get("tier_note"):
+        secondary = [f for f in brief["features"] if f.get("tier") == "secondary"]
+        brief["tier_note"] = secondary[0].get("downgrade_note", "") if secondary else ""
+
+    log("[3/6] 生成播音稿并合成语音…")
+    audio_info = await produce_audio(date_str, brief, args)
+    log(f"      音频 {render.fmt_duration(audio_info['duration'])}，"
+        f"{audio_info['size'] / 1024 / 1024:.1f} MB，播音稿 {audio_info['chars']} 字")
+
+    record = {
+        "date": date_str,
+        "generated_at": datetime.now(CST).replace(microsecond=0).isoformat(),
+        "brief": brief,
+        "audio": audio_info,
+        "stats": stats,
+    }
+    if args.fixture:
+        record["sample"] = True
+    write_record(record)
+
+    log("[4/6] 渲染静态页面与 RSS…")
+    records = render_all()
 
     log("[5/6] 自检…")
     checks = {
         "首页": (DOCS / "index.html").exists(),
         "RSS": (DOCS / "feed.xml").exists(),
-        "音频": audio_path.exists(),
+        "音频": (AUDIO / f"brief-{date_str}.mp3").exists(),
         "历史页": (ARCHIVE / f"{date_str}.html").exists(),
         "图标": (DOCS / "icons" / "icon-512.png").exists(),
     }
@@ -201,13 +240,77 @@ async def run(args: argparse.Namespace) -> int:
     return 0 if all(checks.values()) else 1
 
 
+async def run_incremental(date_str: str, existing: list[dict[str, Any]], args: argparse.Namespace) -> int:
+    record = next((r for r in existing if r["date"] == date_str), None)
+    if not record:
+        log(f"  ! 今日（{date_str}）尚无 06:00 版本，改为完整生成")
+        return await run_full(date_str, existing, args)
+    if record.get("refreshed_at") and not args.force:
+        log(f"今日（{date_str}）已在 {record['refreshed_at']} 完成晨间增量，跳过。")
+        return 0
+
+    log(f"===== 晨间增量刷新 {date_str} =====")
+    log("[1/4] 抓取晨间新增素材…")
+    bundle = await fetch.collect()
+    seen = history_urls([r for r in existing if r["date"] != date_str])
+    fresh = [i for i in bundle.items if i.url not in seen]
+    picked = fetch.assign_ids(fresh, CONFIG.max_candidates)
+    log(f"      新增候选 {len(picked)} 条，失败源 {len(bundle.failures)} 个")
+    if len(picked) < 10:
+        log("  ! 新增素材过少，保留 06:00 版本不变")
+        return 0
+
+    log("[2/4] 重写宏观模块…")
+    history_prompt, _ = build_history([r for r in existing if r["date"] != date_str])
+    macro, usage = llm.refresh_macro(date_str, picked, record["brief"]["macro"], history_prompt)
+    record["brief"]["macro"] = macro
+    record["refreshed_at"] = datetime.now(CST).replace(microsecond=0).isoformat()
+    record["refresh_usage"] = usage
+    log(f"      趋势 {len(macro['trends'])} 条，要闻 {len(macro['briefs'])} 条")
+
+    log("[3/4] 重新合成语音…")
+    record["audio"] = await produce_audio(date_str, record["brief"], args)
+    log(f"      音频 {render.fmt_duration(record['audio']['duration'])}，"
+        f"{record['audio']['size'] / 1024 / 1024:.1f} MB")
+    write_record(record)
+
+    log("[4/4] 重新渲染…")
+    records = render_all()
+    log(f"      完成，共 {len(records)} 期")
+    return 0
+
+
+async def run(args: argparse.Namespace) -> int:
+    today = datetime.now(CST)
+    date_str = args.date or today.strftime("%Y-%m-%d")
+    datetime.fromisoformat(date_str)
+
+    DATA.mkdir(parents=True, exist_ok=True)
+    AUDIO.mkdir(parents=True, exist_ok=True)
+
+    existing = load_records()
+    if not args.incremental and not args.force and any(r["date"] == date_str for r in existing):
+        if args.skip_if_exists:
+            log(f"今日（{date_str}）已生成，跳过。")
+            return 0
+        log(f"  ! {date_str} 已存在，使用 --force 可覆盖")
+
+    if args.incremental:
+        return await run_incremental(date_str, existing, args)
+
+    log(f"===== 每日早间情报简报 {date_str} =====")
+    return await run_full(date_str, existing, args)
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="生成每日调查简报")
+    parser = argparse.ArgumentParser(description="生成每日早间情报简报")
     parser.add_argument("--date", help="指定日期 YYYY-MM-DD，默认今天（北京时间）")
     parser.add_argument("--fixture", action="store_true", help="使用本地样例数据，跳过采集与模型")
+    parser.add_argument("--incremental", action="store_true", help="仅刷新宏观模块（07:30 晨间增量）")
     parser.add_argument("--force", action="store_true", help="同日已存在时覆盖")
     parser.add_argument("--skip-if-exists", action="store_true", help="同日已存在时直接退出（定时任务用）")
     parser.add_argument("--no-tts", action="store_true", help="复用已有音频，仅重渲染")
+    parser.add_argument("--no-upload", action="store_true", help="不传 Release，音频留本地")
     args = parser.parse_args()
     try:
         sys.exit(asyncio.run(run(args)))

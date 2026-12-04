@@ -7,3 +7,6 @@ Thumbs.db
 .preview-*.png
 .slice-*.png
 .yt*.html
+
+# 音频不进 git 历史（走 GitHub Release），只在本地产出目录保留
+docs/audio/*.mp3

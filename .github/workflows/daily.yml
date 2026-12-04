@@ -1,15 +1,23 @@
-name: 每日调查简报
+name: 每日早间情报简报
 
 on:
   schedule:
-    # 北京时间 06:00（UTC 22:00）；06:40 再跑一次作为兜底，已有当日产物则自动跳过
+    # 北京时间 06:00 触发（UTC 22:00）
     - cron: '0 22 * * *'
+    # 06:40 兜底：GitHub 定时任务常延迟 5-30 分钟，若 06:00 已成功则自动跳过
     - cron: '40 22 * * *'
+    # 07:30 国内晨间增量：只重写宏观模块，补 7 点前后发布的国内要闻
+    - cron: '30 23 * * *'
   workflow_dispatch:
     inputs:
       date:
         description: '指定日期 YYYY-MM-DD（留空为今天）'
         required: false
+      mode:
+        description: '运行模式'
+        type: choice
+        options: [full, incremental]
+        default: full
       force:
         description: '已存在时强制覆盖'
         type: boolean
@@ -27,7 +35,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    # 07:30 增量可通过仓库变量 MORNING_REFRESH=off 关闭
+    if: github.event.schedule != '30 23 * * *' || vars.MORNING_REFRESH != 'off'
+
     steps:
       - uses: actions/checkout@v4
 
@@ -44,12 +55,30 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           TTS_VOICE: ${{ vars.TTS_VOICE }}
           SITE_URL: ${{ vars.SITE_URL }}
+          MORNING_REFRESH: ${{ vars.MORNING_REFRESH }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
           ARGS=""
-          if [ -n "${{ inputs.date }}" ]; then ARGS="--date ${{ inputs.date }}"; fi
-          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; else ARGS="$ARGS --skip-if-exists"; fi
+          MODE="${{ github.event.inputs.mode }}"
+          SCHED="${{ github.event.schedule }}"
+
+          if [ "$MODE" = "incremental" ] || [ "$SCHED" = "30 23 * * *" ]; then
+            ARGS="--incremental"
+          fi
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            ARGS="$ARGS --date ${{ github.event.inputs.date }}"
+          fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          elif [ "$ARGS" = "" ]; then
+            ARGS="--skip-if-exists"
+          fi
+
+          echo "运行参数：$ARGS"
           python -m src.build $ARGS
 
       - name: 提交产物
@@ -60,7 +89,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "无变更，跳过提交"
           else
-            git commit -m "chore: 更新 $(date -u -d '+8 hours' +%Y-%m-%d) 简报"
+            git commit -m "chore: 更新 $(TZ=Asia/Shanghai date +%Y-%m-%d) 简报"
             git push
           fi
 
@@ -72,3 +101,17 @@ jobs:
 
       - uses: actions/deploy-pages@v4
         id: deployment
+
+      - name: 结果摘要
+        if: always()
+        run: |
+          echo "### 每日早间情报简报" >> $GITHUB_STEP_SUMMARY
+          echo "- 触发方式：\`${{ github.event_name }}\` / \`${{ github.event.schedule }}\`" >> $GITHUB_STEP_SUMMARY
+          echo "- 页面：${{ steps.deployment.outputs.page_url }}" >> $GITHUB_STEP_SUMMARY
+          if [ -f docs/data/index.json ]; then
+            python - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json
+          rows = json.load(open("docs/data/index.json", encoding="utf-8"))
+          print(f"- 已生成 {len(rows)} 期，最新：{rows[0]['date']}｜{rows[0]['title']}")
+          PY
+          fi

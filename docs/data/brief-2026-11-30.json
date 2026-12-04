@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-12-04T12:14:37+08:00",
+  "brief": {
+    "quote": {
+      "text": "增长不来自更多的机会，而来自更少的犹豫。",
+      "note": "机会成本最高的时刻，通常是你已经知道该做什么、却还在等一个更安全的信号。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "模型厂商把竞争重心移向推理成本",
+        "dek": "过去 24 小时，三家主要厂商在同一窗口下调推理接口价格，长上下文与批量调用降幅最大。",
+        "evolution": [
+          {
+            "text": "11 月 3 日至 4 日，两家厂商先后下调推理接口报价，长上下文档位降幅约 40%，批量调用再叠加 20% 折扣。",
+            "kind": "fact",
+            "source_ids": [
+              "s001"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：厂商定价页更新",
+                "url": "https://example.com/pricing-update",
+                "source": "样例"
+              }
+            ],
+            "refs": []
+          },
+          {
+            "text": "同步开放的批处理队列允许非实时任务排队到低谷时段执行，单位 token 成本进一步下探至原来的三分之一。",
+            "kind": "fact",
+            "source_ids": [
+              "s002"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：批处理队列说明",
+                "url": "https://example.com/batch-queue",
+                "source": "样例"
+              }
+            ],
+            "refs": []
+          },
+          {
+            "text": "开发者社区的讨论集中在迁移成本，接口兼容性超过单次报价，成为更换供应商的首要条件。",
+            "kind": "fact",
+            "source_ids": [
+              "s003"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：开发者社区讨论",
+                "url": "https://example.com/dev-discussion",
+                "source": "样例"
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "context": [
+          {
+            "text": "推理价格下行的直接后果是应用层毛利结构被改写，过去因成本被搁置的长文本与多轮代理类产品重新具备可行性。",
+            "kind": "fact",
+            "source_ids": [
+              "s004"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：应用层成本测算",
+                "url": "https://example.com/unit-economics",
+                "source": "样例"
+              }
+            ],
+            "refs": []
+          },
+          {
+            "text": "更长期的变化在议价权。当模型能力差距收窄，采购方会按单位任务成本而非品牌做决策，供应商的护城河转向工程效率与生态锁定。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": [],
+            "refs": []
+          }
+        ],
+        "downgrade_note": "",
+        "sources": [
+          {
+            "title": "样例来源：厂商定价页更新",
+            "url": "https://example.com/pricing-update",
+            "source": "样例"
+          },
+          {
+            "title": "样例来源：批处理队列说明",
+            "url": "https://example.com/batch-queue",
+            "source": "样例"
+          },
+          {
+            "title": "样例来源：应用层成本测算",
+            "url": "https://example.com/unit-economics",
+            "source": "样例"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "secondary",
+        "title": "航运运价指数连续第三周回落",
+        "dek": "主要航线即期运价环比下降 6.4%，为连续第三周回落，旺季补库需求弱于往年。",
+        "evolution": [
+          {
+            "text": "最新一期运价指数显示，主要航线即期运价环比下降 6.4%，连续第三周走低，其中欧洲航线降幅最大。",
+            "kind": "fact",
+            "source_ids": [
+              "s005"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：运价指数周报",
+                "url": "https://example.com/freight-index",
+                "source": "样例"
+              }
+            ],
+            "refs": []
+          },
+          {
+            "text": "船公司维持运力投放，未出现大规模停航，短期供给端没有主动收缩的迹象。",
+            "kind": "fact",
+            "source_ids": [
+              "s006"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：运力投放监测",
+                "url": "https://example.com/capacity",
+                "source": "样例"
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "context": [
+          {
+            "text": "运价回落通常先于商品价格传导 1 至 2 个季度，对进口依赖度高的品类构成成本端利好。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": [],
+            "refs": []
+          },
+          {
+            "text": "若补库需求在年底前不回升，航运企业的季度盈利预期将面临下修，这一信号比单周运价更值得跟踪。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": [],
+            "refs": []
+          }
+        ],
+        "downgrade_note": "今日无同等量级事件。",
+        "sources": [
+          {
+            "title": "样例来源：运价指数周报",
+            "url": "https://example.com/freight-index",
+            "source": "样例"
+          }
+        ]
+      }
+    ],
+    "macro": {
+      "summary": "国内方面，央行通过公开市场操作维持流动性平稳，隔夜利率小幅回落；财政端专项债发行进度快于去年同期。海外方面，市场对下次议息会议的降息预期从 62% 回落至 48%，美债收益率曲线小幅走陡。两条线索指向同一结论：分母端的宽松预期在收敛，资产定价重新回到盈利验证。",
+      "trends": [
+        {
+          "label": "流动性",
+          "text": "公开市场连续净投放，隔夜利率回落至政策利率下方，短端资金面偏松，但中长期资金成本未同步下行。"
+        },
+        {
+          "label": "降息预期",
+          "text": "降息概率从 62% 回落至 48%，长端收益率上行 7 个基点，久期资产承压，价值风格相对占优。"
+        },
+        {
+          "label": "财政节奏",
+          "text": "专项债发行进度快于去年同期，基建实物工作量在两个月后体现，对上游材料需求形成支撑。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "央行公开市场连续三日净投放",
+          "text": "三日累计净投放 4200 亿元，隔夜回购利率回落至 1.38%，跨月资金面压力缓解。",
+          "source_ids": [
+            "s007"
+          ],
+          "sources": [
+            {
+              "title": "样例来源：公开市场操作公告",
+              "url": "https://example.com/omo",
+              "source": "样例"
+            }
+          ]
+        },
+        {
+          "title": "专项债发行进度快于去年同期",
+          "text": "前 10 个月新增专项债发行完成全年额度的 92%，投向以交通与市政为主。",
+          "source_ids": [
+            "s008"
+          ],
+          "sources": [
+            {
+              "title": "样例来源：专项债发行统计",
+              "url": "https://example.com/bonds",
+              "source": "样例"
+            }
+          ]
+        },
+        {
+          "title": "美债收益率曲线小幅走陡",
+          "text": "两年期上行 4 个基点，十年期上行 7 个基点，市场重新评估降息路径。",
+          "source_ids": [
+            "s009"
+          ],
+          "sources": [
+            {
+              "title": "样例来源：美债收益率数据",
+              "url": "https://example.com/ust",
+              "source": "样例"
+            }
+          ]
+        },
+        {
+          "title": "制造业 PMI 分项显示新订单回升",
+          "text": "新订单指数回升 1.2 个点至 50.4，新出口订单仍在荣枯线下，外需弱于内需。",
+          "source_ids": [
+            "s010"
+          ],
+          "sources": [
+            {
+              "title": "样例来源：PMI 分项数据",
+              "url": "https://example.com/pmi",
+              "source": "样例"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "样例案例：单人运营的行业数据订阅",
+      "one_liner": "一个人维护垂直行业数据库，按年订阅卖给中小制造商。",
+      "acquisition": "获客完全依赖公开内容：每周发布一篇基于自有数据的行业价格指数，在行业社群与搜索渠道沉淀长尾流量，单条线索成本接近零，转化率约 3%。",
+      "delivery": "交付是标准化的数据看板加月度简报，采集与清洗由脚本完成，人工只做异常校验，每周投入约 6 小时，边际成本随订户增加几乎不变。",
+      "monetization": "按年订阅，客单价 4800 元，当前约 210 家订户，年收入约 100 万元，续费率 78%，主要成本是数据源授权与服务器。",
+      "reusable": [
+        "先做能公开的数据指数，用它换流量，再卖完整版",
+        "把交付做成看板，人工只处理异常，避免按客户定制",
+        "客单价定在客户一次采购决策权限内，缩短成交周期"
+      ],
+      "source_ids": [
+        "s011"
+      ],
+      "sources": [
+        {
+          "title": "样例来源：案例访谈",
+          "url": "https://example.com/opc-case",
+          "source": "样例"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "example/agent-runtime",
+        "url": "https://github.com/example/agent-runtime",
+        "what": "轻量代理运行时，把工具调用、重试与状态持久化收敛到一个进程内。",
+        "tech": "基于事件循环的单进程调度，状态以追加日志存储，避免引入外部队列。",
+        "usecase": "单机部署的内部自动化任务，适合一人团队维护。"
+      },
+      {
+        "repo": "example/sheet-parser",
+        "url": "https://github.com/example/sheet-parser",
+        "what": "把杂乱表格转成结构化数据的解析库，支持合并单元格与多表头。",
+        "tech": "规则引擎加类型推断，先定位表头再按语义切分，不依赖模板。",
+        "usecase": "财务与运营的对账前置清洗。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "某工业软件厂商开放设备数据接口，允许第三方按设备数计费接入。",
+            "source_ids": [
+              "s012"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：接口开放公告",
+                "url": "https://example.com/iot-api",
+                "source": "样例"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "多位开发者在 X 上反馈批处理队列的排队延迟高于文档描述。",
+            "source_ids": [
+              "s013"
+            ],
+            "sources": [
+              {
+                "title": "样例来源：X 平台讨论",
+                "url": "https://example.com/x-thread",
+                "source": "样例"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "tier_note": "今日无同等量级事件。",
+    "date": "2026-11-30"
+  },
+  "audio": {
+    "url": "audio/brief-2026-11-30.mp3",
+    "duration": 422.1,
+    "size": 2532816,
+    "chars": 2000
+  },
+  "stats": {
+    "mode": "fixture",
+    "candidates": 0
+  },
+  "sample": true
+}

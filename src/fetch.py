@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
-"""多源采集：Google News RSS 定向检索 + 权威站点 RSS + GitHub Trending + HN + X 趋势。
+"""多源采集：Google News RSS 定向检索 + 权威站点 RSS + GitHub Trending + HN
++ X 趋势榜 + Tavily（X / TikTok / YouTube / 一人公司案例）。
 
 设计原则：
 1. 任何单一源失败都不致命，只记日志；
 2. 每条素材保留原始 URL 与来源名，供后续 LLM 只能"选号"不能"造链接"；
-3. 只保留 36 小时内的内容，避免旧闻混入。
+3. 新闻类只保留 36 小时内，社媒与案例类放宽到 72 小时 / 7 天。
 """
 from __future__ import annotations
 
@@ -21,6 +22,7 @@ import feedparser
 import httpx
 from bs4 import BeautifulSoup
 
+from . import search
 from .config import USER_AGENT
 
 CST = timezone(timedelta(hours=8))
@@ -312,8 +314,8 @@ async def fetch_x_trends(client: httpx.AsyncClient) -> list[str]:
     return trends[:10]
 
 
-def dedupe_and_filter(items: list[Item]) -> list[Item]:
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
+def dedupe_and_filter(items: list[Item], max_age_hours: int = MAX_AGE_HOURS) -> list[Item]:
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
     kept: list[Item] = []
@@ -331,6 +333,23 @@ def dedupe_and_filter(items: list[Item]) -> list[Item]:
     return kept
 
 
+PLATFORM_LABEL = {"x": "X", "tiktok": "TikTok", "youtube": "YouTube"}
+
+
+def _social_items(grouped: dict[str, list[dict[str, Any]]]) -> list[Item]:
+    out: list[Item] = []
+    for channel, rows in grouped.items():
+        for row in rows:
+            summary = re.sub(r"\s+", " ", row.get("content") or "")[:300]
+            out.append(Item(
+                title=row["title"], url=normalize_url(row["url"]),
+                source=PLATFORM_LABEL.get(channel, channel),
+                published=row.get("published") or datetime.now(timezone.utc),
+                summary=summary, channel=channel,
+            ))
+    return out
+
+
 async def collect() -> RawBundle:
     headers = {"User-Agent": USER_AGENT, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.6"}
     sem = asyncio.Semaphore(6)
@@ -342,19 +361,31 @@ async def collect() -> RawBundle:
             fetch_hackernews(client),
             fetch_x_trends(client),
         )
-    items = dedupe_and_filter(gn + rss + hn)
-    bundle = RawBundle(
+    social, social_fail = await search.fetch_social()
+    opc_rows = await search.fetch_opc_cases()
+
+    news = dedupe_and_filter(gn + rss + hn)
+    social_items = dedupe_and_filter(_social_items(social), max_age_hours=72)
+    opc_items = dedupe_and_filter([
+        Item(title=r["title"], url=normalize_url(r["url"]), source="案例检索",
+             published=r.get("published") or datetime.now(timezone.utc),
+             summary=re.sub(r"\s+", " ", r.get("content") or "")[:300], channel="opc")
+        for r in opc_rows
+    ], max_age_hours=24 * 8)
+
+    youtube = [i for i in news + social_items if i.channel == "youtube"]
+    items = dedupe_and_filter(news + social_items + opc_items, max_age_hours=24 * 8)
+    return RawBundle(
         items=items, github=gh, x_trends=x,
-        youtube=[i for i in items if i.channel == "youtube"],
-        failures=gn_fail + rss_fail,
+        youtube=dedupe_and_filter(youtube, max_age_hours=72),
+        failures=gn_fail + rss_fail + social_fail,
     )
-    return bundle
 
 
 def assign_ids(items: list[Item], limit: int) -> list[Item]:
     """按频道配额截断并分配稳定 id，供 LLM 引用。"""
-    quotas = {"ai": 34, "econ": 24, "macro": 22, "opc": 14,
-              "industry": 10, "youtube": 8, "x": 6, "tiktok": 8, "tech": 8}
+    quotas = {"ai": 34, "econ": 24, "macro": 22, "opc": 18,
+              "industry": 10, "youtube": 10, "x": 10, "tiktok": 10, "tech": 8}
     buckets: dict[str, list[Item]] = {}
     for item in items:
         buckets.setdefault(item.channel, []).append(item)

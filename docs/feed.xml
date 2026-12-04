@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-<title>每日调查简报</title>
+<title>每日早间情报简报</title>
 <link>/</link>
 <language>zh-CN</language>
-<description>每日 6:00 自动生成的调查简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览。</description>
-<itunes:author>每日调查简报</itunes:author>
+<description>每天 06:00 自动生成的调查型情报简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览，附中文语音播报。</description>
+<itunes:author>每日早间情报简报</itunes:author>
 <itunes:category text="News"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="/icons/icon-512.png"/>
-<image><url>/icons/icon-512.png</url><title>每日调查简报</title><link>/</link></image>
+<image><url>/icons/icon-512.png</url><title>每日早间情报简报</title><link>/</link></image>
 <item>
-<title>12月4日｜样例：模型厂商把竞争重心移向推理成本</title>
+<title>11月30日｜模型厂商把竞争重心移向推理成本</title>
 <link>/</link>
-<guid isPermaLink="false">daily-brief-2026-12-04</guid>
-<pubDate>Fri, 04 Dec 2026 11:50:25 +0800</pubDate>
-<description>把判断力变成流程，才配得上一个人的规模。｜样例：模型厂商把竞争重心移向推理成本</description>
-<enclosure url="/audio/brief-2026-12-04.mp3" length="2333808" type="audio/mpeg"/>
-<itunes:duration>06:29</itunes:duration>
+<guid isPermaLink="false">morning-brief-2026-11-30</guid>
+<pubDate>Fri, 04 Dec 2026 12:14:37 +0800</pubDate>
+<description>增长不来自更多的机会，而来自更少的犹豫。｜模型厂商把竞争重心移向推理成本</description>
+<enclosure url="audio/brief-2026-11-30.mp3" length="2532816" type="audio/mpeg"/>
+<itunes:duration>07:02</itunes:duration>
 </item>
 </channel>
 </rss>

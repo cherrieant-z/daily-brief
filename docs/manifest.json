@@ -1,7 +1,7 @@
 {
-  "name": "每日调查简报",
-  "short_name": "调查简报",
-  "description": "每天 6:00 自动更新的调查简报，支持倍速播放与锁屏收听。",
+  "name": "每日早间情报简报",
+  "short_name": "情报简报",
+  "description": "每天 6:00 自动更新的情报简报，支持倍速播放与锁屏收听。",
   "lang": "zh-CN",
   "start_url": "./index.html",
   "scope": "./",

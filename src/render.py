@@ -2,6 +2,7 @@
 """渲染层：结构化 JSON → 播音稿 / 静态网页 / RSS / 索引。
 
 同一份 brief 同时驱动页面与语音，避免两份稿子对不上。
+事实句带编号角标可点击回原文；判断句统一标注【本刊判断】，不挂来源。
 """
 from __future__ import annotations
 
@@ -14,11 +15,67 @@ from xml.sax.saxutils import escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from .config import ARCHIVE, AUDIO, CONFIG, DATA, DOCS, TEMPLATES, WEB
+from .config import ARCHIVE, CONFIG, DATA, DOCS, TEMPLATES, WEB
 
 WEEKDAYS = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
 CN_NUM = ["一", "二", "三", "四", "五", "六"]
+JUDGMENT_LABEL = "本刊判断"
 
+
+# ---------------------------------------------------------------- 兼容层
+
+def as_bullet(value: Any) -> dict[str, Any]:
+    """把字符串或对象统一成 {text, kind, source_ids, sources, refs}。"""
+    if isinstance(value, str):
+        return {"text": value, "kind": "fact", "source_ids": [], "sources": [], "refs": []}
+    if isinstance(value, dict):
+        return {
+            "text": value.get("text", ""),
+            "kind": value.get("kind") or ("fact" if value.get("source_ids") else "judgment"),
+            "source_ids": value.get("source_ids") or [],
+            "sources": value.get("sources") or [],
+            "refs": value.get("refs") or [],
+        }
+    return {"text": "", "kind": "fact", "source_ids": [], "sources": [], "refs": []}
+
+
+def bullet_text(value: Any) -> str:
+    return as_bullet(value)["text"]
+
+
+def upgrade_brief(brief: dict[str, Any]) -> dict[str, Any]:
+    """把旧版记录（字符串 bullet、无 tier）就地升级为当前结构。"""
+    brief.setdefault("quote", {"text": "", "note": ""})
+    features = []
+    for feat in brief.get("features") or []:
+        feat["tier"] = "secondary" if feat.get("tier") == "secondary" else "main"
+        feat.setdefault("downgrade_note", "")
+        feat["evolution"] = [as_bullet(x) for x in feat.get("evolution") or []]
+        feat["context"] = [as_bullet(x) for x in feat.get("context") or []]
+        feat.setdefault("sources", [])
+        features.append(feat)
+    brief["features"] = features
+    brief.setdefault("tier_note", "")
+
+    macro = brief.setdefault("macro", {})
+    macro.setdefault("trends", [])
+    macro.setdefault("briefs", [])
+    for b in macro["briefs"]:
+        b.setdefault("sources", [])
+
+    opc = brief.setdefault("opc", {})
+    opc.setdefault("sources", [])
+    opc.setdefault("reusable", [])
+
+    brief.setdefault("github", [])
+    for group in brief.setdefault("quick", []):
+        group.setdefault("empty_note", "")
+        for entry in group.get("items") or []:
+            entry.setdefault("sources", [])
+    return brief
+
+
+# ---------------------------------------------------------------- 文本工具
 
 def fmt_duration(seconds: float) -> str:
     total = int(round(seconds))
@@ -39,27 +96,47 @@ def _join(items: list[str]) -> str:
     return "".join(x if x.endswith(("。", "！", "？", "；")) else x + "。" for x in items)
 
 
+def audio_src(rec: dict[str, Any], base: str = "") -> str:
+    url = (rec.get("audio") or {}).get("url") or ""
+    if url.startswith("http"):
+        return url
+    return f"{base}audio/{Path(url).name}"
+
+
+def absolute_audio(rec: dict[str, Any]) -> str:
+    url = (rec.get("audio") or {}).get("url") or ""
+    if url.startswith("http"):
+        return url
+    site = CONFIG.site_url
+    return f"{site}/audio/{Path(url).name}" if site else f"audio/{Path(url).name}"
+
+
 def build_tts_text(record: dict[str, Any]) -> str:
     brief = record["brief"]
     d = date_cls.fromisoformat(record["date"])
-    parts: list[str] = [f"{d.month}月{d.day}日，每日调查简报。"]
+    parts: list[str] = [f"{d.month}月{d.day}日，每日早间情报简报。"]
 
-    parts.append("一、每日励志金句")
+    parts.append("一、每日励志金句。")
     parts.append(f"「{brief['quote']['text']}」")
     parts.append(f"解读：{brief['quote']['note']}")
 
-    parts.append("二、主打报道")
+    parts.append("二、主打报道。")
     for idx, feat in enumerate(brief["features"]):
-        parts.append(f"（{CN_NUM[idx]}）{feat['field']}：{feat['title']}")
+        parts.append(f"（{CN_NUM[idx]}）{feat['field']}：{feat['title']}。")
+        if feat.get("tier") == "secondary":
+            note = (feat.get("downgrade_note") or "今日无同等量级事件").rstrip("。")
+            parts.append(f"本篇为次要报道，{note}。")
         if feat.get("dek"):
             parts.append(feat["dek"])
-        parts.append("动态演变。" + _join(feat["evolution"]))
-        parts.append("背景与长期影响。" + _join(feat["context"]))
+        parts.append("动态演变。")
+        parts.extend(_speak_bullet(b) for b in feat["evolution"])
+        parts.append("背景与长期影响。")
+        parts.extend(_speak_bullet(b) for b in feat["context"])
         if feat.get("sources"):
             names = "、".join(s["title"] for s in feat["sources"][:3])
             parts.append(f"来源：{names}。")
 
-    parts.append("三、国内外宏观大势分析及权威要闻简报")
+    parts.append("三、国内外宏观大势分析及权威要闻简报。")
     parts.append(brief["macro"]["summary"])
     for idx, trend in enumerate(brief["macro"]["trends"]):
         parts.append(f"趋势{CN_NUM[idx]}，{trend['label']}。{trend['text']}")
@@ -69,15 +146,15 @@ def build_tts_text(record: dict[str, Any]) -> str:
             parts.append(f"{idx + 1}，{item['title']}。{item['text']}")
 
     opc = brief["opc"]
-    parts.append("四、一人公司案例拆解")
-    parts.append(f"{opc['name']}。{opc['one_liner']}")
-    parts.append(f"获客。{opc['acquisition']}")
-    parts.append(f"交付。{opc['delivery']}")
-    parts.append(f"变现。{opc['monetization']}")
+    parts.append("四、一人公司案例拆解。")
+    parts.append(f"{opc['name']}。{opc.get('one_liner', '')}")
+    for label, key in (("获客。", "acquisition"), ("交付。", "delivery"), ("变现。", "monetization")):
+        if opc.get(key):
+            parts.append(label + opc[key])
     if opc.get("reusable"):
         parts.append("可复用经验。" + _join(opc["reusable"]))
 
-    parts.append("五、GitHub 热点项目")
+    parts.append("五、GitHub 热点项目。")
     for idx, repo in enumerate(brief["github"]):
         parts.append(f"{CN_NUM[idx]}，{repo['repo']}。{repo['what']}")
         if repo.get("tech"):
@@ -85,14 +162,44 @@ def build_tts_text(record: dict[str, Any]) -> str:
         if repo.get("usecase"):
             parts.append(f"适用场景：{repo['usecase']}")
 
-    parts.append("六、简讯速览")
+    parts.append("六、简讯速览。")
     for group in brief["quick"]:
         parts.append(f"{group['channel']}。")
-        parts.append(_join([entry["text"] for entry in group["items"]]))
+        if group.get("items"):
+            parts.append(_join([entry["text"] for entry in group["items"]]))
+        else:
+            parts.append(group.get("empty_note") or "今日无可核实热点。")
 
-    text = "\n".join(p.strip() for p in parts if p and p.strip())
-    return text
+    return "\n".join(p.strip() for p in parts if p and p.strip())
 
+
+def _speak_bullet(bullet: Any) -> str:
+    b = as_bullet(bullet)
+    return f"{JUDGMENT_LABEL}，{b['text']}" if b["kind"] == "judgment" else b["text"]
+
+
+# ---------------------------------------------------------------- 引用角标
+
+def _attach_citations(brief: dict[str, Any]) -> None:
+    for feat in brief["features"]:
+        index: dict[str, int] = {}
+        titles: dict[str, str] = {s["url"]: s["title"] for s in feat.get("sources") or []}
+        for bucket in ("evolution", "context"):
+            for bullet in feat[bucket]:
+                refs: list[int] = []
+                for src in bullet.get("sources") or []:
+                    titles.setdefault(src["url"], src["title"])
+                    number = index.setdefault(src["url"], len(index) + 1)
+                    if number not in refs:
+                        refs.append(number)
+                bullet["refs"] = refs
+        feat["cite_list"] = [
+            {"n": n, "title": titles.get(url, "来源"), "url": url}
+            for url, n in sorted(index.items(), key=lambda kv: kv[1])
+        ]
+
+
+# ---------------------------------------------------------------- 页面
 
 def _env() -> Environment:
     env = Environment(
@@ -103,6 +210,8 @@ def _env() -> Environment:
     )
     env.filters["fmt_duration"] = fmt_duration
     env.filters["human_time"] = _human_time
+    env.filters["bullet_text"] = bullet_text
+    env.filters["as_bullet"] = as_bullet
     return env
 
 
@@ -133,6 +242,7 @@ def render_site(records: list[dict[str, Any]]) -> None:
     ARCHIVE.mkdir(parents=True, exist_ok=True)
 
     def page_for(rec: dict[str, Any], base: str, is_latest: bool) -> str:
+        _attach_citations(rec["brief"])
         return template.render(
             base=base,
             rec=rec,
@@ -142,10 +252,11 @@ def render_site(records: list[dict[str, Any]]) -> None:
             date_text=date_display(rec["date"]),
             weekday=WEEKDAYS[date_cls.fromisoformat(rec["date"]).weekday()],
             duration_text=fmt_duration(rec["audio"]["duration"]),
-            audio_url=f"{base}audio/{Path(rec['audio']['url']).name}",
+            audio_url=audio_src(rec, base),
             feed_url=f"{base}feed.xml",
             site_url=CONFIG.site_url,
             generated_at=rec.get("generated_at", ""),
+            refreshed_at=rec.get("refreshed_at", ""),
         )
 
     for idx, rec in enumerate(records):
@@ -167,25 +278,27 @@ def render_feed(records: list[dict[str, Any]]) -> str:
         items.append({
             "title": f"{short_date(rec['date'])}｜{rec['brief']['features'][0]['title']}",
             "link": link,
-            "guid": f"daily-brief-{rec['date']}",
+            "guid": f"morning-brief-{rec['date']}",
             "pub": pub,
             "desc": desc,
-            "audio": f"{site}/audio/{Path(rec['audio']['url']).name}",
+            "audio": absolute_audio(rec),
             "size": rec["audio"]["size"],
             "duration": fmt_duration(rec["audio"]["duration"]),
         })
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">',
            "<channel>",
-           "<title>每日调查简报</title>",
+           "<title>每日早间情报简报</title>",
            f"<link>{escape(site)}/</link>",
            "<language>zh-CN</language>",
-           "<description>每日 6:00 自动生成的调查简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览。</description>",
-           "<itunes:author>每日调查简报</itunes:author>",
+           "<description>每天 06:00 自动生成的调查型情报简报：AI、国际经济、宏观大势、"
+           "一人公司、GitHub 热点与简讯速览，附中文语音播报。</description>",
+           "<itunes:author>每日早间情报简报</itunes:author>",
            "<itunes:category text=\"News\"/>",
            "<itunes:explicit>false</itunes:explicit>",
            f'<itunes:image href="{escape(site)}/icons/icon-512.png"/>',
-           f"<image><url>{escape(site)}/icons/icon-512.png</url><title>每日调查简报</title><link>{escape(site)}/</link></image>"]
+           f"<image><url>{escape(site)}/icons/icon-512.png</url>"
+           f"<title>每日早间情报简报</title><link>{escape(site)}/</link></image>"]
     for it in items:
         xml.extend([
             "<item>",
@@ -203,7 +316,7 @@ def render_feed(records: list[dict[str, Any]]) -> str:
 
 
 def _rfc822(iso: str) -> str:
-    from datetime import datetime, timedelta, timezone
+    from datetime import timedelta, timezone
     try:
         dt = datetime.fromisoformat(iso)
     except ValueError:
@@ -219,7 +332,7 @@ def render_index_json(records: list[dict[str, Any]]) -> str:
         "title": rec["brief"]["features"][0]["title"],
         "quote": rec["brief"]["quote"]["text"],
         "duration": rec["audio"]["duration"],
-        "audio": f"audio/{Path(rec['audio']['url']).name}",
+        "audio": rec["audio"]["url"],
         "url": f"d/{rec['date']}.html",
     } for rec in records]
     return json.dumps(payload, ensure_ascii=False, indent=2)

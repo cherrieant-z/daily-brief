@@ -127,7 +127,7 @@
     var icon = document.querySelector('link[rel="apple-touch-icon"]');
     navigator.mediaSession.metadata = new MediaMetadata({
       title: root.dataset.title,
-      artist: '每日调查简报',
+      artist: '每日早间情报简报',
       album: root.dataset.date,
       artwork: icon ? [
         { src: icon.href, sizes: '192x192', type: 'image/png' },

@@ -149,6 +149,34 @@ main { padding-top: 8px; }
   color: var(--accent); background: var(--accent-soft);
   padding: 2px 8px; border-radius: 3px; margin-bottom: 8px; font-weight: 600;
 }
+.tag-sub {
+  margin-left: 6px; padding: 1px 5px; border-radius: 3px;
+  background: rgba(0,0,0,.06); color: var(--muted); font-weight: 500; letter-spacing: .04em;
+}
+.downgrade {
+  margin: 0 0 10px; padding: 7px 10px; font-size: 12.5px; line-height: 1.6;
+  color: var(--muted); background: rgba(0,0,0,.035);
+  border-left: 2px solid var(--rule); border-radius: 0 4px 4px 0;
+}
+.judge {
+  display: inline-block; margin-right: 6px; padding: 0 5px;
+  font-size: 10.5px; line-height: 1.7; letter-spacing: .04em;
+  color: #7a6a4f; background: rgba(122,106,79,.1);
+  border-radius: 3px; vertical-align: 1px; white-space: nowrap;
+}
+.ref {
+  display: inline-block; margin-left: 2px; padding: 0 3px;
+  font-size: 10px; line-height: 1.5; vertical-align: super;
+  color: var(--accent); text-decoration: none; font-weight: 600;
+}
+.ref:hover { text-decoration: underline; }
+.cites {
+  margin: 12px 0 0; padding-left: 18px;
+  font-size: 11.5px; color: var(--muted); line-height: 1.75;
+  word-break: break-word;
+}
+.cites a { color: var(--muted); text-decoration: underline; text-decoration-style: dotted; }
+.cites a:hover { color: var(--accent); }
 .feature h3 {
   font-family: var(--serif); font-size: 21px; line-height: 1.45;
   margin: 0 0 8px; font-weight: 700;
@@ -220,6 +248,7 @@ h4 {
 
 .quick-group { margin-bottom: 16px; }
 .quick li { font-size: 14.5px; }
+.quick li.empty { color: var(--muted); font-style: normal; font-size: 13.5px; }
 .qlink {
   font-size: 11px; margin-left: 6px; padding: 1px 6px;
   border: 1px solid var(--rule); border-radius: 10px; white-space: nowrap;

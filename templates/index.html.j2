@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f7f4ee">
-<meta name="description" content="{{ date_text }}每日调查简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览。">
-<title>{{ date_text }}｜每日调查简报</title>
+<meta name="description" content="{{ date_text }}每日早间情报简报：AI、国际经济、宏观大势、一人公司、GitHub 热点与简讯速览。">
+<title>{{ date_text }}｜每日早间情报简报</title>
 <link rel="manifest" href="{{ base }}manifest.json">
 <link rel="apple-touch-icon" href="{{ base }}icons/icon-192.png">
-<link rel="alternate" type="application/rss+xml" title="每日调查简报" href="{{ base }}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="每日早间情报简报" href="{{ base }}feed.xml">
 <link rel="stylesheet" href="{{ base }}style.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
 <div class="wrap">
 
 <header class="masthead">
-  <div class="kicker">DAILY INVESTIGATION BRIEF</div>
+  <div class="kicker">MORNING INTELLIGENCE BRIEF</div>
   <h1>{{ date_text }}<span class="weekday">{{ weekday }}</span></h1>
   <div class="tools">
     <select id="dateSelect" aria-label="选择历史日期">
@@ -69,19 +69,31 @@
 <section class="block">
   <div class="sec-head"><span class="num">02</span><h2>主打报道</h2></div>
   {% for feat in brief.features %}
+  {% set fi = loop.index %}
   <article class="feature">
-    <div class="tag">{{ feat.field }}</div>
+    <div class="tag">{{ feat.field }}{% if feat.tier == 'secondary' %}<span class="tag-sub">次要</span>{% endif %}</div>
     <h3>{{ feat.title }}</h3>
+    {% if feat.tier == 'secondary' and feat.downgrade_note %}
+    <p class="downgrade">{{ feat.downgrade_note }}</p>
+    {% endif %}
     {% if feat.dek %}<p class="dek">{{ feat.dek }}</p>{% endif %}
     <h4>动态演变</h4>
     <ul class="evo">
-      {% for line in feat.evolution %}<li>{{ line }}</li>{% endfor %}
+      {% for line in feat.evolution %}{% set b = line|as_bullet %}
+      <li>{% if b.kind == 'judgment' %}<span class="judge">本刊判断</span>{% endif %}{{ b.text }}{% for n in b.refs %}<a class="ref" href="#src-{{ fi }}-{{ n }}" aria-label="来源 {{ n }}">{{ n }}</a>{% endfor %}</li>
+      {% endfor %}
     </ul>
     <h4>背景与长期影响</h4>
     <ul class="ctx">
-      {% for line in feat.context %}<li>{{ line }}</li>{% endfor %}
+      {% for line in feat.context %}{% set b = line|as_bullet %}
+      <li>{% if b.kind == 'judgment' %}<span class="judge">本刊判断</span>{% endif %}{{ b.text }}{% for n in b.refs %}<a class="ref" href="#src-{{ fi }}-{{ n }}" aria-label="来源 {{ n }}">{{ n }}</a>{% endfor %}</li>
+      {% endfor %}
     </ul>
-    {{ source_links(feat.sources) }}
+    {% if feat.cite_list %}
+    <ol class="cites">
+      {% for c in feat.cite_list %}<li id="src-{{ fi }}-{{ c.n }}"><a href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.title }}</a></li>{% endfor %}
+    </ol>
+    {% endif %}
   </article>
   {% endfor %}
 </section>
@@ -112,8 +124,10 @@
       <div><h5>交付</h5><p>{{ brief.opc.delivery }}</p></div>
       <div><h5>变现</h5><p>{{ brief.opc.monetization }}</p></div>
     </div>
+    {% if brief.opc.reusable %}
     <h5 class="reuse-title">可复用经验</h5>
     <ul class="reuse">{% for r in brief.opc.reusable %}<li>{{ r }}</li>{% endfor %}</ul>
+    {% endif %}
     {{ source_links(brief.opc.sources) }}
   </div>
 </section>
@@ -142,6 +156,8 @@
     <ul class="quick">
       {% for item in group['items'] %}
       <li>{{ item.text }}{% if item.sources %}<a class="qlink" href="{{ item.sources[0].url }}" target="_blank" rel="noopener noreferrer">原文</a>{% endif %}</li>
+      {% else %}
+      <li class="empty">{{ group.empty_note or '今日无可核实热点' }}</li>
       {% endfor %}
     </ul>
   </div>
@@ -151,8 +167,8 @@
 </main>
 
 <footer>
-  <p>本期生成于 {{ generated_at|human_time }}　·　<a href="{{ base }}feed.xml">RSS / 播客订阅</a>　·　<a href="{{ base }}index.html">最新一期</a></p>
-  <p class="fine">内容由公开信源自动检索并由大模型整理，事实以原文链接为准。</p>
+  <p>本期生成于 {{ generated_at|human_time }}{% if refreshed_at %}，宏观模块 {{ refreshed_at|human_time }} 增量刷新{% endif %}</p>
+  <p class="fine"><a href="{{ base }}feed.xml">RSS / 播客订阅</a> · <a href="{{ base }}index.html">最新一期</a> · 内容由公开信源自动检索并由大模型整理，事实以原文链接为准，标注「本刊判断」的为本刊分析。</p>
 </footer>
 
 </div>

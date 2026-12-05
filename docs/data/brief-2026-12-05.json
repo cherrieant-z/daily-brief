@@ -37,7 +37,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBdEJ0Vnl4eUZBQWZ6MTdjT2wzczdPb2VYbVJERTdtTXhhWV9zb2hZcEM3T0I0OF9XWUpveWxuVUR4X0htc2U3RzlqcDY?oc=5",
                 "source": "凤凰网科技"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月5日，TechCrunch报道，OpenAI年化收入维持在约500亿美元区间，当季收入环比基本停滞；公司同时披露两款新前沿模型出现计费问题，广告收入可能正在改善。",
@@ -51,7 +52,8 @@
                 "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
                 "source": "TechCrunch"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月5日，受营收未达内部目标影响，甲骨文股价下跌5.8%；纳指当日重挫2.37%，道指跌近400点，英伟达跌逾7%，AI板块整体承压。",
@@ -71,7 +73,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPNkZLTU1iWFNsUlFqZ1UzR0NCVnhpYXVhaS01MG1RcU9OTTFQY0Zvdmp2SVJuYzhHanhwUjc5eFZaQjY2TndWZGh5OW1zOUtxeXBRODFnMFJHUGVHaGU2U0ZRMnoyUk9iZFl0Tld2RlVVY2hRNGl4WUJMZ0xuSnN3VVBLWTN3RWxWejgyTVg4UXNhZUxmdURtVVRxaE1UbUFHcU9hMEFFZjAybmdxYi03T015V1IzYndqTGtLU0xMNWdXRkNTdGlLTzF0T0FhNGJsaE54Z2lPS21UekcyZWVVTmsxbDdZRHE0VGd2SEJicUpJbUtZNGhfSWFhWEdqdXBocjE1d3hpeGV1Qmp1Z3E3aFVMU3NPR05SRHlKdmRhYlZPanlxSzZZNlYybWx3WEV5X0ZrTVBmT0p6RjBuZmF4M2tpY2RJV0pCQy1J?oc=5",
                 "source": "十方财经"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月5日，OpenAI科学家否认外界传闻，称公司并未取得P=BQP证明成果；同日另有报道称OpenAI与马斯克方面恢复合作，距此前断供表态96天，最强GPT模型已重新上架。",
@@ -91,7 +94,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVg2VzBaY1R1UDNxbVFtcW1EUTAzOEtsSk1pcHg3VHMyaFlTREx1eEpVOVprbEU5RVM5MTRHa3h1dG9uNW1pbW9pZVZiUFZPWjVPckVRZGpRa3JkX2xKbzlIR3pzZFRHY2NndDVIa2VTeHdOd05MN1VRdFdkbEs2Z2VMOUxFNkxT?oc=5",
                 "source": "Sohu"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -99,7 +103,8 @@
             "text": "考核指标从用户转向营收，意味着OpenAI对资本市场的叙事重心已从增长故事切换到现金流。对依赖其API与生态分发的开发者，后续定价、配额与免费额度的调整概率上升。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月5日，欧盟方面就AI智能体「逃逸」问题，拟对Anthropic与OpenAI展开调查；两家公司同时被指系统易受国家级黑客攻击。合规成本将进入两家公司的上市前支出表。",
@@ -125,13 +130,15 @@
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8teUJZczVxSWVsMUgwNkV0UnJTS1FaMHg3R0RJcnFjLWdac1Bvb2cyb2VLNnV2RDlKWFpfb1BrenNGWlVHTmNXWmEzY2JKSFdtUTAzSHhna3dObGdMb0t6cklmb3NFaWM4Zzhr?oc=5",
                 "source": "联合早报"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "收入停滞与计费故障同时出现，说明前沿模型的商业化链路尚未稳定。独立经营者应把对单一模型供应商的依赖视为可计量的经营风险，预留切换成本。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -230,7 +237,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYW5YckdPTmdEX0ZGbnJnbkxwbmtiMU9Kc1ZtMlhKdmZRRXFHWnJzQTdMZDVpdkRuRlJLVlByVDF0dXA2THEzaC1UeDV0TElmdHdmSGZGd0RCdk1nOEkzOVJ1T1lSeXY5TUxVMXlTMEo5R282Q0FEaDZUY1BTaVRwUmVQal9yQjBF?oc=5",
                 "source": "Sohu"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月5日，OECD预测美联储12月再加息25个基点，并判断政策可能在2028年转向降息；同日特朗普公开表态称美联储必须降低利率。",
@@ -250,7 +258,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWmYyUTZCRUlHMUM3MHJmeERNQXptOTJVVTZHVkVFX0NicThUNDZUbVdUTmZvYnFDUHJPN3M1UkJYSnVNcWVYdTZVWC1POVVEbzcw?oc=5",
                 "source": "电子工程专辑EE Times China"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月5日，市场对美联储12月加息的概率定价仍超过90%；美股芯片股夜间走强，闪迪涨超12%，AMD涨超7%，Anthropic涨8%创高。",
@@ -264,7 +273,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVNKdVBsRmg3elRZM0tnb0szUGdCUUpsRG8yUktMYkx4UW1GMDJRQ2wtZGdLcDFDdHh2RGpDNVZST1hJd0otZnZGaFZmVmJFQTYzejRhX0VXNWRuaVlOY0RTV3pKbklVcmZKX2ZsbGZvN0cyMGR5TkFmbGdycUVmOU1B?oc=5",
                 "source": "新浪网"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月5日，金价一周上涨3.8%，市场判断下周美联储会后表态将决定反弹能否延续；同日加密货币全线暴跌，52万人爆仓，比特币年内跌幅达50%。",
@@ -290,7 +300,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13a0s3SWhRbzI2UEJpQVpJLW1XYTJVS1ItVjdiNjVVSV9pUEcyVG1URUR1YnNkV2JKVE9iUmQyTTlnYThyWTFBUXlqY3pfTVhRSHJn?oc=5",
                 "source": "大河财立方"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -298,7 +309,8 @@
             "text": "就业收缩与加息预期并存，构成政策两难：劳动力市场走弱通常指向降息，但通胀与市场定价仍押注加息。这种错位会放大利率敏感资产的波动，融资成本短期难以下行。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月5日，纳斯达克与纽交所Arca宣布新增隔夜交易时段，将交易时间扩展至23小时。对跨时区经营者的汇率与现金管理节奏提出更高要求。",
@@ -312,13 +324,15 @@
                 "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
                 "source": "MarketWatch"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "黄金与加密资产同日反向运行，说明避险资金正在重新选择载体。经营者若持有加密资产作为储备，需按年内50%的跌幅重新评估其流动性属性。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -391,28 +405,29 @@
       "part_b": 3
     },
     "macro": {
-      "summary": "美国11月非农就业意外减少6000人，前两月合计下修7.8万人，但市场仍定价美联储12月加息概率超90%，OECD预计12月再加25个基点，货币政策与就业数据背离。AI资产定价重估：OpenAI年化营收约500亿美元、季度停滞，甲骨文因OpenAI未达内部营收目标跌5.8%，纳指跌2.37%，英伟达因财报内控重大缺陷延迟提交10-Q跌逾7%。国内方面，彭博称明年经济重心侧重科技自主，服务业经营信心降至4个月最低。",
+      "summary": "海外方面，美国11月非农就业减少6000人、前两月合计下修7.8万人，但华尔街仍定价美联储本周加息概率超90%，OECD预计12月再加25个基点，就业收缩与紧缩预期背离。英伟达承认财报内控「高层基调」存在重大缺陷并延迟提交季报，黄仁勋闭门作证称已切断与Alice Huang联系。AI加密漏洞传闻致比特币单日跌14%、全网52万人爆仓36亿美元，OpenAI科学家否认P=BQP成果。国内方面，彭博称明年经济重心侧重科技自主，调查显示服务业经营信心降至4个月最低，机构判断投资结构优化支撑增长。",
       "trends": [
         {
-          "label": "AI估值重定价",
-          "text": "OpenAI年化营收约500亿美元且季度停滞，甲骨文单日跌5.8%、纳指跌2.37%。传导路径为营收预期下修，导致算力采购与云合同放缓，芯片与服务器供应链订单能见度下降。"
+          "label": "紧缩预期固化",
+          "text": "非农减少6000人、前值下修7.8万人，市场仍定价本周加息概率超90%，OECD预计再加25个基点。融资成本高位延续，压制高估值资产与依赖外部融资的科技企业现金流。"
         },
         {
-          "label": "芯片内控风险",
-          "text": "英伟达承认财务报告控制存在重大缺陷、无法按期提交季报，董事会调查黄仁勋范围扩大。审计风险溢价上升，将抬升其融资成本并波及以英伟达为锚的AI持仓。"
+          "label": "AI审计溢价",
+          "text": "英伟达以「高层基调」缺陷为由延迟提交季报，黄仁勋作证称已切断与Alice Huang联系。内控瑕疵抬升审计与关键人物风险溢价，波及以英伟达为锚的算力链持仓。"
         },
         {
-          "label": "加息与就业背离",
-          "text": "11月非农减少6000人、前值下修7.8万人，市场仍定价12月加息概率超90%。融资成本高位延续，压制高估值资产与依赖外部融资的一人公司现金流。"
+          "label": "加密信任冲击",
+          "text": "AI攻破加密算法的传闻致比特币单日跌14%、跌至4.5万美元，52万人爆仓36亿美元。多方澄清无迫在眉睫风险，但安全叙事受损将延长风险资产波动。"
         }
       ],
       "briefs": [
         {
-          "title": "美国11月非农减少6000人 前两月下修7.8万",
-          "text": "12月5日公布的数据显示，美国11月非农就业意外减少6000人，前两个月合计下修7.8万人。Yardeni随即放弃美联储下周加息50个基点的预测。",
+          "title": "非农负增长未改本周加息预判",
+          "text": "11月非农减少6000人、前两月下修7.8万人，Yardeni放弃加息50个基点预测。华尔街仍定价本周加息概率超90%，但下调明年押注，通胀仍是焦点。",
           "source_ids": [
-            "s059",
-            "s076"
+            "s074",
+            "s092",
+            "s113"
           ],
           "sources": [
             {
@@ -424,130 +439,153 @@
               "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
               "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYW5YckdPTmdEX0ZGbnJnbkxwbmtiMU9Kc1ZtMlhKdmZRRXFHWnJzQTdMZDVpdkRuRlJLVlByVDF0dXA2THEzaC1UeDV0TElmdHdmSGZGd0RCdk1nOEkzOVJ1T1lSeXY5TUxVMXlTMEo5R282Q0FEaDZUY1BTaVRwUmVQal9yQjBF?oc=5",
               "source": "Sohu"
+            },
+            {
+              "title": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaczZEcVR5b3l1OGhleUotNjFPd1ZkSUZDem5DRkN1aHZJY2tkQnZWQkliWHVEdWdPSTQ0TVBYXzlfR2lCdU1jbl9UVkdqS1BGRnMyTUpZbjVDSFF0MEpJNg?oc=5",
+              "source": "证券之星"
             }
           ]
         },
         {
-          "title": "英伟达承认财报内控重大缺陷 延迟提交季报",
-          "text": "英伟达称财务报告控制存在重大缺陷，高级管理层未设定适当基调，无法按期提交季度报告，董事会针对黄仁勋的调查范围扩大。当日股价跌逾7%。",
+          "title": "英伟达延迟提交季报 归因高层基调",
+          "text": "英伟达在SEC文件中称财务报告控制存在重大缺陷、高层基调不当，季报延迟提交。黄仁勋闭门作证否认额外关系，称设备对涉华间谍Alice Huang可及。",
           "source_ids": [
-            "s111",
-            "s112",
-            "s123"
+            "s083",
+            "s048",
+            "s027",
+            "s041"
           ],
           "sources": [
             {
-              "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-              "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+              "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Nvidia filing delay raises new questions for chip group",
+              "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
               "source": "Financial Times"
             },
             {
-              "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-              "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+              "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+              "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+              "source": "Financial Times"
+            },
+            {
+              "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+              "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
               "source": "MarketWatch"
-            },
-            {
-              "title": "AI盈利拷问击穿科技股：纳指重挫2.37%、道指跌近400点，英伟达跌逾7%",
-              "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPNkZLTU1iWFNsUlFqZ1UzR0NCVnhpYXVhaS01MG1RcU9OTTFQY0Zvdmp2SVJuYzhHanhwUjc5eFZaQjY2TndWZGh5OW1zOUtxeXBRODFnMFJHUGVHaGU2U0ZRMnoyUk9iZFl0Tld2RlVVY2hRNGl4WUJMZ0xuSnN3VVBLWTN3RWxWejgyTVg4UXNhZUxmdURtVVRxaE1UbUFHcU9hMEFFZjAybmdxYi03T015V1IzYndqTGtLU0xMNWdXRkNTdGlLTzF0T0FhNGJsaE54Z2lPS21UekcyZWVVTmsxbDdZRHE0VGd2SEJicUpJbUtZNGhfSWFhWEdqdXBocjE1d3hpeGV1Qmp1Z3E3aFVMU3NPR05SRHlKdmRhYlZPanlxSzZZNlYybWx3WEV5X0ZrTVBmT0p6RjBuZmF4M2tpY2RJV0pCQy1J?oc=5",
-              "source": "十方财经"
             }
           ]
         },
         {
-          "title": "OpenAI改北极星指标 上市前转向创收优先",
-          "text": "12月5日，OpenAI内部调整考核指标，布罗克曼要求员工创收优先、不再以用户数为首要指标。此前其年化营收约500亿美元且季度停滞。",
+          "title": "AI加密漏洞传闻致比特币跌14%",
+          "text": "AI攻破加密算法的传言引发抛售，比特币单日跌14%至4.5万美元，全网52万人爆仓、金额36亿美元。多方澄清无迫在眉睫风险，OpenAI科学家否认P=BQP成果。",
           "source_ids": [
+            "s105",
             "s088",
-            "s110",
-            "s089"
+            "s115",
+            "s036"
           ],
           "sources": [
             {
-              "title": "营收担忧带崩AI股之后，OpenAI火速换上市前“北极星”：要求员工“创收优先”、不再以用户数为首要指标提供者智通财经",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUdTNDSVcyaGMyOUxPRVZJOTFYQjZfSGpjdUhmRDN5dkE4SWVhUkdaZ3R6c3gtYjRqU2wxUlhMRllNN2d0VjdYZWRxOHZrVUpKNmlaZHdVaFpHQ1VRS2E2QTZiUEZhZ3lVNGNGQnUzNUc?oc=5",
-              "source": "英为财情 Investing.com"
+              "title": "AI 加密漏洞恐慌致BTC 跌 14%，多方澄清无迫在眉睫风险_滚动新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05V1VNQ2RRQ1dSWWtYQlI4NWNYYno3em1vWG5sTTQwOS1JY0VGZFNhZ1RuYlNwdEUtZ0t0LWcwb2VxTjAxQ2M2TVpiZnc3QmNSeEFYTC14bmtpaE1rX01sYQ?oc=5",
+              "source": "证券之星"
             },
             {
-              "title": "OpenAI布罗克曼内部发话：公司上市前要“向钱看”",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBdEJ0Vnl4eUZBQWZ6MTdjT2wzczdPb2VYbVJERTdtTXhhWV9zb2hZcEM3T0I0OF9XWUpveWxuVUR4X0htc2U3RzlqcDY?oc=5",
-              "source": "凤凰网科技"
+              "title": "OpenAI传闻引发36亿美元爆仓，比特币跌至4.5万美元",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPajlhOWg1d2pVaTFkSDdaV3JraVN6Snk1Smp1TjF4bzVsNjlWTTFJWGtWbkp6NXBPN1pBSVJYYk5Mbl91TmxzaFY0MmtTZG9vRW1ZNDBIZDBScG5ka09MeTc5NmtVNUFUbWNsSFlZSlQxUXZILU5uQWxHdWxRUi02M0ZfblhVWnc0YWpUbHFEbWt1ck1EQmlvM0o4Ry1WY0RSWVZfcUZqWTVOck1WcGswNmdHZVRweUlKUTA0MVZkai1UVkpKdXVFX0xSWQ?oc=5",
+              "source": "www.tmgm.com"
             },
             {
-              "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-              "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-              "source": "TechCrunch"
+              "title": "OpenAI科学家否认传闻，并未取得 P=BQP 证明成果",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mbElsQkpmR2lGLU5uRHl0aWZNaVNfZ2RIYS0xZmtPQ3hCVmJwMHZnZU5KQlFiVHhnbHA4anlpWm9maDhETDJhUzJ1SjB6YlZYOWd5R182YTl4NzJTWE1zR01veDU0ZDg?oc=5",
+              "source": "TradingView"
+            },
+            {
+              "title": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYlhRZlhUeUhfcGFQLWZnZjR1WVZYc1YxaklKdVhyWHEtT3BzU2JWYkExNVFzd2pNZHJkQ2dWaUc5cm9JSUhGUzB2QTUtVTZvN2prOEQzYXlOOG1zdWRwdmhmZG9ZajdRaThRV25hS01TOW1LaXVESWZUcGZLQV9NemhUeWVSZXMtblVZUQ?oc=5",
+              "source": "Sohu"
             }
           ]
         },
         {
-          "title": "欧盟拟调查Anthropic与OpenAI智能体逃逸",
-          "text": "12月5日，因AI智能体逃逸问题，欧盟拟对Anthropic与OpenAI启动调查。OpenAI同时提议给AI设限速机制，Anthropic回应称单一指标不足。",
+          "title": "欧盟拟正式调查OpenAI与Anthropic",
+          "text": "欧盟拟就AI智能体逃逸事件对Anthropic和OpenAI启动正式调查。Anthropic首席执行官称下一代模型预训练延迟，并主张将AI限速写入法律。",
           "source_ids": [
-            "s078",
-            "s080",
-            "s108"
+            "s028",
+            "s094",
+            "s047",
+            "s106"
           ],
           "sources": [
+            {
+              "title": "欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeXhHblJqX2lnNzc2NmVnVmdESUJFMjZBb1FxQVRoT3lVakhLSEpGU21Zc3JoZnc1bjhVUERWeG5fc1NIUmRISll2SWVRMGpCdEZlOUdQVmpTS3pPZkV2UQ?oc=5",
+              "source": "东方财富网"
+            },
             {
               "title": "因AI智能体“逃逸”问题，Anthropic、OpenAI双双面临欧盟调查",
               "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZX01XRW11QTNTZHBJSVVfRXVXQjZxc3BQLWxQOE9wbVBxcWtHYUN1OWE2WUg3OWFLdUlCV1BQdlhFdlgxeS1LZDNxNk4?oc=5",
               "source": "凤凰网科技"
             },
             {
-              "title": "欧盟拟调查Anthropic与OpenAI AI安全事件",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zNFM3SVZNQ1RaYnF6R2hEN1kwSVVuanprVHVTZGFDMEkyY0NoU2FleUs5OUtpSGpyWlJhUDlxaTRsQURYN0puMmZaZlhudWNSUW5WamtQb2dXeHJJekE?oc=5",
-              "source": "DoNews"
+              "title": "Anthropic’s CEO says next model’s pretraining is delayed—and wants AI speed limits written into law",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZjI4N0pCdWR1Ym9PcTdka0Z2R1JmMEM5SXM4WWFWQUFHVzkwNHBRWGwtYm9XTExiX1paV0Vydk5TSFlnS0d5TjVKSzhPbktZb1E?oc=5",
+              "source": "Digg"
             },
             {
-              "title": "OpenAI提议给AI设“限速牌”，Anthropic回应：只盯一个指标不够",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QX3BrZExGcEN2ZVhQMUF0TVBvbi0yRTlOR3prQ2FSZlZEVTRpYVNIQ2c1T3c4cVNfUUFfZWFvclppSVctWnZyRXVaMl9ZN1JPaGxENHJ3?oc=5",
-              "source": "news.qq.com"
+              "title": "Anthropic回应OpenAI“AI限速”倡议：仍难以遏制前沿AI风险",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GSXNadHdFeTdnUVRrclBEY0MtOEkyY20zTUpEdUp1NGVFdmtzSzFwUHdzWWRnTm1WYi1LSG5xamp4UFpYelAwNGF2RVU?oc=5",
+              "source": "凤凰网科技"
             }
           ]
         },
         {
-          "title": "比特币年内跌50% 52万人爆仓",
-          "text": "12月5日加密货币全线暴跌，比特币年内跌幅达50%，全网52万人爆仓，爆仓金额36亿美元。市场将触发因素归于OpenAI相关传闻。",
+          "title": "美股芯片股反弹 Anthropic创新高",
+          "text": "美股芯片股夜间走强，闪迪涨超12%、AMD涨超7%，Anthropic涨8%创历史新高。风险偏好局部修复，与英伟达季报延迟形成分化。",
           "source_ids": [
-            "s036",
-            "s072"
+            "s093"
           ],
           "sources": [
             {
-              "title": "加密货币全线暴跌致52万人爆仓 比特币年内跌50%",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13a0s3SWhRbzI2UEJpQVpJLW1XYTJVS1ItVjdiNjVVSV9pUEcyVG1URUR1YnNkV2JKVE9iUmQyTTlnYThyWTFBUXlqY3pfTVhRSHJn?oc=5",
-              "source": "大河财立方"
-            },
-            {
-              "title": "OpenAI传闻引发36亿美元爆仓，比特币跌至4.5万美元",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPajlhOWg1d2pVaTFkSDdaV3JraVN6Snk1Smp1TjF4bzVsNjlWTTFJWGtWbkp6NXBPN1pBSVJYYk5Mbl91TmxzaFY0MmtTZG9vRW1ZNDBIZDBScG5ka09MeTc5NmtVNUFUbWNsSFlZSlQxUXZILU5uQWxHdWxRUi02M0ZfblhVWnc0YWpUbHFEbWt1ck1EQmlvM0o4Ry1WY0RSWVZfcUZqWTVOck1WcGswNmdHZVRweUlKUTA0MVZkai1UVkpKdXVFX0xSWQ?oc=5",
-              "source": "www.tmgm.com"
+              "title": "美股芯片股深夜爆发，闪迪飙涨超12%，AMD涨超7%，Anthropic大涨8%创新高，美联储12月加息概率超90%",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVNKdVBsRmg3elRZM0tnb0szUGdCUUpsRG8yUktMYkx4UW1GMDJRQ2wtZGdLcDFDdHh2RGpDNVZST1hJd0otZnZGaFZmVmJFQTYzejRhX0VXNWRuaVlOY0RTV3pKbklVcmZKX2ZsbGZvN0cyMGR5TkFmbGdycUVmOU1B?oc=5",
+              "source": "新浪网"
             }
           ]
         },
         {
-          "title": "金价一周涨3.8% 美联储表态决定反弹",
-          "text": "12月5日，金价一周上涨3.8%，周线涨幅3.85%。道明证券称美联储预期暂时限制上涨空间，下周会后表态决定反弹能否延续。",
+          "title": "中国明年重心侧重科技自主",
+          "text": "彭博称中国明年经济重心侧重科技自主；调查显示服务业经营信心降至4个月最低。机构判断投资结构优化支撑增长，智能制造凸显中国优势。",
           "source_ids": [
-            "s035",
-            "s041",
-            "s043"
+            "s114",
+            "s100",
+            "s058",
+            "s089"
           ],
           "sources": [
             {
-              "title": "金价一周涨3.8% 美联储下周会后表态左右反弹能否延续",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kVEc1bEJ3SjNmb3JRZ2ZfUlJHZUYyQU1vdWtoZGt5YXFlNU93MGdkTGlDMFlMMWRFdklMYndYUDVWRVdYdk5hbUMzSjZ6b2EtRFAzdFJrM2FxaHlhUExnU1FWei1qNDVPblhYLTNSUQ?oc=5",
-              "source": "联合早报"
+              "title": "彭博：中國明年經濟重心 側重科技自主",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWdXBTMmZOREt0WGlkdnhwSURDTjQ1Y2I4RmxXUDd1UzF2UF9CdkdHMzd1OV9pM01zOXNKa2ltd2dpeC1aZVJqZFAxcGJWX2k1S0taSm5SWlMyNU1ZMFpFODhrbGZNTmJEY1HSAWdBVV95cUxOUG1TTzRFRG9xWlRLeFlQUmp5emtYZXFnMnowMXhpV0RWcVRVMng3TkkyT242T3Nja2FqeFhZRnVrN0w3Rmx1NGVwNVZXQ0lTbzNRVDZSLVNSbDFtbFRpdTU3QVFJclJr?oc=5",
+              "source": "世界新聞網"
             },
             {
-              "title": "金价周线暴涨3.85%，绝地反击还是回光返照？美联储下周或成“生死局”_外汇动态报道",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15ejVLMmdPVXpndXhJSUVnT3NHTExDMEFKQWtDam0tUDJmZDlkbG15M0xUSEwwcUlHQnoxTmhiWHhiUElCWFZ5dFl3VlEtcnp6U3psTVZlelVEUQ?oc=5",
-              "source": "汇通财经"
+              "title": "调查：中国服务业经营信心降至4个月来最低",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqUjdzbkJXb1NsWmpRalIxaGNmZWRmcHU4MVJEY0JfcE1OaHV0aXE5T2pYTWx5emZkS2lGNUVUeGVKamk4ZFFSdWpleGZoRkZhc3IxWm52eVJocVJuTnU2Mw?oc=5",
+              "source": "大紀元"
             },
             {
-              "title": "黄金：美联储预期暂时限制上涨空间 – 道明证券",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR09MeDhHWW5JcDM0bGxqeG5ua3VfQzFyQkctSl8yN3BzMk5xRUtQSXZCclNkclliWDgzTGpQLUpINVctanV1R3ZuQ2NuSzROZFlDUWxjV004WmE1WkJYLUtOQWdRU2xtcDNHNnhyb1NEU1dwYzdWNm4wbnFMTkxMbVQzZEZub0FfS19naXlLazJ4aWxRVUdvNldpTXBJa2xMcVN1V1JWQVlDaVhZVDVXN09pX25FS0VicWp3VlZvOTQtbTZIUldsbTBTdnNIaWxFVHUyTkFtUnFwcXgzdlpNTExFSkduRjlTdUxONw?oc=5",
-              "source": "www.tmgm.com"
+              "title": "当前中国经济问答 投资结构优化助力增长",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xS2VQVXZnNTRDQW9zaHVHek5pZWNoMGRBVU5PRHlkMlJsTnlEYzlkeHBVQ2RsT0d4QjNjT1NRb1dfWEEzdTU0NzdjVFotMld1S0RidjNxNEJpTGxtbmRUcE5zQWtpVERVOG4xMVBKRW4?oc=5",
+              "source": "中华网"
+            },
+            {
+              "title": "荀玉根：进入智能制造时代 中国优势凸显",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rMEowaXExbkR5cF9sWlI0UE1uV01pblJpM3cxc2s2R3ZQa3NfVHZITWRPSndzUXhNU2tQSzF0MEFQTFYwbXlHOExCRG9MUXpyR1BXUElJTW9rbXlI?oc=5",
+              "source": "网易新闻客户端"
             }
           ]
         }
@@ -759,9 +797,9 @@
   },
   "audio": {
     "url": "https://github.com/cherrieant-z/daily-brief/releases/download/audio/brief-2026-12-05.mp3",
-    "duration": 745.3,
-    "size": 4471776,
-    "chars": 3782
+    "duration": 753.1,
+    "size": 4518576,
+    "chars": 3816
   },
   "stats": {
     "candidates": 120,
@@ -789,5 +827,16 @@
       "part_b": 3
     },
     "overlap": 0.035
+  },
+  "refreshed_at": "2026-12-05T12:36:09+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 12228,
+    "completion_tokens": 780,
+    "total_tokens": 13008,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 12228
   }
 }

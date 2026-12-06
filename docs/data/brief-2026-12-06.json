@@ -37,7 +37,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhU3ZZNjFMV1ZNaXAxUzNFOXp4Qno3eERIUkllcnlzU1ZXclg4YS1qTnFUcVhfbGhRR0N4TUFScktnWV9VOWxpTzhVS012WGFsVXZfSXVR?oc=5",
                 "source": "腾讯新闻"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月6日，两家公司给出明确时间表：将后量子密码技术迁移的完成节点提前至2027年上半年底之前，并呼吁行业加快向后量子密码迁移。此前该项迁移并未设定如此靠前的时间要求。",
@@ -63,7 +64,8 @@
                 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LMnJlTVpJQ2FHRTNoTHkya0MtNWNqV3BsLWY1cHBpQnBTLTFzWVY0Qk9vYUxEVkVPbVhONGVIUjhwdGtEMWZzWXd4VHo0LTJteTlVMXRyaTVrWDlQTlphQ1dIUW84ek9RamFyQzFmQ3E?oc=5",
                 "source": "英为财情 Investing.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月6日，两家公司同时宣布加强对最强模型的管控，不公开本次密码学研究的具体方法，理由是防止能力被滥用。声明强调该弱点当前暂不构成现实威胁，但需要提前升级。",
@@ -83,7 +85,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1OT0hIRTZZM2RSQ1k0RFJyLXU0NDRxMUZ0VGZvdEQ0UzZwQ2hxNEpJODBxT25JOFdtNEo3QWFTb3B0Tjg?oc=5",
                 "source": "爱范儿"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月6日，市场层面已出现连锁反应，数字资产报道将量子安全与美联储政策风险并列为压制因素，XRP当日小幅上涨。同期比特币此前因AI加密漏洞传闻单日下跌14%。",
@@ -97,7 +100,8 @@
                 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb09FMFNjbUlOeXJDSUN1UUxjdzBDZ3BtYXhPWHg2M2pKV09zNHB2VmxfWTdhSzFKX3ZMdnhJc0s0NUI3a0JHbGRCNHVxMFItWVhFdU1IOTBoUEVhazBKUC1PeWdNcUM3MG4wZHUzTk9YUzQzRWlEMW5BRFBSREpySDFITWJzSXptSnpET1FkTUx2TjNMckRCVHdEWjBZZw?oc=5",
                 "source": "Traders Union"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -105,19 +109,22 @@
             "text": "这件事改变的是安全预算的时间结构。过去后量子迁移被视为2028年之后的远期议题，现在被两家头部模型公司压缩到2027年上半年，意味着采购合同、TLS证书、加密库依赖的替换周期要整体前移约一年。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "对使用API与云服务的中小经营者，直接风险不在算法本身，而在供应商单方面升级带来的兼容性中断。需要核对的事项有三项：现有系统是否依赖被点名的旧加密套件、供应商的迁移公告是否给出具体日期、合同中的安全责任条款是否覆盖迁移期故障。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "需要区分事实与叙事。两家公司明确表示该弱点暂不构成现实威胁，且研究方法封存，外部无法独立验证严重程度。当前可核实的只有时间表与管控动作，不是已被利用的攻击事件。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -210,7 +217,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
                 "source": "财联社"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月6日，21财经报道，市场讨论已转向加息节奏的延续性，即下周加息之后明年是否继续加息。此前12月5日公布的11月非农就业人口减少6000人、前两月合计下修7.8万人，未能逆转加息预期。",
@@ -224,7 +232,8 @@
                 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakNMTXJ0RklkR2kwNGRkbnRfbk9TLTVRTURDd1VZZG1LQ1Q2RUt5TjJHQ01LeUJJaFgwS3dibWNzY0toaGN4VEJMbjRnS1ZnLTA0QXRVbU1HaXBZdkVYUG9rZGtFcFJ0dGhjc1pPXzlIVkNGTW5oUm92NUlpTXZPak9nTUxuLWVpaXN5TFBCZw?oc=5",
                 "source": "21财经"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月6日，中华网引述专家判断，美联储未来数月内可能连续加息，支撑因素为经济韧性与AI投资。同日Qatar Tribune将本轮政策转向描述为紧缩回归、通胀范围扩大。",
@@ -244,7 +253,8 @@
                 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnVlY3NvZVBWYWxiSERQNEt1R2o3QXhTekRidjF1R1lmQVpvOUN3S1dNU05qdnZOdWFMcDJSQ2d3XzNDemstSEVFOUNIQUxxV0trekVfd0cwZVB0T0xNWE9LYldnU21fWTgwNGRRNUM5MmtoS0lxSGxheUhncmhidkZtU0FvVWVvZmhuNF9rQ0JvZENWclM2LUZ3bk1Za29kSG5uZDdnRXRySW5rMUpz?oc=5",
                 "source": "Qatar Tribune"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月6日，高盛观点被引述为股票、债券、汇率以及美联储均成为AI交易的衍生品。同日另有报道称特朗普要求美联储降低利率，与市场加息预期方向相反。",
@@ -264,7 +274,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIcGR3NW5Wa2lyTDNDeFpXaUF1RnliQS1hbXpoLTFDTmpYTzNHbWZrSWFYQk1IMUMwTnZfdEFHS0t1dDBQdDZyUQ?oc=5",
                 "source": "财联社"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -272,19 +283,22 @@
             "text": "负非农没有改变加息预期，说明当前政策反应函数的重心在通胀而非就业。对经营者而言，这意味着融资成本的下降时点被继续推后，明年的资金计划应按利率高位维持更长时间来测算。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "需要盯住的是预期分歧本身。市场押注加息，特朗普公开要求降息，两者方向相反，决议公布前后的资产波动会放大。持有美元负债或以美元计价采购的企业，应在决议前完成必要的锁汇与额度确认。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "AI投资被列为支撑经济韧性的因素之一，与AI交易主导股债汇的表述形成同一逻辑链：利率路径与AI资本开支预期已相互绑定，单一数据点对市场的影响被削弱。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -351,85 +365,87 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "12月6日，市场焦点集中在美联储12月议息会议。华尔街已普遍预期本周加息25个基点，美国11月非农就业人口减少6000人，并未改变这一判断。国内政策重心转向内需与算力基础设施：央行副行长表态扩大内需、提振消费，武汉将年度算力券补贴总额提高至1亿元。产业层面，OpenAI与Anthropic罕见联合披露，在测试未发布模型时发现互联网密码学底层弱点，将后量子密码迁移提前至2027年上半年。OpenAI年化营收约500亿美元、增长停滞，AI交易的估值逻辑正被重新定价。",
+      "summary": "12月6日盘前，海外主线是超级央行周：美联储12月议息会议临近，市场普遍预期加息25个基点，瑞银进一步预计年内加息两次，特朗普则公开要求美联储降息，政策预期出现分歧。国内政策端继续向内需与算力倾斜：央行副行长表态扩大内需、提振消费，武汉将年度算力券补贴总额提至1亿元。产业层面，中国电信发布基于8192张昇腾910C训练的千亿参数MoE模型Xing4.1-Preview，国产算力承载大模型训练路径落地。风险侧，OpenAI与Anthropic联合披露AI发现互联网加密技术底层弱点，将后量子密码迁移提前至2027年上半年，安全合规改造窗口收窄。",
       "trends": [
         {
-          "label": "加息预期锁定",
-          "text": "华尔街与华泰证券均预计12月FOMC加息25个基点。非农减少6000人、前两月下修7.8万人，未动摇紧缩路径。融资成本上行将直接压缩一人公司与SaaS企业的估值与再融资空间。"
+          "label": "加息路径分歧",
+          "text": "市场普遍预期12月加息25个基点，瑞银预计年内加息两次，特朗普公开要求降息。政策预期分歧推高利率波动，直接压缩高估值科技股与SaaS企业的再融资空间。"
         },
         {
-          "label": "算力补贴下沉",
-          "text": "武汉将年度算力券补贴总额提至1亿元，中电信发布基于昇腾超节点训练的千亿参数MoE模型Xing4.1-Preview。地方补贴加国产算力供给，降低中小团队模型调用与训练的单位成本。"
+          "label": "国产算力闭环",
+          "text": "中国电信Xing4.1-Preview以8192张昇腾910C完成千亿参数MoE训练，武汉算力券年度补贴提至1亿元。国产芯片加地方补贴，压低中小团队训练与推理的单位成本。"
         },
         {
           "label": "密码迁移倒逼",
-          "text": "OpenAI与Anthropic确认AI在测试中发现密码学底层弱点，承诺2027年上半年底前完成后量子密码迁移。企业侧安全合规改造窗口收窄，加密与身份认证类工具将迎来替换需求。"
+          "text": "OpenAI与Anthropic确认AI在测试未发布模型时发现密码系统底层数学弱点，迁移时点提前至2027年上半年。企业加密与身份认证改造窗口收窄，替换需求前置。"
         }
       ],
       "briefs": [
         {
-          "title": "OpenAI与Anthropic联合披露密码学弱点",
-          "text": "12月6日，两家公司发表联合声明，称研究人员在测试尚未发布的AI模型时发现部分互联网加密技术存在弱点，研究结果已封存，并将后量子密码迁移提前至2027年上半年。",
+          "title": "瑞银预计美联储年内加息两次",
+          "text": "12月6日，瑞银在非农数据与鹰派表态后预计美联储年内加息两次；华泰证券预计12月加息25个基点。加息节奏预期上移，抬升全球美元融资成本。",
           "source_ids": [
-            "s024",
-            "s026",
-            "s027",
-            "s054"
+            "s071",
+            "s091",
+            "s056"
           ],
           "sources": [
             {
-              "title": "OpenAI与Anthropic发表联合声明：研究人员在测试尚未发布的AI模型时，发现用于保护互联网安全的部分加密技术中存在弱点",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC11amswd1RlOXhCSmYxMDhUbVZROW55eWxFZHVrOE1kRTg2clRDQnZJVnh0bWtHVzBmbThzMmdyTy1pWUZFcFVTcWo1akF2TWZPTlNnWkFLbXZLSjhIeWxzemR3OWx1d1NwUVJjd3g4WU1rV1FKVWNnc08talUxVTNWQzhRVVFf?oc=5",
-              "source": "Sohu"
-            },
-            {
-              "title": "OpenAI、Anthropic联合发声：确认发现部分互联网密码技术弱点，将提前升级密码技术",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TU29kY3V1Q3gtdXJuMU0xY2xPSkRRbFI0b0NKaVFMdjNaX2dRSXVnTUh1aDBXVzA0YXNYQnZ2OHJtQVJhQzdSR0pkejlRTGt6Z3J0TWdvbElsUEdrUUVLMQ?oc=5",
-              "source": "ThePaper.cn"
-            },
-            {
-              "title": "OpenAI与Anthropic发现部分互联网密码算法存在弱点 将安全升级提前至2027年上半年",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxM1lNVHVKanN1T283UllGQ0pPRW8xUHd3LXdNY3RVMlR5MndoU3Q5aHNlM3JRWkJ1X29nd05GczRKbm9qUWRPUjZrVmZIdw?oc=5",
-              "source": "美南新聞"
-            },
-            {
-              "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90dDNSMWV3Qy1zNFBkdVlzMnNhd2hmQVdzbWw4SkhSMFhlVFZPQVpiQjkwWHdXcU9iMkxHQlBSYzd6dTJoV3F6RlBB?oc=5",
-              "source": "全天候科技"
-            }
-          ]
-        },
-        {
-          "title": "华尔街预期美联储本周加息25个基点",
-          "text": "12月6日，华泰证券发布12月FOMC前瞻，预计加息25个基点；财联社报道华尔街已普遍相信本周加息。此前11月非农减少6000人未改变紧缩判断。",
-          "source_ids": [
-            "s049",
-            "s081",
-            "s023"
-          ],
-          "sources": [
-            {
-              "title": "华泰证券12月FOMC前瞻：预计将加息25bp",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lSU9udloxN1Zfc2RDZHhYNFU3SXVVQ2dBOG45bnpFNWt6cUlRLVp1QjFXM25SeWYtbXk3T0lHZ2RoaWdZa21wT2UwVU0xWjBBZ2w3cXE4MFY?oc=5",
-              "source": "36Kr"
-            },
-            {
-              "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
+              "title": "非农强劲叠加鹰派表态 瑞银预计美联储年内加息两次",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nVWhydzlXRzhxSDJ3dFNUMlg4b25RVERkcGJiS3Z4NHlRX05ZQWNHOU4yRF9iMGM3ek4xZGtIR0lxREpPNDl6dw?oc=5",
               "source": "财联社"
             },
             {
-              "title": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakNMTXJ0RklkR2kwNGRkbnRfbk9TLTVRTURDd1VZZG1LQ1Q2RUt5TjJHQ01LeUJJaFgwS3dibWNzY0toaGN4VEJMbjRnS1ZnLTA0QXRVbU1HaXBZdkVYUG9rZGtFcFJ0dGhjc1pPXzlIVkNGTW5oUm92NUlpTXZPak9nTUxuLWVpaXN5TFBCZw?oc=5",
-              "source": "21财经"
+              "title": "华泰证券12月FOMC前瞻：预计将加息25bp",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4RlNBNnVzMHBZUWVRUF9tNUg5N0d4UU80T3Z6V2Q1ZHBqZk1uYTF0dXZZUnA2bkxOVHp5LXhTTzBpTlgzZWw0Z3pzM0N5Q3FqRUQ2M3RzRS1GQlhyNXVtYw?oc=5",
+              "source": "36Kr"
+            },
+            {
+              "title": "US Federal Reserve expected to raise rates by 25 basis points to combat inflation",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82elB0NldxaDFkY0Y4N2h5WXBLS3RVdkxSNm1wUDRVdGFMWm5qWm5kaU1JWEtTTjRnTDlHajVWT0FTc252eUdRd0VMdC1rZGlqY3B4RE1jZlE?oc=5",
+              "source": "TRT World"
             }
           ]
         },
         {
-          "title": "武汉算力券年度补贴总额提至1亿元",
-          "text": "12月6日，武汉升级算力券政策，年度补贴总额提高至1亿元，用于降低企业算力使用成本。补贴直接作用于中小团队的模型训练与推理支出。",
+          "title": "特朗普要求美联储降低利率",
+          "text": "12月6日，特朗普公开要求美联储降息，同日黄仁勋出席美国参议院听证会。行政层与市场紧缩预期背离，加大议息会议前的政策不确定性。",
           "source_ids": [
-            "s066"
+            "s110"
+          ],
+          "sources": [
+            {
+              "title": "黄仁勋出席美国参议院听证会 特朗普要求美联储降低利率 | 环球市场",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIcGR3NW5Wa2lyTDNDeFpXaUF1RnliQS1hbXpoLTFDTmpYTzNHbWZrSWFYQk1IMUMwTnZfdEFHS0t1dDBQdDZyUQ?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "中电信昇腾训练千亿MoE模型",
+          "text": "12月6日，中国电信发布星辰大模型Xing4.1-Preview，采用8192张昇腾910C训练，为全国产全自主路径。国产算力承载千亿参数训练得到验证。",
+          "source_ids": [
+            "s038",
+            "s072"
+          ],
+          "sources": [
+            {
+              "title": "全国产、全自主！中国电信星辰大模型Xing4.1-Preview发布：8192张昇腾910C训练_大风号",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5laGhiSm0xaklPQlVNbXJHSHhUYlhDNU5hRi1qZWhXanYwQWtZdkI1WXhMUFd5LUpGVDh4R3Z4U1dYTlM5SDZNZWpTMWs?oc=5",
+              "source": "凤凰网"
+            },
+            {
+              "title": "中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lVTFJaXU3TUdES2Q5eG45ek1LMGwwMmtpM05oX01jTXZRRUJyejVNNGx0UWRscFloQUdNT1hEYTlPcU9tVDBaRXdyWGQzN050VE9R?oc=5",
+              "source": "大河财立方"
+            }
+          ]
+        },
+        {
+          "title": "武汉算力券年度补贴提至1亿元",
+          "text": "12月6日，武汉升级算力券政策，年度补贴总额提高至1亿元，用于降低企业算力使用成本。补贴直接作用于中小团队模型训练与推理支出。",
+          "source_ids": [
+            "s111"
           ],
           "sources": [
             {
@@ -440,25 +456,11 @@
           ]
         },
         {
-          "title": "中电信发布千亿参数MoE大模型",
-          "text": "12月6日，中电信发布基于昇腾超节点训练的千亿参数MoE大模型Xing4.1-Preview，国产算力承载大模型训练的路径进一步落地。",
-          "source_ids": [
-            "s032"
-          ],
-          "sources": [
-            {
-              "title": "中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lVTFJaXU3TUdES2Q5eG45ek1LMGwwMmtpM05oX01jTXZRRUJyejVNNGx0UWRscFloQUdNT1hEYTlPcU9tVDBaRXdyWGQzN050VE9R?oc=5",
-              "source": "大河财立方"
-            }
-          ]
-        },
-        {
           "title": "央行副行长表态扩大内需提振消费",
-          "text": "12月6日，央行副行长公开表示进一步扩大内需、大力提振消费。同日央行与国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议。",
+          "text": "12月6日，央行副行长表示进一步扩大内需、大力提振消费。同日央行与国际货币基金组织联合举办人工智能、货币政策和金融稳定高级别会议。",
           "source_ids": [
-            "s056",
-            "s071"
+            "s101",
+            "s114"
           ],
           "sources": [
             {
@@ -474,28 +476,28 @@
           ]
         },
         {
-          "title": "特朗普称不在美设厂最高征300%关税",
-          "text": "12月6日，特朗普放话，未赴美设厂的企业可能面临最高300%关税。该表态针对制造业回流，直接影响出口型供应链的选址决策。",
+          "title": "AI发现加密底层弱点并提前迁移",
+          "text": "12月6日，OpenAI与Anthropic联合声明，称测试未发布模型时发现密码系统底层数学弱点，研究结果封存，后量子密码迁移提前至2027年上半年。",
           "source_ids": [
-            "s074",
-            "s093",
-            "s095"
+            "s073",
+            "s099",
+            "s105"
           ],
           "sources": [
             {
-              "title": "特朗普祭最狠关税 放话企业不赴美设厂恐遭课300％关税",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ONGpFdl9TLUNuR181azZ0YVVnSm5hX2FqQ1dRT3ZpM2FuVEFoZS1COVQ5VDZkWGF4WmpobFVfcDVTR0VUUzZkSzZfOHBrUQ?oc=5",
-              "source": "诗华日报"
+              "title": "OpenAI与Anthropic联合声明：发现密码系统底层数学弱点",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5LWREUmxaVG1rUUp2aU9sY0RsVHYtdi01M2Z2WHdJaUdVWGRzVFh1bC1FT19SMWF1RlhuYjBlWTlYU1ZXRkN4RTBpOEF5V2NqS3lrcGtCdG8zX1BzT3dnZQ?oc=5",
+              "source": "ThePaper.cn"
             },
             {
-              "title": "川普警告 未赴美设厂企业恐面临300%关税",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6RFdfT3FUdzJOemIwbnA4X0RYS1lFWG94aFFGamdsVjExbzFhbi1kMVNtNE0tRno4c21vWDJOVHJhcWxOdTluRWhiRm9BX2ozVzJXVl83NG9RNm1RMXUzaXV3?oc=5",
-              "source": "焦点新闻"
+              "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90dDNSMWV3Qy1zNFBkdVlzMnNhd2hmQVdzbWw4SkhSMFhlVFZPQVpiQjkwWHdXcU9iMkxHQlBSYzd6dTJoV3F6RlBB?oc=5",
+              "source": "全天候科技"
             },
             {
-              "title": "特朗普再放话 不在美国设厂最高征300%关税",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXYk90NDg5VjU4bzZDY0hLNG5sWm5oVUxaaW1rVE9leEMxdXYyTjBia2gtZDZkQVVCN0JtQjhrUGZVMW9FRVBiNWhpNWxaMm5RMUJYcV9EUmZzdE9Pd1BvTFNxRQ?oc=5",
-              "source": "e南洋"
+              "title": "Anthropic与OpenAI联合声明加快后量子密码迁移",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FV0dvME85dTR6aGdrWkhwOGo4Ul9DaktVMGpBdDRrNDgtWU85b1F1alJNQkpKcWFqS01zRzJ3a1k3SWV1SlI2VHFTX1MyXzF4SlUxaFpXcGJfamZsSzUzVnhLTmV6dVJIdUNBVG1nbTg?oc=5",
+              "source": "新浪网"
             }
           ]
         }
@@ -620,9 +622,9 @@
   },
   "audio": {
     "url": "https://github.com/cherrieant-z/daily-brief/releases/download/audio/brief-2026-12-06.mp3",
-    "duration": 768.0,
-    "size": 4607856,
-    "chars": 3800
+    "duration": 768.5,
+    "size": 4610880,
+    "chars": 3787
   },
   "stats": {
     "candidates": 120,
@@ -654,5 +656,16 @@
       "part_b": 1
     },
     "overlap": 0.018
+  },
+  "refreshed_at": "2026-12-06T12:09:10+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 11604,
+    "completion_tokens": 748,
+    "total_tokens": 12352,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 11348
   }
 }

@@ -130,19 +130,33 @@ def _join(items: list[str]) -> str:
     return "".join(x if x.endswith(("。", "！", "？", "；")) else x + "。" for x in items)
 
 
-def audio_src(rec: dict[str, Any], base: str = "") -> str:
+def _audio_name(rec: dict[str, Any]) -> str:
+    """从记录里取音频文件名。
+
+    历史记录可能存的是 Release 绝对地址（release-assets 域名国内不可达），
+    这里只取文件名，统一由 Pages 分发；若显式配置了 AUDIO_BASE_URL 才用外部地址。
+    """
     url = (rec.get("audio") or {}).get("url") or ""
-    if url.startswith("http"):
-        return url
-    return f"{base}audio/{Path(url).name}"
+    return Path(url).name if url else ""
+
+
+def audio_src(rec: dict[str, Any], base: str = "") -> str:
+    name = _audio_name(rec)
+    if not name:
+        return ""
+    if CONFIG.audio_base_url:
+        return f"{CONFIG.audio_base_url}/{name}"
+    return f"{base}audio/{name}"
 
 
 def absolute_audio(rec: dict[str, Any]) -> str:
-    url = (rec.get("audio") or {}).get("url") or ""
-    if url.startswith("http"):
-        return url
+    name = _audio_name(rec)
+    if not name:
+        return ""
+    if CONFIG.audio_base_url:
+        return f"{CONFIG.audio_base_url}/{name}"
     site = CONFIG.site_url
-    return f"{site}/audio/{Path(url).name}" if site else f"audio/{Path(url).name}"
+    return f"{site}/audio/{name}" if site else f"audio/{name}"
 
 
 def build_tts_text(record: dict[str, Any]) -> str:
@@ -366,7 +380,7 @@ def render_index_json(records: list[dict[str, Any]]) -> str:
         "title": rec["brief"]["features"][0]["title"],
         "quote": rec["brief"]["quote"]["text"],
         "duration": rec["audio"]["duration"],
-        "audio": rec["audio"]["url"],
+        "audio": f"audio/{_audio_name(rec)}",
         "url": f"d/{rec['date']}.html",
     } for rec in records]
     return json.dumps(payload, ensure_ascii=False, indent=2)

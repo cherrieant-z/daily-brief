@@ -120,6 +120,14 @@ a:active { opacity: .7; }
 .speeds { display: flex; gap: 5px; margin-left: auto; }
 .speed.on { background: var(--ink); border-color: var(--ink); color: #fff; }
 
+.play-error {
+  margin: 10px 0 0; padding: 8px 10px;
+  font-size: 12.5px; line-height: 1.6;
+  color: var(--accent); background: var(--accent-soft);
+  border-left: 3px solid var(--accent); border-radius: 3px;
+}
+.play-error[hidden] { display: none; }
+
 /* ---------- 内容 ---------- */
 main { padding-top: 8px; }
 .block { padding: 26px 0 6px; border-bottom: 1px solid var(--rule); }

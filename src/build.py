@@ -130,23 +130,34 @@ async def produce_audio(date_str: str, brief: dict[str, Any], args: argparse.Nam
     else:
         info = await tts.synthesize(tts_text, audio_path, CONFIG.voice, CONFIG.rate)
 
+    # 播放地址一律用相对路径，由 Pages 分发（github.io 国内可达）；
+    # Release 仅作 Actions 内部持久备份，绝不写进页面，否则手机拉不到会点不动。
     url = f"audio/{audio_path.name}"
     if not args.fixture and not args.no_upload:
         published = await publish.upload(audio_path, audio_path.name)
         if published:
-            url = published
-            log(f"      已上传 Release：{published}")
+            log(f"      已备份 Release：{audio_path.name}")
         elif publish.enabled():
-            log("  ! Release 上传失败，回退为 Pages 相对路径")
+            log("  ! Release 备份失败，音频仅随 Pages 部署")
         else:
-            log("  ! 未配置 GH_TOKEN，音频仅存本地 docs/audio")
+            log("  ! 未配置 GH_TOKEN，音频仅随本地 Pages 部署")
     return {"url": url, "duration": info["duration"], "size": info["size"], "chars": info["chars"]}
 
 
 # ---------------------------------------------------------------- 渲染
 
-def render_all() -> list[dict[str, Any]]:
+async def render_all() -> list[dict[str, Any]]:
     records = prune(load_records())
+    # Pages 只部署工作区里真实存在的文件，而 mp3 不入 git，
+    # 干净的 checkout 里 docs/audio 是空的，必须先从 Release 回填历史音频，
+    # 否则除当天之外的历史期数全部 404。
+    wanted = {Path(r["audio"]["url"]).name for r in records if r.get("audio")}
+    try:
+        fetched = await publish.download_missing(AUDIO, wanted)
+        if fetched:
+            log(f"  从 Release 回填音频 {len(fetched)} 个：{'、'.join(fetched)}")
+    except Exception as exc:  # noqa: BLE001
+        log(f"  ! 回填历史音频失败：{type(exc).__name__} {exc}")
     render.copy_web_assets()
     render.render_site(records)
     (DOCS / "feed.xml").write_text(render.render_feed(records), encoding="utf-8")
@@ -223,7 +234,7 @@ async def run_full(date_str: str, existing: list[dict[str, Any]], args: argparse
     write_record(record)
 
     log("[4/6] 渲染静态页面与 RSS…")
-    records = render_all()
+    records = await render_all()
 
     log("[5/6] 自检…")
     checks = {
@@ -279,7 +290,7 @@ async def run_incremental(date_str: str, existing: list[dict[str, Any]], args: a
     write_record(record)
 
     log("[4/4] 重新渲染…")
-    records = render_all()
+    records = await render_all()
     log(f"      完成，共 {len(records)} 期")
     return 0
 
@@ -305,7 +316,7 @@ async def run_rerender(date_str: str, existing: list[dict[str, Any]], args: argp
     write_record(rec)
 
     log("[2/3] 渲染静态页面与 RSS…")
-    records = render_all()
+    records = await render_all()
 
     log("[3/3] 完成。")
     log(f"      页面：{DOCS / 'index.html'}")

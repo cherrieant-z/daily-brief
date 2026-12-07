@@ -29,9 +29,47 @@
     playBtn.setAttribute('aria-label', on ? '暂停' : '播放');
   }
 
+  // 失败必须让人看见：以前 play() 的 rejection 被空 catch 吞掉，
+  // 音频域名不可达时用户只看到「点了没反应」，无法判断是网络还是页面坏了。
+  var errEl = document.getElementById('playError');
+  var errTimer = null;
+
+  function showError(msg) {
+    setPlaying(false);
+    if (!errEl) return;
+    errEl.textContent = msg;
+    errEl.hidden = false;
+    clearTimeout(errTimer);
+    errTimer = setTimeout(function () { errEl.hidden = true; }, 8000);
+  }
+
+  function playOrReport() {
+    var p = audio.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(function (err) {
+        var name = (err && err.name) || '';
+        if (name === 'NotAllowedError') {
+          showError('浏览器拦截了自动播放，请再点一次播放键');
+        } else if (name === 'AbortError') {
+          // 用户连续点击或拖动进度导致的取消，不算错误
+        } else {
+          showError('音频加载失败，请检查网络后重试');
+        }
+      });
+    }
+  }
+
+  audio.addEventListener('error', function () {
+    var code = audio.error && audio.error.code;
+    var msg = code === 4
+      ? '音频地址不可用（404 或跨域被拦），请稍后重试'
+      : '音频加载失败，请检查网络后重试';
+    showError(msg);
+  });
+
   playBtn.addEventListener('click', function () {
     if (audio.paused) {
-      audio.play().catch(function () {});
+      playOrReport();
     } else {
       audio.pause();
     }
@@ -135,7 +173,7 @@
       ] : []
     });
     var handlers = {
-      play: function () { audio.play().catch(function () {}); },
+      play: function () { playOrReport(); },
       pause: function () { audio.pause(); },
       seekbackward: function (d) {
         audio.currentTime = Math.max(0, audio.currentTime - (d.seekOffset || 15));

@@ -1,11 +1,20 @@
 # -*- coding: utf-8 -*-
-"""音频发布：走 GitHub Release 资产，避免 mp3 进入 git 历史。
+"""音频存储：Release 只做 Actions 内部备份，播放地址一律走 Pages。
 
-为什么不直接放 docs/audio：
-16 分钟音频约 5MB，一天一版，git 历史压不掉；一年 2GB，两年逼近仓库上限。
-Release 资产不进版本历史，且支持 Range 请求，播客客户端与手机播放器都能正常拖动进度。
+为什么不再把 Release 地址直接给页面：
+Release 的 download 地址会 302 到 release-assets.githubusercontent.com，
+这个域名在国内网络普遍不可达，手机点播放会直接失败（12-07 实测：
+带代理也 21 秒超时）。而 github.io 走 Pages CDN，国内可访问。
 
-未配置 GH_TOKEN / GITHUB_REPOSITORY 时（本地调试）自动退化为相对路径，不影响预览。
+为什么也不把 mp3 提交进 git：
+一天一版约 4.6MB，git 历史压不掉，一年 2GB。
+
+所以采用「Release 存底 + 构建时回填 + Pages 分发」：
+1. 当天生成 mp3 后上传 Release 做持久备份（不进 git）；
+2. 每次构建先从 Release 把最近 N 天缺失的音频下载到 docs/audio/；
+3. Pages 部署产物（artifact）天然包含 docs/audio/，手机从 github.io 取流。
+
+未配置 GH_TOKEN / GITHUB_REPOSITORY 时（本地调试）跳过备份，音频留在本地 docs/audio。
 """
 from __future__ import annotations
 
@@ -116,3 +125,51 @@ async def prune(keep: set[str]) -> list[str]:
             if await _delete_asset(client, asset["id"]):
                 removed.append(name)
     return removed
+
+
+async def download_missing(audio_dir, wanted: set[str]) -> list[str]:
+    """把 Release 里存在、本地却缺失的音频回填到 docs/audio。
+
+    Pages 只部署工作区里真实存在的文件，而 mp3 不入 git，
+    所以每次构建（干净的 checkout）都必须先把历史音频拉回来，
+    否则除当天之外的历史期数会 404。
+
+    wanted 只包含当前仍被记录引用的文件名，避免把已过期资产重新拉回。
+    """
+    if not enabled() or not wanted:
+        return []
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    have = {p.name for p in audio_dir.glob("*.mp3")}
+    todo = sorted(wanted - have)
+    if not todo:
+        return []
+
+    fetched: list[str] = []
+    async with httpx.AsyncClient(timeout=300, follow_redirects=True) as client:
+        release = await _ensure_release(client)
+        if not release:
+            return []
+        by_name = {a.get("name"): a for a in await _assets(client, release["id"])}
+
+        async def one(name: str) -> str | None:
+            asset = by_name.get(name)
+            if not asset:
+                return None
+            # 用 API 资产地址 + octet-stream，比 browser_download_url 稳定（后者会跨域跳转）
+            resp = await client.get(
+                asset["url"],
+                headers={**_headers(), "Accept": "application/octet-stream"},
+            )
+            if resp.status_code >= 400 or not resp.content:
+                return None
+            (audio_dir / name).write_bytes(resp.content)
+            return name
+
+        for name in todo:
+            try:
+                got = await one(name)
+            except Exception:  # noqa: BLE001
+                got = None
+            if got:
+                fetched.append(got)
+    return fetched

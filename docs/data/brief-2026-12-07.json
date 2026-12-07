@@ -25,7 +25,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ybnRjM1JGb3hoSmw3TXhXdHp5QWF6SV9aWnpCZF85TDJycGlDQ0Qya2pRaGxpUHpVckhKTU1FNXdCRHZBZWVXQnIwVkM?oc=5",
                 "source": "凤凰网科技"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月7日，界面新闻引述两家公司表态，OpenAI与Anthropic将把后量子密码技术迁移的时间表提前至明年上半年，早于原计划。",
@@ -39,7 +40,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZmZmZlFPV2FndGNJUk5ndG5qdllTQUY4QWNvVUhuTFBxbXV0MEJ6Y2xoX3o3MmJvOEgzTTRuejFJaHl3WWNfSGlYNlZsdTM3bkk2VS1qTFE?oc=5",
                 "source": "Jiemian.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月7日，搜狐报道称，两家公司已叫停密码学方向研究，最强模型被紧急撤回，并将实施全面限制措施。华尔街日报同日报道，两家公司同步收紧研究访问权限。",
@@ -59,7 +61,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOVE05Tk5rbHNZUGhHdnhtMXFMT0h6dV9vaWJYTVFEcVp3dDNCRC1TeEFnYzdyZGpCbjJpV0FZNmZrRERIVHBhamxXMnJaUVNUemJmNWhDbVdwY2FGYVZaTkozczdZaVpZZ2JKSmZacXY4TFFKdnZrOURQZDZpcEFjeHNNakpadW9sNThJV0JtdkJzbVdFSHJJWmgxZmMzOXNQNG8wSlNnODBGLWpha1pfaUV2cnFsdFFmQU0yOUJLV1E1eE1kVWpWNUNmUGs1aW1LcFF6endLSzlhaVVKdVVxZ0lkM2hjZExrUVhxeVZ1SGZzUURPWjJ0NW9VOXFDNzFOS1d2S2NBY05ja1pYSnFrdUItYkM4dmFzWUNvNnh1YUFtc2h1SzBYeFlhUmF2WlpPRHp2WlBjQ3poYlU?oc=5",
                 "source": "华尔街日报中文网"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月7日，36Kr报道，比特币止住此前四连跌，市场将反弹与两家公司加快系统迁移的表态相联系。此前一日，比特币因加密漏洞传闻下跌14%。",
@@ -73,7 +76,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9udlhlSjlfZWNSN0ZIeXFLMlZRclpWdUlveWQxcGxIaDFiTWxBNXRNUmJPVEpLMm9iZ05oWTQtbFd3S1p4U2RleVBuRjVIZW9fTjVKNnV2dkwxT2szWGc?oc=5",
                 "source": "36Kr"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -81,13 +85,15 @@
             "text": "事件性质已从技术披露转为监管介入。研究权限、安全许可、发现审查三项叠加，意味着AI用于密码分析的产出将先经政府筛子，再进入公开领域。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "对使用加密基础设施的经营者的直接影响是迁移窗口压缩。后量子迁移提前至明年上半年，依赖旧协议的自建系统、支付链路与密钥管理需重新排期。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月7日，Dimon公开批评AI巨头是「卖灭火器的纵火犯」，并提及全球银行业面临约8300亿新台币的安全重建账单。",
@@ -101,7 +107,8 @@
                 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TQWhkRy1vN3lLanlBVmtCb2hPeEw5S3BTSHVEaEIwMkhsanQ2MkVTeWRxOU9YRGRsanFMSkpscV9ydk42NHVOc25IdHdGY0pBYk1HS1lpeXNVLXRtOFhTN1JSbmhjQVNsXzZwdXdnWS1RSUtEbEE?oc=5",
                 "source": "BigGo Finance"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -170,7 +177,8 @@
                 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5",
                 "source": "The Hill"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月7日，英为财情报道，市场对本周FOMC加息几乎无悬念，本周同时公布2027年点阵图、CPI数据与AI相关财报，构成对美股反弹的三重检验。",
@@ -184,7 +192,8 @@
                 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5",
                 "source": "英为财情 Investing.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月7日，Moomoo与证券之星报道，债市已提前定价最早2027年的降息，12月加息被视为既定事实，全球资产定价之锚出现松动迹象。",
@@ -204,7 +213,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04SzRjZ203cm50NWU4V0tVRXZobG9BWHB2bzFBbkt4YjE3YjhSTDdhSFpCVzJWLThMUWZNNUxPV056TlRBODRBOEE2ZGEwdE14X2ZkcGx5djFNZkdaTlpWaXhCc3c?oc=5",
                 "source": "证券之星"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月7日，欧洲央行管委穆兰表态，12月加息「可能有必要」；共同网独家报道，日本央行将决定加息至1.5%左右。",
@@ -224,7 +234,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uX1ZON1NBdU5YdEFfd1B6SEc3ZlhnODNXQnNicDdyLUNtWGlHYm5QU0FXOGg5TXpTeE9QajB5OF9zOVRZTHV1NGozN0dfd2JjMlJyVGNjTQ?oc=5",
                 "source": "共同网"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -232,13 +243,15 @@
             "text": "总统喊话与市场定价方向相反，说明政治压力未改变机构对通胀路径的判断。对经营者而言，融资成本在2026年内不会因喊话而下行。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "债市抢跑2027年降息，意味着长端利率已部分透支宽松预期。若本周点阵图显示降息晚于市场预期，长端利率存在回摆风险。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月7日，黄金连涨四日，交易员在美联储会议前重新评估降息预期；白银同期反弹6%。",
@@ -258,7 +271,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HTWJJUG9XcmN6cVZvR3N4d0JfMlhLRm9FTjNxUGhfclNpTWxGczFBOUtFMXZUTExRdERyczAwdTNOQVdVbFBGc1JteHJFaGpTR3hubDFYZFNtMVhvUzFGLXBsdlE?oc=5",
                 "source": "cwibc.co.id"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -331,139 +345,139 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "美联储2026年最后一次议息会议本周落地，市场普遍预期加息25个基点，但特朗普公开要求大幅降息，债市已提前押注2027年降息，全球资产定价锚出现松动。国内方面，11月CPI、PPI数据本周公布，央行延续扩大内需取向，地方算力与数字产业补贴继续加码。AI领域出现两条并行主线：OpenAI与Anthropic披露密码学底层弱点并将后量子迁移提前至明年上半年，同时亚马逊发布1.1万亿参数开放权重模型Ergo，开放权重竞争升温。",
+      "summary": "美联储12月议息会议本周落地，市场预期加息25个基点，特朗普公开要求大幅降息，30年国债ETF连续两日净流入约10.11亿元，金价回落至3750美元附近。本周五大央行决议与关键数据集中发布，欧洲央行官员称本月大概率再度加息但节奏克制，日本央行拟加息至1.5%左右。国内算力侧出现实质进展：摩尔线程完成2万卡全功能GPU交付并点亮智算集群，中国电信万亿参数模型Xing在万卡国产集群预训练。AI信用端承压，OpenAI营收增速放缓，软银CDS成本升至2009年以来最高。",
       "trends": [
         {
           "label": "加息预期分化",
-          "text": "12月加息几无悬念，但债市提前定价2027年降息，长端利率与政策利率方向背离，美元承压、黄金连涨四日，跨境结算与美元融资成本需按两条曲线分别测算。"
+          "text": "12月加息25个基点接近共识，但债市已抢跑2027年降息，30年国债ETF两日净流入10.11亿元，长端与政策利率方向背离，美元维持年内高位，黄金回落至3750美元附近，跨境融资需按两条曲线分别测算。"
         },
         {
-          "label": "算力成本上行",
-          "text": "GPU租金一年上涨20%至70%，同时英伟达GPU租金跌10%、大型集群租金上涨，算力采购从单卡比价转向集群利用率与模型路由能力，闲置率直接决定毛利。"
+          "label": "国产算力落地",
+          "text": "摩尔线程完成2万卡全功能GPU交付并点亮智算集群，中国电信万亿参数Xing在万卡国产集群预训练，国产算力从单卡参数转向集群可用率，训练成本与交付周期成为采购核心指标。"
         },
         {
-          "label": "开放权重挤压",
-          "text": "亚马逊发布1.1万亿参数Ergo并推Trainium3SR芯片，Nvidia推Nemotron 4，头部厂商以开放权重争夺推理入口，闭源API定价空间被压缩，应用层迁移成本下降。"
+          "label": "AI信用重定价",
+          "text": "OpenAI营收增速首次放缓，软银CDS成本升至2009年以来最高，甲骨文面临2001年以来最差年份，AI资产从成长股转向信用风险定价，融资成本上行将压缩算力与模型扩张节奏。"
         }
       ],
       "briefs": [
         {
-          "title": "美联储本周议息 加息预期与降息押注并存",
-          "text": "12月7日，市场普遍预期美联储本周加息25个基点，为2026年最后一次决议；债市则提前定价2027年降息，长短期预期分化。",
+          "title": "摩尔线程完成2万卡GPU交付并点亮智算集群",
+          "text": "12月7日，摩尔线程完成2万卡全功能GPU交付，智算集群点亮用于大模型训练，国产算力集群规模进入万卡级，训练侧替代路径进一步具体化。",
           "source_ids": [
-            "s064",
-            "s083"
+            "s049"
           ],
           "sources": [
             {
-              "title": "美联储2026年收官决议领衔“超级周”：加息几无悬念，2027点阵图、CPI与AI财报共同检验美股脆弱反弹提供者智通财经",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFd5eWpWU18xbEN3TkNBaFJoYlp1b0V5cjQ1ZEQzSUlNTVJpcFM5dHlRVFBWLXNsWW81Rk9kSHZpZXdUcWJaZ2U0dEFiOWFCYklLR01jS3hXcUtLekRjYjkzelZqVmhBSzZFRHBEdnY?oc=5",
-              "source": "英为财情 Investing.com"
-            },
-            {
-              "title": "12月美联储加息板上钉钉，债市却抢跑2027降息：“全球资产定价之锚”开始松动_滚动新闻",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04SzRjZ203cm50NWU4V0tVRXZobG9BWHB2bzFBbkt4YjE3YjhSTDdhSFpCVzJWLThMUWZNNUxPV056TlRBODRBOEE2ZGEwdE14X2ZkcGx5djFNZkdaTlpWaXhCc3c?oc=5",
-              "source": "证券之星"
+              "title": "摩尔线程完成2万卡全功能GPU交付，智算集群点亮用于大模型训练",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odkZoWm1LY21EN0VfcXdRZVJ2aFQwcHdNZHVBX3BXWWZneTJ0U2pjODhnY2d2ak5Rc3EzTklsVEZka05GbXcwaFJZYkp2SGItTFphVHZyaDFOa1d5?oc=5",
+              "source": "电子工程专辑EE Times China"
             }
           ]
         },
         {
-          "title": "特朗普要求美联储大幅降息",
-          "text": "12月7日，特朗普公开敦促美联储实施大幅降息，并称高利率导致住房市场停滞，与本周加息预期形成直接冲突。",
+          "title": "中国电信万亿参数模型Xing在万卡国产集群预训练",
+          "text": "12月7日，新浪独家报道中国电信万亿参数国产大模型Xing正在万卡国产集群预训练，并直播训练过程，国产全栈训练链路进入公开验证阶段。",
           "source_ids": [
-            "s036",
-            "s058"
+            "s054",
+            "s088"
           ],
           "sources": [
             {
-              "title": "特朗普突然向美联储“开炮”：不要小幅降息，要来一次“大幅降息”！",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1MGZPUmZkTjZvdkM4RDV0YWRmY1Y3ZE5BemU3bklmZHNxV3V4aWZqMzdnNW1XNkdPYWU5a2RIdVNoNU5odUYtdER1eVFNMzg3b1EtaEpTZENsN2hFYnhzSWdrTmpOQ3dsZE9WdEpuWVNMUnB5TzZJeg?oc=5",
-              "source": "FX168财经"
+              "title": "独家：中国电信万亿参数国产大模型Xing正在万卡国产集群预训练",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TYkcxYkN2MXNYaWY5QVQ4STFLYklMQUlLd2luakx4c2lra2JoSnY4b0FndGpUNWJuVmNZc3doN3JZZHpib29aSTk2MEw1VEpKSThRTkNBWG1FZlVMQlVRcTZNZVc2dVJOY0FEdTJYajY?oc=5",
+              "source": "新浪网"
             },
             {
-              "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5",
-              "source": "The Hill"
+              "title": "大模型是怎样炼成的？—— 中国电信直播国产万卡大模型训练过程",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MSUgtZGtuMUJzcmVXZS1uRzhjZ04zYVllcWtsbWxoTWhpRVplY28yMU1sMF9VM1czWkJRYWx4UFJkeFY3elNOY3hORlUzSVNmMXU3VlVXSW1sUnJNVHlQRTRUb04zNG1iT1ozWQ?oc=5",
+              "source": "中华网"
             }
           ]
         },
         {
-          "title": "日本央行拟加息至1.5%左右",
-          "text": "12月7日，共同网独家报道，日本央行将决定加息至1.5%左右，日元套息交易成本进一步抬升。",
+          "title": "软银CDS成本升至2009年以来最高",
+          "text": "12月7日，受OpenAI营收增速放缓拖累，软银信用风险升至2009年以来最高，AI投资杠杆的融资成本抬升，头部AI资产信用定价开始分化。",
           "source_ids": [
+            "s108",
+            "s111",
             "s118"
           ],
           "sources": [
             {
+              "title": "OpenAI营收增速放缓，软银信用风险飙升至2009年以来最高水平",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yVUdVVllndkJuMFFzNklPMnFsb0g5NGV0UTJCcEdpMTVVdXNURXg2YWEyaFhnaE1hcUVRNnFxekNEd1V0VGY0cE1XeUo?oc=5",
+              "source": "凤凰网科技"
+            },
+            {
+              "title": "软银信用风险创17年新高 OpenAI增长放缓引发担忧",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mMnRlNFRaRU9UNWNKT3pybnlXWUZ2NVVrdWNzbERibmZULV9maFo5NHNfUzk0YlhDdThJQmJwTTFDbXE5TFR6UzB0S2Y3TjdmdUtZZlNobl92dmhlNnZmaFBnZGNaWmpJdm1n?oc=5",
+              "source": "TradingView"
+            },
+            {
+              "title": "受 OpenAI 困境拖累，软银信用风险升至 2009 年以来最高",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OQzE3U01kRjdEay1lQTk2d2x6akEySENGdldHSklYOGd3UVhLYTBsc0pScldDYnQ4T3NvZ1Y0SEFqdUdDWW1XS0xpcmJZekF1dWFxQWI1akVtWWtRcnRaajFIM3g5bjA?oc=5",
+              "source": "TradingView"
+            }
+          ]
+        },
+        {
+          "title": "全球AI大模型周调用量回落6.75%",
+          "text": "12月7日，全球AI大模型周调用量环比回落6.75%，TOP5中中国占四席，腾讯混元Hy4 flash环比跌60%，英伟达Nemotron重返前十，推理需求出现结构性调整。",
+          "source_ids": [
+            "s034"
+          ],
+          "sources": [
+            {
+              "title": "全球AI大模型周调用量回落6.75%，TOP 5中国占四席！腾讯混元Hy4 flash环比跌60%，英伟达Nemotron重返前十",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04c05RcGI0Z2ROM3IzNTRldHJ6V3ozX1EzSThqQWwwYlJrUThpOG5kVkN4RW1ISm5aVmt4aHpPVFlHOXFjX3NyRDlMdUVuYUdGVjAzOVQ4dVNTRGZkZjZyemhKTU1aZw?oc=5",
+              "source": "每日经济新闻"
+            }
+          ]
+        },
+        {
+          "title": "本周五大央行决议与关键数据集中发布",
+          "text": "12月7日，本周五大央行决议与关键数据扎堆，欧洲央行官员称本月大概率再度加息但节奏克制，日本央行拟加息至1.5%左右，美元维持年内高位，亚洲货币涨跌互现。",
+          "source_ids": [
+            "s082",
+            "s085",
+            "s116",
+            "s039"
+          ],
+          "sources": [
+            {
+              "title": "欧洲央行官员释放信号：本月大概率再度加息，节奏将保持克制_外汇动态报道",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Q2NKR3cwclZ6eEpraUlPYkxkeGJyWUtiemZvdV82ODBRVVdRallncmJUZGwxX2JlMWc0UWw4NElybklWajI5VzlhRDRJUkdKNFI1M1ptXzVhdw?oc=5",
+              "source": "汇通财经"
+            },
+            {
+              "title": "本周重磅事件扎堆来袭：五大央行决议+关键数据牵动全球市场_外汇动态报道",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEd3JyTDZGZkthQWVuVzI3WjBuUExpZGFhSnFUTnZONEliV1k0Sk1JbkU3aVVlS0ZyVnEwXy1TZUFzNlpSOEkyRkx4OXBsQTEySGhjUkNNVGRTQQ?oc=5",
+              "source": "汇通财经"
+            },
+            {
               "title": "【独家】详讯：日本央行将决定加息至1.5%左右",
               "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uX1ZON1NBdU5YdEFfd1B6SEc3ZlhnODNXQnNicDdyLUNtWGlHYm5QU0FXOGg5TXpTeE9QajB5OF9zOVRZTHV1NGozN0dfd2JjMlJyVGNjTQ?oc=5",
               "source": "共同网"
+            },
+            {
+              "title": "亚洲货币涨跌互现，美元维持年内高位，市场静待多国央行政策决议 提供者 Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jOElsekVBRklseVAwNUdOOENiUHNqSjJqXzFHYXc5ZWFPbS14MHZQc1Ftc2Y1Z3ZzUXQwNFJwdE9lWlk2ZjIyM3BFTnNnSkkyQzZ0M0ltUU1jb3VqVDJubUVCNW9ISmM?oc=5",
+              "source": "英为财情 Investing.com"
             }
           ]
         },
         {
-          "title": "亚马逊发布1.1万亿参数开放权重模型Ergo",
-          "text": "12月7日，亚马逊在AWS re:Invent发布首个开放权重模型Ergo，参数1.1万亿，同时推出Trainium3SR推理芯片，股价上涨1.4%。",
+          "title": "30年国债ETF两日净流入约10.11亿元",
+          "text": "12月7日，美联储决议前夕市场分歧加大，30年国债ETF鹏扬连续两日资金净流入约10.11亿元，长端资金提前布局，利率预期交易升温。",
           "source_ids": [
-            "s019",
-            "s020",
-            "s021"
+            "s101"
           ],
           "sources": [
             {
-              "title": "🚨 AI News | TestingCatalog on X: \"AMAZON 🔥: Ergo, an open-weight 1.1T-parameter MoE model from Amazon, has been officially announced! …\"",
-              "url": "https://x.com/testingcatalog/status/2127856997017981197",
-              "source": "X"
-            },
-            {
-              "title": "Wall St Engine on X: \"Amazon $AMZN +1.4% Following AWS re:Invent with the launch of Ergo, its first open-weight AI model, …\"",
-              "url": "https://x.com/wallstengine/status/2128101895596339519",
-              "source": "X"
-            },
-            {
-              "title": "PiQ on X: \"Amazon launches Ergo open-weight AI model and Trainium3SR inference chip Amazon said on December 1 t…\"",
-              "url": "https://x.com/PiQMarkets/status/2127822606518866403",
-              "source": "X"
-            }
-          ]
-        },
-        {
-          "title": "OpenAI与Anthropic收紧加密研究访问",
-          "text": "12月7日，两家公司披露互联网加密弱点后收紧研究访问权限，并将后量子密码迁移提前至明年上半年。",
-          "source_ids": [
-            "s056",
-            "s066"
-          ],
-          "sources": [
-            {
-              "title": "Anthropic与OpenAI发现互联网加密弱点，收紧研究访问权限",
-              "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOVE05Tk5rbHNZUGhHdnhtMXFMT0h6dV9vaWJYTVFEcVp3dDNCRC1TeEFnYzdyZGpCbjJpV0FZNmZrRERIVHBhamxXMnJaUVNUemJmNWhDbVdwY2FGYVZaTkozczdZaVpZZ2JKSmZacXY4TFFKdnZrOURQZDZpcEFjeHNNakpadW9sNThJV0JtdkJzbVdFSHJJWmgxZmMzOXNQNG8wSlNnODBGLWpha1pfaUV2cnFsdFFmQU0yOUJLV1E1eE1kVWpWNUNmUGs1aW1LcFF6endLSzlhaVVKdVVxZ0lkM2hjZExrUVhxeVZ1SGZzUURPWjJ0NW9VOXFDNzFOS1d2S2NBY05ja1pYSnFrdUItYkM4dmFzWUNvNnh1YUFtc2h1SzBYeFlhUmF2WlpPRHp2WlBjQ3poYlU?oc=5",
-              "source": "华尔街日报中文网"
-            },
-            {
-              "title": "AI早报 | 马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍；Anthropic与OpenAI将把后量子密码技术迁移提前至明年上半年",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OZmZmZlFPV2FndGNJUk5ndG5qdllTQUY4QWNvVUhuTFBxbXV0MEJ6Y2xoX3o3MmJvOEgzTTRuejFJaHl3WWNfSGlYNlZsdTM3bkk2VS1qTFE?oc=5",
-              "source": "Jiemian.com"
-            }
-          ]
-        },
-        {
-          "title": "中国电信发布星辰285B大模型",
-          "text": "12月7日，中国电信在2026数智科技生态大会发布星辰大模型285B、TeleAgent 3.0及天衍量子云平台。",
-          "source_ids": [
-            "s060",
-            "s061"
-          ],
-          "sources": [
-            {
-              "title": "中国电信发布星辰Xing4.1-Preview大模型与TeleAgent 3.0，构建全栈国产AI能力体系",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fT3RVUEcwWW5VVGxndGg1Q29JMjFqaW5QSWlOeldldWE5M256SUo2YWZYR0NiLU55WVVaemlFaFd4WkczYVkzUDJLVUw0elZnbkF1d2EyT203QXpnWkE?oc=5",
-              "source": "SmartHey"
-            },
-            {
-              "title": "2026数智科技生态大会在广州举行：中国电信发布智云城市、星辰大模型285B及天衍量子云平台",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VRDZlZ3dNOW9ZSVp3UXM0bjRMdWVtV1BTNDNGUXQ1RHVSUXFYeWlmSFBCVlVQaXBCcUdjdU40d2pWeVdiNmNTR2NhVjJocW9lTXBKNGNGUjZEZ1paa2c?oc=5",
-              "source": "SmartHey"
+              "title": "美联储利率决议前夕市场分歧加大，30年国债ETF鹏扬（511090）连续两日资金持续净流入约10.11亿元",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lWVBhRDNmNFExTlA2eEN2VVI0ZTU4TnNrbl9iV3RXMEMxQXZlWnlCZ1lJMDBpWTZOS0pRZkpOYjQwcW9WejB3ck1hbVd3a1dyQVQ4V01HUXNva0FVQWVRRA?oc=5",
+              "source": "证券之星"
             }
           ]
         }
@@ -622,9 +636,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-07.mp3",
-    "duration": 697.8,
-    "size": 4186800,
-    "chars": 3405
+    "duration": 726.9,
+    "size": 4361472,
+    "chars": 3550
   },
   "stats": {
     "candidates": 120,
@@ -652,5 +666,16 @@
       "part_b": 1
     },
     "overlap": 0.029
+  },
+  "refreshed_at": "2026-12-07T12:25:09+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 11642,
+    "completion_tokens": 792,
+    "total_tokens": 12434,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 11386
   }
 }

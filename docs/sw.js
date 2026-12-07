@@ -1,4 +1,4 @@
-const CACHE = 'brief-v2';
+const CACHE = 'brief-v3';
 const SHELL = ['./', './index.html', './style.css', './app.js', './manifest.json', './icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {

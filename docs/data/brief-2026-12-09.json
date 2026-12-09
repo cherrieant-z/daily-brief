@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T14:32:26+08:00",
+  "brief": {
+    "quote": {
+      "text": "把定价权交给客户之前，先确认成本结构撑得住一次价格战。",
+      "note": "低价替代品涌入时，毛利是唯一缓冲；没有成本优势的降价只是提前出局。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "用户转向低价中国模型，OpenAI与Anthropic承压",
+        "dek": "12月9日，华尔街日报中文网报道，用户正大举转向低价中国模型，对OpenAI与Anthropic构成威胁。同日36Kr报道称中国模型全部跌出调用量前10。两条信息指向同一结构：价格而非能力，正在重排用户流向。",
+        "evolution": [
+          {
+            "text": "12月9日，华尔街日报中文网报道，用户大举转向低价中国模型，OpenAI与Anthropic面临威胁。报道将用户迁移的动因归于价格，而非模型能力差距。这是本轮价格竞争首次被主流财经媒体以「威胁」定性。",
+            "kind": "fact",
+            "source_ids": [
+              "s069"
+            ],
+            "sources": [
+              {
+                "title": "用户大举转向低价中国模型，OpenAI与Anthropic面临威胁",
+                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0xlTGtMUDk4SWZEcUxkX3d2NDhQUnFjR3lUdWdWbU96X3hlRjR5Nm50VXl1aldUVElEcXB2MmRiVWowRXFlY1dOMkpHSDFURmtBWHU4N3I0ZFg3cVVKdVZPdE5zQTFucGhRNm5ueTVUdkhfTmdzdzdhZ2dlRUNlZzQxSkdZUFU?oc=5",
+                "source": "华尔街日报中文网"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，36Kr报道，中国模型全部跌出调用量前10，并追问中美AI差距是否再次拉大。该结论与华尔街日报所述「用户转向低价中国模型」方向相反，说明调用量榜单与用户实际付费流向并非同一口径。",
+            "kind": "fact",
+            "source_ids": [
+              "s086"
+            ],
+            "sources": [
+              {
+                "title": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXUlhiZnBldGZSbjI1Z3dPSTlZLUxscXlnS2l5WE95U2U3OGlESXVxOHhDTENaOU9TUmVxWVMyMkN0YWV4bzRzTWU5b1A0UjA?oc=5",
+                "source": "36Kr"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，阿里成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊四块业务。整合方向是把模型能力直接嵌入办公与企业协作入口，缩短从模型到付费场景的链路。",
+            "kind": "fact",
+            "source_ids": [
+              "s085"
+            ],
+            "sources": [
+              {
+                "title": "阿里成立企业AI事业部：整合千问办公、钉钉、Qoder、瓴羊",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUG02cUdrcWU3QkdyYWFvWEJDMHBla3dpa3MyVGtqZGEyOGtOY1pBSlA5V0hJbTktSW9kbFNOVXNqSVFTdXprZ1NQd3ppUmtBd25aXzd5TEYwbC1WRVlYdA?oc=5",
+                "source": "电商派"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，大模型基础设施公司潞晨科技完成融资，估值71亿元。资金流向训练与推理基础设施层，而非应用层，说明成本侧投入仍在继续。",
+            "kind": "fact",
+            "source_ids": [
+              "s081"
+            ],
+            "sources": [
+              {
+                "title": "大模型基础设施公司潞晨科技完成融资，估值71亿元",
+                "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlpQVhwdW1QcXBjOXBEeFU5M2NNNU1RLTFxQnpTc0hQV2UyNzNycTFCcExlUjgzR2VvQmVlbjk2ZmNSSG1xVlZCXzNQTjdXd0JpaDlTY3RDdVNaVzAzNk9DODhCaHJ4N0NZeDRDQzFmUTBGTFZxT3BhdklzYjIwWHNxajczZGtUTTFHRWpzeWczZXc?oc=5",
+                "source": "动点科技"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "低价模型冲击的不是头部实验室的技术叙事，而是按token计价的中间层转售商与套壳应用。这类生意的毛利来自模型差价，一旦下游客户拿到更低的直连报价，渠道价值即刻归零。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月9日，每日经济新闻报道，PPI环比转为下降0.3%，上下游价差压缩，AI行业供需偏紧状况延续。上游价格下行与下游需求偏紧同时出现，意味着算力采购成本与模型售价的剪刀差在收窄。",
+            "kind": "fact",
+            "source_ids": [
+              "s032"
+            ],
+            "sources": [
+              {
+                "title": "PPI环比转为下降0.3%，上下游价差压缩，AI行业供需偏紧状况延续",
+                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGeGZSZkw3bTd1M3hYQnpoRUhKcklfdzczaU1EVmw4RmVoUGZoVm9YLW5lc2JDNEh0Tm1rZTNJNHo3RTRYYmlOcWFvbEc2RlIwWGN4V2tWRlI3M0ZjWjBZOVdEd0JNQQ?oc=5",
+                "source": "每日经济新闻"
+              }
+            ]
+          },
+          {
+            "text": "后续观察两个指标：一是头部实验室是否对中低端调用档位直接降价，二是企业侧采购是否从按量计费转向按席位打包。前者决定转售层是否还有生存空间，后者决定收入的可预测性。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s032",
+          "s069",
+          "s081",
+          "s085",
+          "s086"
+        ],
+        "sources": [
+          {
+            "title": "PPI环比转为下降0.3%，上下游价差压缩，AI行业供需偏紧状况延续",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGeGZSZkw3bTd1M3hYQnpoRUhKcklfdzczaU1EVmw4RmVoUGZoVm9YLW5lc2JDNEh0Tm1rZTNJNHo3RTRYYmlOcWFvbEc2RlIwWGN4V2tWRlI3M0ZjWjBZOVdEd0JNQQ?oc=5",
+            "source": "每日经济新闻"
+          },
+          {
+            "title": "用户大举转向低价中国模型，OpenAI与Anthropic面临威胁",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0xlTGtMUDk4SWZEcUxkX3d2NDhQUnFjR3lUdWdWbU96X3hlRjR5Nm50VXl1aldUVElEcXB2MmRiVWowRXFlY1dOMkpHSDFURmtBWHU4N3I0ZFg3cVVKdVZPdE5zQTFucGhRNm5ueTVUdkhfTmdzdzdhZ2dlRUNlZzQxSkdZUFU?oc=5",
+            "source": "华尔街日报中文网"
+          },
+          {
+            "title": "大模型基础设施公司潞晨科技完成融资，估值71亿元",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlpQVhwdW1QcXBjOXBEeFU5M2NNNU1RLTFxQnpTc0hQV2UyNzNycTFCcExlUjgzR2VvQmVlbjk2ZmNSSG1xVlZCXzNQTjdXd0JpaDlTY3RDdVNaVzAzNk9DODhCaHJ4N0NZeDRDQzFmUTBGTFZxT3BhdklzYjIwWHNxajczZGtUTTFHRWpzeWczZXc?oc=5",
+            "source": "动点科技"
+          },
+          {
+            "title": "阿里成立企业AI事业部：整合千问办公、钉钉、Qoder、瓴羊",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUG02cUdrcWU3QkdyYWFvWEJDMHBla3dpa3MyVGtqZGEyOGtOY1pBSlA5V0hJbTktSW9kbFNOVXNqSVFTdXprZ1NQd3ppUmtBd25aXzd5TEYwbC1WRVlYdA?oc=5",
+            "source": "电商派"
+          },
+          {
+            "title": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXUlhiZnBldGZSbjI1Z3dPSTlZLUxscXlnS2l5WE95U2U3OGlESXVxOHhDTENaOU9TUmVxWVMyMkN0YWV4bzRzTWU5b1A0UjA?oc=5",
+            "source": "36Kr"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "白宫助手邮件施压美联储，独立性争议再起",
+        "dek": "12月9日，金融时报与AP News报道，特朗普助手Natalie Harp于周末直接向美联储官员发送邮件，要求降息。此举发生在FOMC决议前夕，市场对本周加息的定价仍接近满格。",
+        "evolution": [
+          {
+            "text": "12月9日，金融时报报道，特朗普助手Natalie Harp向美联储官员发送邮件，要求降息。报道称该举动将重新点燃外界对美联储独立性受白宫威胁的担忧。AP News同日报道，特朗普直接向美联储理事发送邮件施压。",
+            "kind": "fact",
+            "source_ids": [
+              "s062",
+              "s038"
+            ],
+            "sources": [
+              {
+                "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+                "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              },
+              {
+                "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+                "source": "AP News"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，新浪网报道，特朗普公开喊话美联储，其助理在周末以邮件跟进，主张「利率必须全球最低」。施压方式从公开表态延伸至对理事的直接书面沟通。",
+            "kind": "fact",
+            "source_ids": [
+              "s065"
+            ],
+            "sources": [
+              {
+                "title": "特朗普公开喊话美联储，助理周末邮件跟进：利率必须全球最低|Trump|Harp|美联储|利率_新浪新闻",
+                "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XRlFCSHpCSTB0QUtac2hueEtyOFFITDR3YTdRSXl4Z0lsZkF1WUJUX2VJWVV5aUx6RzZ3R3FJbHBSYVVHOXJ1eVpZbDFEcmRsRy0tajVOWjE3dXhCYzVkUlBTSQ?oc=5",
+                "source": "新浪网"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，汇通财经报道，机构基准判断为美联储12月与3月共加息两次，不排除仅12月一次。同日金十数据报道，市场押注美欧英日紧缩延续至2029年。",
+            "kind": "fact",
+            "source_ids": [
+              "s029",
+              "s030"
+            ],
+            "sources": [
+              {
+                "title": "机构基准判断：美联储12月和3月共加息两次，不排除仅12月一次",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMOW56ZU5iNUxwX0R3UlZoNXJlRXpQRi0xX1gzb0N2SW5rcVkyUU8yc3N5b2ZiNlVBTXlxYkQ4MUt3a2VqelEybkJ4Q2hWR2VOb0d4VnJ2MDZXQlk?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "利率可能比想象中更高、更久！市场押注美欧英日紧缩延续至2029年-市场参考",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTZjdTemFXZWxhS2tKal9XNmlfa0FHX1pES0E0SnFCa3FOUHpkV0VSc0xRRndUSS1ZOXVoSnhDY29QZ2tUR1k0YUdfY3NpUDg?oc=5",
+                "source": "金十数据"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，财联社报道，美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热。同日新西兰央行加息25个基点，并暗示若通胀持续将进一步收紧。",
+            "kind": "fact",
+            "source_ids": [
+              "s049",
+              "s130"
+            ],
+            "sources": [
+              {
+                "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "新西兰央行加息25基点，暗示若通胀持续将进一步收紧政策 提供者 Investing.com",
+                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00N3JSdHNjM2h4d1FKVEhPWnF2Mm9VNnJNa0pTa0xSN2RJbE9zbmZTMXZURVdJM1VpdzdlYURVZFF1bXRDZDdGVU9GVHJHdHJkajFiOW1zQU95WTllVm5NRjZ4MEFtS2NRd0E?oc=5",
+                "source": "英为财情 Investing.com"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "白宫对理事的直接书面施压，改变的不是本次决议结果，而是决议之后的前瞻指引可信度。若市场开始对点阵图打折定价，长端利率的波动率将上升，融资成本的可预算性下降。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月9日，金十数据报道，市场押注美欧英日紧缩延续至2029年；金融时报同日报道，投资者押注利率到2029年维持高位，与经济学家对通胀回落的预测相反。",
+            "kind": "fact",
+            "source_ids": [
+              "s059"
+            ],
+            "sources": [
+              {
+                "title": "Investors bet on higher interest rates into 2029",
+                "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              }
+            ]
+          },
+          {
+            "text": "对以美元计价负债或持有外币应收账款的经营者，决策变量已从「何时降息」转为「高位利率持续多久」。续贷条款、汇率对冲期限、客户账期，都应按2029年而非明年重设。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s029",
+          "s030",
+          "s038",
+          "s049",
+          "s059",
+          "s062",
+          "s065",
+          "s130"
+        ],
+        "sources": [
+          {
+            "title": "机构基准判断：美联储12月和3月共加息两次，不排除仅12月一次",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMOW56ZU5iNUxwX0R3UlZoNXJlRXpQRi0xX1gzb0N2SW5rcVkyUU8yc3N5b2ZiNlVBTXlxYkQ4MUt3a2VqelEybkJ4Q2hWR2VOb0d4VnJ2MDZXQlk?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "利率可能比想象中更高、更久！市场押注美欧英日紧缩延续至2029年-市场参考",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTZjdTemFXZWxhS2tKal9XNmlfa0FHX1pES0E0SnFCa3FOUHpkV0VSc0xRRndUSS1ZOXVoSnhDY29QZ2tUR1k0YUdfY3NpUDg?oc=5",
+            "source": "金十数据"
+          },
+          {
+            "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+            "source": "AP News"
+          },
+          {
+            "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "Investors bet on higher interest rates into 2029",
+            "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+            "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "特朗普公开喊话美联储，助理周末邮件跟进：利率必须全球最低|Trump|Harp|美联储|利率_新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XRlFCSHpCSTB0QUtac2hueEtyOFFITDR3YTdRSXl4Z0lsZkF1WUJUX2VJWVV5aUx6RzZ3R3FJbHBSYVVHOXJ1eVpZbDFEcmRsRy0tajVOWjE3dXhCYzVkUlBTSQ?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "新西兰央行加息25基点，暗示若通胀持续将进一步收紧政策 提供者 Investing.com",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00N3JSdHNjM2h4d1FKVEhPWnF2Mm9VNnJNa0pTa0xSN2RJbE9zbmZTMXZURVdJM1VpdzdlYURVZFF1bXRDZDdGVU9GVHJHdHJkajFiOW1zQU95WTllVm5NRjZ4MEFtS2NRd0E?oc=5",
+            "source": "英为财情 Investing.com"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 23339,
+      "completion_tokens": 2810
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "国内政策重心已由稳增长转向稳预期与稳市机制。12月9日中央政治局会议释放七大信号，稳楼市股市被表述为常态机制，扩内需与就业优先被置于突出位置。价格端仍偏弱，11月PPI环比转为下降0.3%，上下游价差压缩，AI相关行业供需偏紧延续。海外方面，美联储本周议息进入倒计时，机构基准判断为12月与明年3月共加息两次，市场押注美欧英日紧缩延续至2029年；新西兰央行已加息25个基点。日本央行将决定加息至1.5%左右。",
+      "trends": [
+        {
+          "label": "稳市机制化",
+          "text": "政治局会议将稳楼市股市定为常态机制，意味着政策工具从应急托底转为常规对冲。创业板指处于发布以来不到3%估值分位，低费率ETF持续吸金，资金在低估值端提前布局。"
+        },
+        {
+          "label": "内外紧缩分化",
+          "text": "新西兰加息25个基点、日本央行拟加息至1.5%，美联储本周大概率加息，全球利率中枢上移。市场押注紧缩延续至2029年，外币融资成本抬升将压缩出海企业利差。"
+        },
+        {
+          "label": "低价模型替代",
+          "text": "用户大举转向低价中国模型，OpenAI与Anthropic面临份额威胁；同时中国模型全部跌出调用量前10。价格战与榜单失位并存，说明竞争已从能力比拼转向单位token成本比拼。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "中央政治局会议释放七大信号",
+          "text": "12月9日，中央政治局会议释放七大信号，稳楼市股市成为常态机制，扩内需与就业优先被摆在突出位置。国新证券拆解2027年五大着力点。",
+          "source_ids": [
+            "s027",
+            "s057"
+          ],
+          "sources": [
+            {
+              "title": "中国蓝观察丨中央政治局会议释放出七大信号，稳楼市股市成常态机制",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44WHRYYjAwZnJWZmJfV3BHTkpzNWxpTlNlNk5CZHU0cFJYTm1yWEo5UWQzLVFkc3ZjcWFHMU12cG1id0ZlUHgyamFPZ0ZLZUk?oc=5",
+              "source": "新蓝网"
+            },
+            {
+              "title": "政治局会议将扩内需与就业优先摆在突出位置，国新证券拆解2027年五大方面着力点",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pMjViZXgwVFVRVVppVWd5bElTQ0NLY0Y1MjR3YWN5UnZmSVp0QkpzendiLTIwbVZjajVrendYYm9DRGhueUJEWTM0RGpUanVxMGs2dFNwSmR4QlR4VmROV3lid2xNdw?oc=5",
+              "source": "https://www.mrjjxw.com/"
+            }
+          ]
+        },
+        {
+          "title": "11月PPI环比转降0.3%",
+          "text": "12月9日数据，11月PPI环比转为下降0.3%，上下游价差压缩，AI行业供需偏紧状况延续。工业品价格走弱与AI局部紧缺并存。",
+          "source_ids": [
+            "s032"
+          ],
+          "sources": [
+            {
+              "title": "PPI环比转为下降0.3%，上下游价差压缩，AI行业供需偏紧状况延续",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGeGZSZkw3bTd1M3hYQnpoRUhKcklfdzczaU1EVmw4RmVoUGZoVm9YLW5lc2JDNEh0Tm1rZTNJNHo3RTRYYmlOcWFvbEc2RlIwWGN4V2tWRlI3M0ZjWjBZOVdEd0JNQQ?oc=5",
+              "source": "每日经济新闻"
+            }
+          ]
+        },
+        {
+          "title": "机构预计美联储12月与3月各加息一次",
+          "text": "12月9日，机构给出基准判断：美联储12月与明年3月共加息两次，不排除仅12月一次。同日褐皮书显示通胀难降、消费分化、AI投资仍火热。",
+          "source_ids": [
+            "s029",
+            "s049"
+          ],
+          "sources": [
+            {
+              "title": "机构基准判断：美联储12月和3月共加息两次，不排除仅12月一次",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMOW56ZU5iNUxwX0R3UlZoNXJlRXpQRi0xX1gzb0N2SW5rcVkyUU8yc3N5b2ZiNlVBTXlxYkQ4MUt3a2VqelEybkJ4Q2hWR2VOb0d4VnJ2MDZXQlk?oc=5",
+              "source": "汇通财经"
+            },
+            {
+              "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "市场押注紧缩延续至2029年",
+          "text": "12月9日，市场押注美欧英日紧缩延续至2029年，投资者押注利率到2029年仍高于当前水平，与经济学家对通胀回落的预测背离。",
+          "source_ids": [
+            "s030",
+            "s059"
+          ],
+          "sources": [
+            {
+              "title": "利率可能比想象中更高、更久！市场押注美欧英日紧缩延续至2029年-市场参考",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTZjdTemFXZWxhS2tKal9XNmlfa0FHX1pES0E0SnFCa3FOUHpkV0VSc0xRRndUSS1ZOXVoSnhDY29QZ2tUR1k0YUdfY3NpUDg?oc=5",
+              "source": "金十数据"
+            },
+            {
+              "title": "Investors bet on higher interest rates into 2029",
+              "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+              "source": "Financial Times"
+            }
+          ]
+        },
+        {
+          "title": "新西兰央行加息25个基点",
+          "text": "12月9日，新西兰央行加息25个基点，并暗示若通胀持续将进一步收紧政策。日本央行将决定加息至1.5%左右。",
+          "source_ids": [
+            "s130",
+            "s129"
+          ],
+          "sources": [
+            {
+              "title": "新西兰央行加息25基点，暗示若通胀持续将进一步收紧政策 提供者 Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00N3JSdHNjM2h4d1FKVEhPWnF2Mm9VNnJNa0pTa0xSN2RJbE9zbmZTMXZURVdJM1VpdzdlYURVZFF1bXRDZDdGVU9GVHJHdHJkajFiOW1zQU95WTllVm5NRjZ4MEFtS2NRd0E?oc=5",
+              "source": "英为财情 Investing.com"
+            },
+            {
+              "title": "每日消息（共同社） - 详讯：日本央行将决定加息至1.5%左右",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nT1RzSWFtX2ZDTkFNeGFoN2tFOElEWUhMb2lldERRc1E5OHFodnhubWxOQWh0RHpjdHJ1Rm40d0FjNEs3MFctcmhuYkVkMFh2QnhsNW1XZkJqbXBGcUMwQjktNDE0MlZyY1ducA?oc=5",
+              "source": "客观日本"
+            }
+          ]
+        },
+        {
+          "title": "欧盟拟按对华依赖度直接征税",
+          "text": "12月9日，欧盟提出：对华依赖度超过50%时，无需调查不公平贸易即可征收关税。该规则降低征税门槛，直接影响出口型供应链。",
+          "source_ids": [
+            "s048"
+          ],
+          "sources": [
+            {
+              "title": "欧盟：对华依赖度超过50%时，无需调查不公平贸易即可征收关税",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PckpSMHU4ekp4dEF3SXZCRWlnVXBpaDh2c0twaGRIU0Z0TVhBbGtKaGpjZE5RUUlfQXJDSUN1eTdCOU13ZkVCX0xhQ00xUXM?oc=5",
+              "source": "매일경제"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "App Store 独立应用（Vaultaire）",
+      "one_liner": "单一开发者运营的付费应用，靠应用商店自然分发实现月度收入跃升。",
+      "acquisition": "获客依赖 App Store 站内分发与 Indie Hackers 案例曝光。7月销售额约2.6万美元，8月约4.1万美元，9月继续上升，10月达8.4万美元。增长由平台内自然流量与社区案例传播叠加驱动，未见付费投放数据。",
+      "delivery": "单人开发与维护，无雇员结构披露。交付成本集中在应用商店分成与持续迭代，边际成本随下载量增加而趋近于零，规模扩张不依赖人力增加。",
+      "monetization": "以应用内付费或订阅变现，收入量级从7月2.6万美元升至10月8.4万美元，三个月约3.2倍。创始人将12月分成对外赠出，属营销动作而非收入结构变化。",
+      "reusable": [
+        "把月度销售额公开到 Indie Hackers 等社区，用真实数字换取曝光与信任",
+        "以应用商店为唯一分发入口，先跑通自然流量再考虑付费获客",
+        "用单月收入赠出等一次性动作制造传播点，成本可控且可计量"
+      ],
+      "source_ids": [
+        "s001"
+      ],
+      "sources": [
+        {
+          "title": "This founder's app made $84K in October. He's giving away its December payout. - Indie Hackers",
+          "url": "https://www.indiehackers.com/post/launches/this-founders-app-made-84k-in-october-he-s-giving-away-its-december-payout-P450u3UHNtBdGVDvotiT",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "what": "开源推理引擎，把模型拆分到 GPU、内存与 SSD 上运行。",
+        "tech": "Rust 实现，按显存与内存分层调度权重，面向消费级 Mac 与 PC。",
+        "usecase": "在无高端显卡的本地设备上跑大模型推理。"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "what": "生成式 UI 的开放标准，让模型输出可直接渲染为界面。",
+        "tech": "TypeScript 实现，以标准协议约束模型输出结构。",
+        "usecase": "为 AI 应用生成可交互前端界面。"
+      },
+      {
+        "repo": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "what": "把 Chrome DevTools 能力封装为编码智能体可调用的接口。",
+        "tech": "TypeScript，基于 MCP 协议对接浏览器调试通道。",
+        "usecase": "让编码智能体自行调试网页与抓取运行时数据。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月9日，阿里成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊。",
+            "source_ids": [
+              "s085"
+            ],
+            "sources": [
+              {
+                "title": "阿里成立企业AI事业部：整合千问办公、钉钉、Qoder、瓴羊",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUG02cUdrcWU3QkdyYWFvWEJDMHBla3dpa3MyVGtqZGEyOGtOY1pBSlA5V0hJbTktSW9kbFNOVXNqSVFTdXprZ1NQd3ppUmtBd25aXzd5TEYwbC1WRVlYdA?oc=5",
+                "source": "电商派"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，字节启动最大规模架构调整，CEO梁汝波亲掌AI大模型业务。",
+            "source_ids": [
+              "s041"
+            ],
+            "sources": [
+              {
+                "title": "字节启动最大规模架构调整 CEO梁汝波亲掌AI大模型业务",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ycWxic3VJY3dUN2FSZlRrcFFsRVRZWUNmLURwejF2NDdPQW55UkZLY2Zaa0VzMEU1SzN6OHlIUk9EVHBIeFh0a1VuS2tueXZzN3k2WnJjbUpGQlh3TGVnbTZHXzRXaVpMZmVz?oc=5",
+                "source": "联合早报"
+              }
+            ]
+          },
+          {
+            "text": "12月9日，大模型基础设施公司潞晨科技完成融资，估值71亿元。",
+            "source_ids": [
+              "s081"
+            ],
+            "sources": [
+              {
+                "title": "大模型基础设施公司潞晨科技完成融资，估值71亿元",
+                "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlpQVhwdW1QcXBjOXBEeFU5M2NNNU1RLTFxQnpTc0hQV2UyNzNycTFCcExlUjgzR2VvQmVlbjk2ZmNSSG1xVlZCXzNQTjdXd0JpaDlTY3RDdVNaVzAzNk9DODhCaHJ4N0NZeDRDQzFmUTBGTFZxT3BhdklzYjIwWHNxajczZGtUTTFHRWpzeWczZXc?oc=5",
+                "source": "动点科技"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.015,
+    "date": "2026-12-09",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-09.mp3",
+    "duration": 730.7,
+    "size": 4384080,
+    "chars": 3576
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 18,
+      "tiktok": 10,
+      "x": 10,
+      "econ": 24,
+      "ai": 27,
+      "industry": 10,
+      "macro": 19,
+      "tech": 2
+    },
+    "github": 15,
+    "x_trends": 1,
+    "youtube": 63,
+    "failures": [
+      "GoogleNews:英伟达 算力 when:1d"
+    ],
+    "dropped_seen": 7,
+    "usage": {
+      "prompt_tokens": 23339,
+      "completion_tokens": 2810
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.015
+  }
+}

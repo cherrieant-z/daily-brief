@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:15:07+08:00",
+  "brief": {
+    "quote": {
+      "text": "价格能换来用户，换不来定价权；能换来订单，换不来护城河。",
+      "note": "低价竞争压缩的是自己的利润空间，独立经营者应把资源押在客户迁移成本上，而非补贴。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "OpenAI首晒能耗账本并解散数学团队",
+        "dek": "12月10日，OpenAI发布首份AI能耗报告，披露单次提问的水电消耗；同日被曝解散数学团队，并公布ChatGPT暴力风险干预机制测试结果，相关消息减少43%。三件事同时指向同一件事：公司开始为成本与合规重新排布资源。",
+        "evolution": [
+          {
+            "text": "12月10日，OpenAI发布公司首份AI能耗报告。多家中文媒体拆解其数据：3000万次提问的耗水量相当于洗一次澡，一瓶水可支撑约25万次提问。报告同时列出电力与水资源两项口径，为该公司首次对外披露单位调用量的资源消耗。",
+            "kind": "fact",
+            "source_ids": [
+              "s046",
+              "s061",
+              "s130"
+            ],
+            "sources": [
+              {
+                "title": "AI写一封邮件耗掉一瓶水？OpenAI发布首份AI能耗报告",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFJvV3JNUGZsZ1FndmtuNHVDMVloeEFVaFJWR21SN3VCdkNMR1AxZ1lfQXBUUGNhVjBFYkg3T18tazcwdUgxdmJUTTBZc0dLcDFIZmg3TGtwSW9VRnVyYWs4ZkhxSGJqRUJ6am5DUGpnMTVVSEhPeTM5bXN1SUxFN014SEMzei1wcEZGNw?oc=5",
+                "source": "21财经"
+              },
+              {
+                "title": "3000万次提问耗水相当于洗一次澡？读懂OpenAI的这笔用水账 港美股资讯",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2a1pGbnZ1dW9hY2swdmpEamlGTlprd3FBdnQzdTcycDgtSXhNeHVQUGZuYVplS3ViQTFvZ0lpSi1iSVFCNXJhWTM1ck1jR1NObTZSRl83T29iT2FESzJsYW13?oc=5",
+                "source": "www.hstong.com"
+              },
+              {
+                "title": "一瓶水能问 ChatGPT 25 万次？OpenAI 首次拆解 AI 的真实水电账单",
+                "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hUnJaa19pNnNRY1JGcWRsallGNWJDVHVrNG90MEp4YlpCU1JINTBQd0wwR3MyU2pOSC1fLWdlamZUdnFmbm9ua09ZYW1rbEpkSDBnVU5aa0RIX2cwWmxaUHQ4TG1MWWlyS3BOdTlScWd4UU9fa1ZlOHdR?oc=5",
+                "source": "深潮TechFlow"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，Sohu报道，OpenAI被曝解散数学团队。该团队此前承担模型推理与数学能力方向的专项研究。报道未披露解散涉及的人数与人员去向，也未说明相关职能是否并入其他研究组。",
+            "kind": "fact",
+            "source_ids": [
+              "s121"
+            ],
+            "sources": [
+              {
+                "title": "刚刚，OpenAI被曝解散了数学团队",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlF2STZxQ1hqSTlOUGRCdHlIcjhKa0xNbXBTY19IWVVEQjNveWNwaEpNZWpkRWEtYUJmRGJxTkJFWllUSTZhTHhoTnBLdXlmYUdfdjNDazlYVEFvREYxNTNVX0o5YjdsaW9QX0w0MXd6U21iYW9lTUVxOEZXMkdNcVoxN0E4NXc4?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，cnBeta报道，OpenAI为ChatGPT新增暴力风险干预机制，在测试中相关消息减少43%。同日另有报道称，一起枪手绕过ChatGPT的事件使OpenAI遭到指控，被指助长犯罪。安全机制上线与诉讼压力出现在同一时间窗口。",
+            "kind": "fact",
+            "source_ids": [
+              "s123",
+              "s127"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI为ChatGPT新增暴力风险干预机制 测试中相关消息减少43%",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSXdGaWJzMkc5QUx1OTNlclhlSkxHdFdkZTJCSnRDSjBrRk93ejJ5dVdaRVdkWVBHT2tCT3RFU1VoMTM4R0NRN3BNVnhJWWFEQmRrTFliMjU3bXVjMFB0ZQ?oc=5",
+                "source": "cnBeta.COM"
+              },
+              {
+                "title": "枪手绕过ChatGPT OpenAI遭控 助长犯罪",
+                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHOXUwQS1CeWxVcFFkMmwwa3Yyd0RUbmxzNzRRNFJnNUp6ZFlDOHhfX2hROFF6MGZZZzNlOVhmbVNKMHRHQzRBTUFLM25IZ3FBamViTFMwdjBoc1AtamZKcGVjRTViN3Zr?oc=5",
+                "source": "文学城"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，Sohu报道，OpenAI增长失速、IPO推迟，上市前或先换帅。该报道与12月4日已披露的11月年化收入约500亿美元、低于内部目标约20%的口径相互印证，指向上市节奏与人事安排可能同步调整。",
+            "kind": "fact",
+            "source_ids": [
+              "s071"
+            ],
+            "sources": [
+              {
+                "title": "增长失速、IPO推迟，OpenAI上市前或先“换帅”？",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMExJdnVpT3gzSGlQMEVZdGJ1dDl1STNJeHdqT3NyV1Y5c292cGc4TzNwZU5FTUNkVHJ1OHljS2F6MHhuellJV3JLVFJxWkZZQ0Fpc3U4Sm9JdHhzWFVsTTF2T3R0cWRPTndZckJPZDg3Y0d3ZjJHbnBJRmRqTUVPWDN3bW9OSjB6NWJZMQ?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "能耗报告的意义不在环保叙事，而在成本口径。单位调用量的水电消耗一旦公开，企业客户采购时会把它折算进单价，模型价格战的下限由此被抬高。OpenAI主动披露，等于把资源成本变成行业比较项。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "解散数学团队与上线安全干预机制，是同一套资源重排的两端：削减不直接产生收入的前沿研究，把人力移向合规与风险控制。对采购方而言，这意味着模型能力迭代的节奏可能放缓，而可用性与合规文档会变厚。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月10日同日，Anthropic与OpenAI联手推出WAG标准，为AI代理发放专属身份凭证。该标准与安全干预机制同期落地，构成代理调用场景下的身份与行为双重约束，第三方开发者接入时需按新标准改造。",
+            "kind": "fact",
+            "source_ids": [
+              "s106"
+            ],
+            "sources": [
+              {
+                "title": "Anthropic与OpenAI联手推出WAG标准，为AI代理发放专属身份凭证 ｜#AI资讯# #人工智能安全# #身份验证标准#",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkVvenl6RGk3Y3NueVRfc3JRYUVqSWtFZDFaOUpCencySnZaRExwM2R1dkNQcVpYcHJMYWN3RUdXaUxUQ3BCR042d1ZIWGlqOW9sTjhVNjJ2Z3VzOXZmTENIV21MdldTcm5NdkZ5RVhjTHYzSWQ3VHIwSU5tQ3I3ZzR3ZDRMN3BhWjkwRw?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s046",
+          "s061",
+          "s071",
+          "s106",
+          "s121",
+          "s123",
+          "s127",
+          "s130"
+        ],
+        "sources": [
+          {
+            "title": "AI写一封邮件耗掉一瓶水？OpenAI发布首份AI能耗报告",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFJvV3JNUGZsZ1FndmtuNHVDMVloeEFVaFJWR21SN3VCdkNMR1AxZ1lfQXBUUGNhVjBFYkg3T18tazcwdUgxdmJUTTBZc0dLcDFIZmg3TGtwSW9VRnVyYWs4ZkhxSGJqRUJ6am5DUGpnMTVVSEhPeTM5bXN1SUxFN014SEMzei1wcEZGNw?oc=5",
+            "source": "21财经"
+          },
+          {
+            "title": "3000万次提问耗水相当于洗一次澡？读懂OpenAI的这笔用水账 港美股资讯",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2a1pGbnZ1dW9hY2swdmpEamlGTlprd3FBdnQzdTcycDgtSXhNeHVQUGZuYVplS3ViQTFvZ0lpSi1iSVFCNXJhWTM1ck1jR1NObTZSRl83T29iT2FESzJsYW13?oc=5",
+            "source": "www.hstong.com"
+          },
+          {
+            "title": "增长失速、IPO推迟，OpenAI上市前或先“换帅”？",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMExJdnVpT3gzSGlQMEVZdGJ1dDl1STNJeHdqT3NyV1Y5c292cGc4TzNwZU5FTUNkVHJ1OHljS2F6MHhuellJV3JLVFJxWkZZQ0Fpc3U4Sm9JdHhzWFVsTTF2T3R0cWRPTndZckJPZDg3Y0d3ZjJHbnBJRmRqTUVPWDN3bW9OSjB6NWJZMQ?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "Anthropic与OpenAI联手推出WAG标准，为AI代理发放专属身份凭证 ｜#AI资讯# #人工智能安全# #身份验证标准#",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkVvenl6RGk3Y3NueVRfc3JRYUVqSWtFZDFaOUpCencySnZaRExwM2R1dkNQcVpYcHJMYWN3RUdXaUxUQ3BCR042d1ZIWGlqOW9sTjhVNjJ2Z3VzOXZmTENIV21MdldTcm5NdkZ5RVhjTHYzSWQ3VHIwSU5tQ3I3ZzR3ZDRMN3BhWjkwRw?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "刚刚，OpenAI被曝解散了数学团队",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlF2STZxQ1hqSTlOUGRCdHlIcjhKa0xNbXBTY19IWVVEQjNveWNwaEpNZWpkRWEtYUJmRGJxTkJFWllUSTZhTHhoTnBLdXlmYUdfdjNDazlYVEFvREYxNTNVX0o5YjdsaW9QX0w0MXd6U21iYW9lTUVxOEZXMkdNcVoxN0E4NXc4?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "OpenAI为ChatGPT新增暴力风险干预机制 测试中相关消息减少43%",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSXdGaWJzMkc5QUx1OTNlclhlSkxHdFdkZTJCSnRDSjBrRk93ejJ5dVdaRVdkWVBHT2tCT3RFU1VoMTM4R0NRN3BNVnhJWWFEQmRrTFliMjU3bXVjMFB0ZQ?oc=5",
+            "source": "cnBeta.COM"
+          },
+          {
+            "title": "枪手绕过ChatGPT OpenAI遭控 助长犯罪",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHOXUwQS1CeWxVcFFkMmwwa3Yyd0RUbmxzNzRRNFJnNUp6ZFlDOHhfX2hROFF6MGZZZzNlOVhmbVNKMHRHQzRBTUFLM25IZ3FBamViTFMwdjBoc1AtamZKcGVjRTViN3Zr?oc=5",
+            "source": "文学城"
+          },
+          {
+            "title": "一瓶水能问 ChatGPT 25 万次？OpenAI 首次拆解 AI 的真实水电账单",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hUnJaa19pNnNRY1JGcWRsallGNWJDVHVrNG90MEp4YlpCU1JINTBQd0wwR3MyU2pOSC1fLWdlamZUdnFmbm9ua09ZYW1rbEpkSDBnVU5aa0RIX2cwWmxaUHQ4TG1MWWlyS3BOdTlScWd4UU9fa1ZlOHdR?oc=5",
+            "source": "深潮TechFlow"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "美联储加息后华尔街对后续路径分歧",
+        "dek": "12月10日，美联储宣布加息，主席Kevin Warsh在记者会上指向后续两次加息。华尔街经济学家对路径判断出现分裂，美股期货走低，国债涨势熄火，市场转向等待当晚CPI数据检验。",
+        "evolution": [
+          {
+            "text": "12月10日，美联储宣布加息，主席Kevin Warsh召开记者会，表示政策将指向后续两次加息。MarketWatch报道，华尔街主要经济学家在记者会后对如何反应出现分歧，一派认为紧缩已足够，另一派预期还有两到三次。",
+            "kind": "fact",
+            "source_ids": [
+              "s029"
+            ],
+            "sources": [
+              {
+                "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+                "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+                "source": "MarketWatch"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，Financial Times报道，因预测显示还将有更多加息，美股期货指向纳斯达克100与标普500低开。CNBC同日报道，加息后美国国债收益率变动不大，交易员转向等待通胀数据。Bloomberg报道，国债涨势熄火，通胀数据成为下一道检验。",
+            "kind": "fact",
+            "source_ids": [
+              "s039",
+              "s055",
+              "s062"
+            ],
+            "sources": [
+              {
+                "title": "US stocks set to fall as forecasts show more rate rises to come",
+                "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              },
+              {
+                "title": "Treasury yields are little changed after Fed hike as traders await inflation data",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
+                "source": "CNBC"
+              },
+              {
+                "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
+                "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5",
+                "source": "Bloomberg.com"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，金十数据报道，美联储加息并释放鹰派信号，当晚九点半公布的CPI将检验明年加息路径。同日证券之星报道，市场对加息解读为鹰鸽交织。黄金跳水、白银重挫，贵金属对实际利率预期作出即时反应。",
+            "kind": "fact",
+            "source_ids": [
+              "s063",
+              "s040",
+              "s042"
+            ],
+            "sources": [
+              {
+                "title": "美联储加息并释放鹰派信号，今晚九点半CPI将检验明年加息路径！-市场参考",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13UDJGekRLQnpBQUdtZEJrRXZ6MFQ5aVZiMzBRa0ZKX1dKQTJpYTlkblo1VnEwaHJ3dW1pM2ZCQzZ0Y1pVeFBiZTVyLUt5dzQ?oc=5",
+                "source": "金十数据"
+              },
+              {
+                "title": "美联储加息“鹰鸽交织”，今晚CPI检验后续动作_国内经济_财经",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85aGdBa2xkWE1MTkVzZm5vMGpwODNmcWFnVEZKZzBENUw4M25VWTFfRjk5N2h0U2hORl9GaDgxa3lhcF9DZXZLUW1iOHR3RE5lWkEwTGxHY1V1Qk9vV0VlSw?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "美联储加息最新消息！黄金跳水 白银重挫！",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fV0ZJVFN4S3FxRlVJTDV2X0huN1JCME9vRC10dGN1VXU5Qm84UFA0Y05yR0pGaFZNZDlDbGt2Ykkzdmk2VmdLQk13R0JJT3RRMFJUSkRBQUZjU0JYck9Wb1dzNDk?oc=5",
+                "source": "证券之星"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，同花顺财经报道，美联储加息抬高贴现率，AI数据中心融资先承压。同日New York Daily News的报道标题为「美联储无视特朗普，对抗通胀」，指向白宫施压未改变决议结果。",
+            "kind": "fact",
+            "source_ids": [
+              "s034",
+              "s066"
+            ],
+            "sources": [
+              {
+                "title": "美联储加息抬高贴现率 AI数据中心融资先承压",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2dDlZVEFVSUh3TVJIdEZuTnpOMm8yUDJkX01qNVNUNTB4dWhEdGFPVnhkaTQ5N041WFpvUUdUSXlTX1ZQY3RROHZpWmZpVTZ0MXdBRlB0LVp5NUdoSG5ZXw?oc=5",
+                "source": "同花顺财经"
+              },
+              {
+                "title": "The Federal Reserve ignores Trump and fights inflation",
+                "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORll2cmRzYXhEMFdOcUhYUWU5dmxkaWlmMExOaGJIVkJnTW15YlhiRWZCbGloU0dST1c4MTJ0ZXNuMVFyOHpCU0tReWFIdDNFdXJaanZrY1FHX1FfVEkxNzAtak1rY24xU1VoX1k3eTVxanRyQWxpVGVkd3U1S2pVNU9vZkt1XzRNOXBNYXprS0NFNlNzTndRR3pB?oc=5",
+                "source": "New York Daily News"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "贴现率上行最先传导到长周期、重资产项目。AI数据中心建设依赖长期债务与股权融资，融资成本抬升会推迟开工时点，进而影响算力供给的投放节奏。对依赖外部算力租赁的经营者，中期租价的下行空间被压缩。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "经济学家分歧本身构成信息：路径不确定时，企业做资本开支决策的折现假设会分化，同一项目在不同机构得到不同估值。经营者应把利率假设写成区间而非单点，避免用最乐观情景锁定长期合同。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月10日，瑞士央行连续第六次维持0%利率不变，行长施莱格尔称当前货币政策是扩张性的，汇率条件成为焦点。主要央行政策方向分化，跨境收款与结算的汇率敞口需要单独管理。",
+            "kind": "fact",
+            "source_ids": [
+              "s038",
+              "s053",
+              "s068"
+            ],
+            "sources": [
+              {
+                "title": "瑞士央行连续六次维持零利率，明年会加息吗？-市场参考",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CdG5PNkpYRVotam5KQVNwSVYxU1JxVEFpRC0tRXpsZy1waUJYbmdERUIwanRlblVVM2E4eE93RG9rTHVxUElPNHR4QXN3Q0E?oc=5",
+                "source": "金十数据"
+              },
+              {
+                "title": "瑞士央行行长施莱格尔：当前货币政策是扩张性的_外汇动态报道",
+                "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94UG1YWDNjV2xHbV9tdkxOSFlNODY5V3JjWU1KV21GZzNPelFKOHAtVm83dlFUQ240ZXM4aXhERHdmZUgzcEg1a1dTOHJXbDUyS19PZU1qc3BtTGdfMlFyeDhteVo2R1k?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "瑞士央行维持0%利率后，汇率条件成焦点_外汇动态报道",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVklDSERIaTNTU08xTDVtVEVxRzlSTVlERDE4Zk1PaHVVbkxBLVg4VlBaMlBUcFFSbm92bFduY3pNLTF2OXFmSlVib29zQmhDLWNWUHhKX0NEZw?oc=5",
+                "source": "汇通财经"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s029",
+          "s034",
+          "s038",
+          "s039",
+          "s040",
+          "s042",
+          "s053",
+          "s055",
+          "s062",
+          "s063",
+          "s066",
+          "s068"
+        ],
+        "sources": [
+          {
+            "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+            "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+            "source": "MarketWatch"
+          },
+          {
+            "title": "美联储加息抬高贴现率 AI数据中心融资先承压",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2dDlZVEFVSUh3TVJIdEZuTnpOMm8yUDJkX01qNVNUNTB4dWhEdGFPVnhkaTQ5N041WFpvUUdUSXlTX1ZQY3RROHZpWmZpVTZ0MXdBRlB0LVp5NUdoSG5ZXw?oc=5",
+            "source": "同花顺财经"
+          },
+          {
+            "title": "瑞士央行连续六次维持零利率，明年会加息吗？-市场参考",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CdG5PNkpYRVotam5KQVNwSVYxU1JxVEFpRC0tRXpsZy1waUJYbmdERUIwanRlblVVM2E4eE93RG9rTHVxUElPNHR4QXN3Q0E?oc=5",
+            "source": "金十数据"
+          },
+          {
+            "title": "US stocks set to fall as forecasts show more rate rises to come",
+            "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "美联储加息“鹰鸽交织”，今晚CPI检验后续动作_国内经济_财经",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85aGdBa2xkWE1MTkVzZm5vMGpwODNmcWFnVEZKZzBENUw4M25VWTFfRjk5N2h0U2hORl9GaDgxa3lhcF9DZXZLUW1iOHR3RE5lWkEwTGxHY1V1Qk9vV0VlSw?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "美联储加息最新消息！黄金跳水 白银重挫！",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fV0ZJVFN4S3FxRlVJTDV2X0huN1JCME9vRC10dGN1VXU5Qm84UFA0Y05yR0pGaFZNZDlDbGt2Ykkzdmk2VmdLQk13R0JJT3RRMFJUSkRBQUZjU0JYck9Wb1dzNDk?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "瑞士央行行长施莱格尔：当前货币政策是扩张性的_外汇动态报道",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94UG1YWDNjV2xHbV9tdkxOSFlNODY5V3JjWU1KV21GZzNPelFKOHAtVm83dlFUQ240ZXM4aXhERHdmZUgzcEg1a1dTOHJXbDUyS19PZU1qc3BtTGdfMlFyeDhteVo2R1k?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "Treasury yields are little changed after Fed hike as traders await inflation data",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
+            "source": "CNBC"
+          },
+          {
+            "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5",
+            "source": "Bloomberg.com"
+          },
+          {
+            "title": "美联储加息并释放鹰派信号，今晚九点半CPI将检验明年加息路径！-市场参考",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13UDJGekRLQnpBQUdtZEJrRXZ6MFQ5aVZiMzBRa0ZKX1dKQTJpYTlkblo1VnEwaHJ3dW1pM2ZCQzZ0Y1pVeFBiZTVyLUt5dzQ?oc=5",
+            "source": "金十数据"
+          },
+          {
+            "title": "The Federal Reserve ignores Trump and fights inflation",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORll2cmRzYXhEMFdOcUhYUWU5dmxkaWlmMExOaGJIVkJnTW15YlhiRWZCbGloU0dST1c4MTJ0ZXNuMVFyOHpCU0tReWFIdDNFdXJaanZrY1FHX1FfVEkxNzAtak1rY24xU1VoX1k3eTVxanRyQWxpVGVkd3U1S2pVNU9vZkt1XzRNOXBNYXprS0NFNlNzTndRR3pB?oc=5",
+            "source": "New York Daily News"
+          },
+          {
+            "title": "瑞士央行维持0%利率后，汇率条件成焦点_外汇动态报道",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVklDSERIaTNTU08xTDVtVEVxRzlSTVlERDE4Zk1PaHVVbkxBLVg4VlBaMlBUcFFSbm92bFduY3pNLTF2OXFmSlVib29zQmhDLWNWUHhKX0NEZw?oc=5",
+            "source": "汇通财经"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 23755,
+      "completion_tokens": 2906
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "国内方面，12月10日中央经济工作会议在北京举行，提出保持适当的财政赤字、债务规模和财政支出强度，明年财政倾斜与项目落地聚焦「六张网」；中国入世25周年，关税总水平降至7.3%，经济总量增长超11倍。国外方面，美联储12月加息落地并释放鹰派信号，主席Kevin Warsh在发布会指向后续两次加息，华尔街经济学家对加息一次还是两三次出现分歧；瑞士央行连续第六次维持0%利率。加息抬高贴现率，AI数据中心融资率先承压。",
+      "trends": [
+        {
+          "label": "财政前置",
+          "text": "中央经济工作会议定调保持适当赤字与支出强度，「六张网」成为明年财政倾斜与项目落地主方向。财政资金前置将先拉动基建与设备采购订单，再传导至中小供应商现金流。"
+        },
+        {
+          "label": "加息外溢",
+          "text": "美联储加息并指向后续两次加息，贴现率抬升直接推高AI数据中心融资成本。资本开支密集的算力项目将延后或缩表，上游芯片与电力设备订单节奏随之放缓。"
+        },
+        {
+          "label": "算力绕道",
+          "text": "美商务部新规生效压低中国AI算力供给，企业转向在美国租用英伟达算力以绕开出口管制。短期以租金换算力，长期推高国产GPU两万卡集群点亮需求。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "中央经济工作会议定调财政强度",
+          "text": "12月10日，中央经济工作会议在北京举行，提出保持适当的财政赤字、债务规模和财政支出强度。会议同时明确「六张网」为明年财政倾斜与项目落地主要方向。",
+          "source_ids": [
+            "s026",
+            "s028",
+            "s033"
+          ],
+          "sources": [
+            {
+              "title": "中央经济工作会议：保持适当的财政赤字、债务规模和财政支出强度",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BaDV4TE12ZjVjRXROd0lpMWJzZXUyUjZGb05DeDk4amdnM3VxV1ZSdXl1c3I2TEdXSHZTdTRRLXdqbkxkN19HblpMb1FESFNjNFZZ?oc=5",
+              "source": "大河财立方"
+            },
+            {
+              "title": "“六张网”是明年财政倾斜和项目落地的主要方向｜宏观晚6点",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBReVRZWWZvWG1ndUNnM3ZiOXV6dWlORGNwWWZqREtuSzJjMEkzclRGakVrRlhiMEZWa3FqZ3lfZ0dqcXMzZG5Lc04yUE1taW8xNTR4c1RCRTg?oc=5",
+              "source": "Jiemian.com"
+            },
+            {
+              "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41S0xiQi1nZUVGenAySWNiaU1GSFNvVFhwb25ZRXdUbF91LTFYNlp2eVg2NWgwMHNVMlp1VUhPSkdOOU1BQWlyYWpLbFo5dw?oc=5",
+              "source": "川观新闻"
+            }
+          ]
+        },
+        {
+          "title": "美联储加息后释放鹰派信号",
+          "text": "12月10日，美联储宣布加息，主席Kevin Warsh在发布会指向后续两次加息。华尔街经济学家对再加息一次还是两三次出现分歧，美股期货走低。",
+          "source_ids": [
+            "s029",
+            "s039"
+          ],
+          "sources": [
+            {
+              "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+              "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "US stocks set to fall as forecasts show more rate rises to come",
+              "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+              "source": "Financial Times"
+            }
+          ]
+        },
+        {
+          "title": "瑞士央行连续六次维持零利率",
+          "text": "12月10日，瑞士央行宣布维持利率在0%不变，为连续第六次按兵不动。行长施莱格尔称当前货币政策具扩张性，汇率条件成为后续焦点。",
+          "source_ids": [
+            "s038",
+            "s044",
+            "s053"
+          ],
+          "sources": [
+            {
+              "title": "瑞士央行连续六次维持零利率，明年会加息吗？-市场参考",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CdG5PNkpYRVotam5KQVNwSVYxU1JxVEFpRC0tRXpsZy1waUJYbmdERUIwanRlblVVM2E4eE93RG9rTHVxUElPNHR4QXN3Q0E?oc=5",
+              "source": "金十数据"
+            },
+            {
+              "title": "瑞士央行维持零利率 密切关注通胀动向",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5aEhfN1VKczNmRWR0N2VpNlpCNzkwRVlwdEJQbmplRWRNaUp5Q05ZTGRKemJNckJBX3NnOXpweXhmenpRSnVrc2o0dmduelZJOWVsaFJoSWZDSjRYXzlBY1ZuNA?oc=5",
+              "source": "东方财富网"
+            },
+            {
+              "title": "瑞士央行行长施莱格尔：当前货币政策是扩张性的_外汇动态报道",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94UG1YWDNjV2xHbV9tdkxOSFlNODY5V3JjWU1KV21GZzNPelFKOHAtVm83dlFUQ240ZXM4aXhERHdmZUgzcEg1a1dTOHJXbDUyS19PZU1qc3BtTGdfMlFyeDhteVo2R1k?oc=5",
+              "source": "汇通财经"
+            }
+          ]
+        },
+        {
+          "title": "中国关税总水平降至7.3%",
+          "text": "12月10日，中国入世25周年数据公布，关税总水平降至7.3%，低于入世承诺，经济总量较入世时增长超11倍，货物贸易跃居世界第一。",
+          "source_ids": [
+            "s052",
+            "s059",
+            "s076"
+          ],
+          "sources": [
+            {
+              "title": "中国入世25周年：关税降至7.3%，货物贸易跃居世界第一",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZUhsUGFRZ3dXWXhHdk96NGpfWFNBTXlUVDdudlJDc2tuU0dQQjgyX2swbFc1dWtKbi1nTlNKS1BPc3JxRG5PaGdQV3dlbV9kaTgyMHhLT2ZTOS1CQ25BMll1RmtNa3F5UW1BbDAxX3B4OERxMnRmR0M4TTBkc2Z1NG9Ec05ZWmNHV2NUaw?oc=5",
+              "source": "Sohu"
+            },
+            {
+              "title": "中国关税总水平降至7.3%，低于加入世贸组织承诺",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RTEI0UUxRSVJ6NW96ZFdnUE9TYlBvMi1DT0xETllSZ09ydnFzS0RhWlI2cl85SDF3d1RhSEhGeGdDTVl4emdScXRlbGJlNmdabGJpOEJ0NzhYcnZzRTBZaQ?oc=5",
+              "source": "ThePaper.cn"
+            },
+            {
+              "title": "入世25年中国经济总量增长超11倍，关税总水平降至7.3%",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54eHcxcVNFd1lYeUZLTHYzbHJXSUl3OUxzRG9KYkREWjhwVnlTRHF6X2pQYUtleUFxVVR5ellnS05QREZzdlYyZ0hNZ3VKaTU4YVE?oc=5",
+              "source": "凤凰网"
+            }
+          ]
+        },
+        {
+          "title": "博通AI芯片收入增245%",
+          "text": "12月10日，博通发布财报，单季净利223亿美元，AI芯片收入同比增长245%，并给出营收翻倍指引，分析师称SpaceX为神秘客户。",
+          "source_ids": [
+            "s050",
+            "s075",
+            "s110"
+          ],
+          "sources": [
+            {
+              "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+              "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "【BT财报瞬析】单季狂赚223亿美元，博通向英伟达发起AI芯片攻势",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9udV9GbTVhMl9wYjVLY2ZRbTFueFBDSFRYWUNVc2l2bU1LSWZlV09zV3hZeGl4NmVPMG5pYXY3VEYyTmRrclV0TGpPYklzQW11d3doMXE3MWxGak8x?oc=5",
+              "source": "BT财经"
+            },
+            {
+              "title": "AI收入暴增245%！博通营收破千亿美元，定制芯片冲击英伟达护城河",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91OFNIWms1QWdyVkRPelBDX09NZ0w4blJHSDNTWXM5VnNsSk9Wel9fRmdQY0lRMkRKUnk1UE9Oc29FREJkQzJWd0FZZThNR3JlODdYOEdMcWR1eGYxRDJISUhuM08xZXNYVjFtME84M2c?oc=5",
+              "source": "新浪网"
+            }
+          ]
+        },
+        {
+          "title": "工信部推进工业互联网平台培育",
+          "text": "12月10日，工业和信息化部宣布开展工业互联网平台培育培优工作，指向平台分级评价与重点企业扶持。",
+          "source_ids": [
+            "s100"
+          ],
+          "sources": [
+            {
+              "title": "工业和信息化部：开展工业互联网平台培育培优工作",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VS0ZuQ2xsaDBpX3JuektheGtVekk3aXFyNDhUamNqWl8xMExDZ3FLRzBiZVYyelR4VG52MnRUNk5QZjdWbzZtakxzVHozdGZqUWc?oc=5",
+              "source": "大河财立方"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "AppSumo 上线的 AI 建站产品",
+      "one_liner": "用 AI 搭建产品首版，通过 AppSumo 一次性买断渠道做到月销 1.2 万美元。",
+      "acquisition": "获客主渠道为 AppSumo 平台分发，借助其既有买家流量完成冷启动，而非自建 SEO 或投放。首版开发耗时约一个月，建站与开发成本约 750 美元。素材未披露转化率与获客单价。",
+      "delivery": "交付以单人开发为主，用 AI 完成首版构建，压缩人力投入。首版成本约 750 美元，边际成本集中在服务器与 AI 调用，随用户增长线性上升，未披露具体工具链。",
+      "monetization": "变现采用 AppSumo 一次性买断制，月度销售额达到 1.2 万美元。买断模式现金流前置，但缺少订阅续费，收入依赖持续上新品与渠道复购。",
+      "reusable": [
+        "先用一个月、约 750 美元做出可售首版，再谈增长",
+        "把 AppSumo 作为首发渠道，用平台买家流量替代自建投放",
+        "买断制先收现金，但需提前规划续费或升级款补收入"
+      ],
+      "source_ids": [
+        "s002"
+      ],
+      "sources": [
+        {
+          "title": "Reaching $12k in monthly sales by building with AI and launching on AppSumo - Indie Hackers",
+          "url": "https://www.indiehackers.com/post/case-studies/reaching-12k-in-monthly-sales-by-building-with-ai-and-launching-on-appsumo-sdl6mYQYa7uPWk1CC8xn",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "what": "开源推理引擎，将模型拆分到 GPU、内存与 SSD 上运行，使普通 Mac 与 PC 可跑本地模型。",
+        "tech": "Rust 实现，按显存、内存、磁盘分层调度模型权重，降低单机显存门槛。",
+        "usecase": "无独显或显存不足的本地大模型部署。"
+      },
+      {
+        "repo": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "what": "面向 AI 代理的记忆层，让代理在运行中积累并调用历史经验。",
+        "tech": "Python 实现，以可学习记忆结构替代一次性上下文拼接。",
+        "usecase": "需要跨会话保持状态的代理工作流。"
+      },
+      {
+        "repo": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "what": "本地插件，把工具输出挡在编码代理上下文窗口之外，减少上下文占用。",
+        "tech": "沙箱加 SQLite FTS5 检索，按需取回工具结果。",
+        "usecase": "长任务编码代理的上下文管理。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月10日，Sensor Tower 预计2027年苹果 App Store 将迎来近300万款新应用，Google Play 与 App Store 合计新增超670万款。",
+            "source_ids": [
+              "s045",
+              "s115"
+            ],
+            "sources": [
+              {
+                "title": "Sensor Tower：苹果App Store商店2027年预计将迎来近300万款新应用",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BWUY4eEdMcFRETko5OTY5QkdHZ3lxYTF5SVNKMEtxVWRUOHJMUXVqMVV2N0ppSm8yTU5ZVnVlM21sRG9qdXk5a3k5ZndsS0xKUzJKcEI3OUI2QTZLRExFR0pEakVSYm55LU9JR204QnQ?oc=5",
+                "source": "新浪网"
+              },
+              {
+                "title": "Sensor Tower：预计2027年苹果App Store和Google Play新增应用将超670万款",
+                "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjlWRk1aX29JQTlYVVYyZm1pektJQTA2dWZaN0d2Y0NMUTMyTURYZmM4ekRyUWVpLVcxV3BUb2owenZSUjg4QVdoTnRPUWRlS1VvNE1zLW53U2hSVlhDaC1vNXFjaEpsRnRDX083eU9fdk1uLWxFRm1WVjh2dzZrUDNZX0lZb19vSWNVczNNV0FHM0pnYXpUY2Vhb29iSEI2OEVKcFU3RVlXMGpLNndn?oc=5",
+                "source": "디지털투데이"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，Hacker News 首页一条帖文称，某开源 CMS 项目以30万美元自筹资金维持开发，获23条讨论。",
+            "source_ids": [
+              "s043"
+            ],
+            "sources": [
+              {
+                "title": "I'm funding my open source CMS with $300K",
+                "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+                "source": "Hacker News"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月10日，X 用户称 OpenAI 正计划向其他公司出售自研 AI 芯片，消息引自其公开发言。",
+            "source_ids": [
+              "s020"
+            ],
+            "sources": [
+              {
+                "title": "Choblin on X: \"🚨JUST IN: OpenAI is reportedly planning to sell its own AI chips to other companies. Speaking at the…\"",
+                "url": "https://x.com/choblin29/status/2130193656594248093",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，X 用户称中国电信发布2850亿参数开源模型，端到端在8192张昇腾910C上训练完成。",
+            "source_ids": [
+              "s022"
+            ],
+            "sources": [
+              {
+                "title": "Finance Spot on X: \"China Telecom released a 285B-parameter open-source model trained end-to-end on 8,192 Ascend 910C ch…\"",
+                "url": "https://x.com/financespotnews/status/2129931436266582292",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月10日，X 用户称 DeepSeek 开源其在华为昇腾芯片上运行模型的代码。",
+            "source_ids": [
+              "s025"
+            ],
+            "sources": [
+              {
+                "title": "Barrett on X: \"DeepSeek just open-sourced the code it uses to run its AI models on Huawei’s Ascend chips. Washingto…\"",
+                "url": "https://x.com/BarrettYouTube/status/2128674337142272396",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.02,
+    "date": "2026-12-10",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-10.mp3",
+    "duration": 786.8,
+    "size": 4720752,
+    "chars": 3966
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 18,
+      "tiktok": 10,
+      "x": 9,
+      "macro": 20,
+      "industry": 10,
+      "econ": 24,
+      "ai": 27,
+      "tech": 2
+    },
+    "github": 12,
+    "x_trends": 0,
+    "youtube": 61,
+    "failures": [
+      "GoogleNews:人工智能 大模型 when:1d",
+      "GoogleNews:AI model launch when:1d",
+      "GoogleNews:智能制造 when:1d"
+    ],
+    "dropped_seen": 6,
+    "usage": {
+      "prompt_tokens": 23755,
+      "completion_tokens": 2906
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.02
+  }
+}

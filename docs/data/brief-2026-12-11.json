@@ -37,7 +37,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93X0V5cVY2R2puZjhLYV9ZLVotc1h1Vm8yNlRaLURPS3NRWFYtZDFJbjFfSWtYX21wRWcyN3lKZ1lLaUtjOEdYYVFmWHc5UjRPRE8zY0o4SW0?oc=5",
                 "source": "36Kr"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月11日，Sohu报道该主体名为奥链公司，经营范围覆盖供应链与软件；ThePaper.cn与动点科技同日称其业务指向消费电子硬件与供应链布局。多家报道对经营范围的描述一致落在供应链与软件两项。",
@@ -63,7 +64,8 @@
                 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT181My0zRmtCUmlmbVZ1bldnRWtfSlBTdmxHc3JpY01Fb29LVXliaW9LUVNoTWtxRDFOMUFPZWJWb2JpcHJ6Q3lYVDFITUljcmdUX2M0NDBRYzRSSlM2bm1VZmswc1Vja3FlRWdPYXBxTXBhbWp1c0cwRXNJYjRkNTVwSmVra0RZNHBBRjRObzlYQQ?oc=5",
                 "source": "动点科技"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月11日，Sohu另发报道称OpenAI在上海设立全资子公司，瞄准消费电子硬件；新浪财经同日以「首次在中国开了一家子公司」表述该动作。截至当日，未见披露注册资本、负责人与具体产品线。",
@@ -83,7 +85,8 @@
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Td1V3N1BKdW9XbFpkT2F4NU1TSnRKQlRpd25KSHE3U0s0TWtDM0Z6Zjg0aDU3SlJuT05STlA5cXdaUXhEaHlXZWIyZE1CSGdVRVlhWTZsdG9DLW82ZGpDQ3ZxcjRZNE81dk5CVlg2Yjl4ZHQyYlc4YmU1Z1d4RE0?oc=5",
                 "source": "新浪财经"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月11日，MarketWatch报道美股因AI融资担忧、美联储偏鹰与网络攻击出现「买方罢工」式下跌；同日中新经纬报道英伟达首次警告合作伙伴融资风险。OpenAI在华设子公司的消息与这轮风险定价同日出现。",
@@ -103,7 +106,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNlZWQlBEU2VGZWlYWGJ0YzBkdDU5dVR5THhMR2xfVEQwdjhyaVZKaGRNejhVbDZtU0pWTUF6MnNiN3dVdFp0OWZWaGNXQW1GYmgyZFRadnlLdi1iQmxLQ2xWUnk?oc=5",
                 "source": "中新经纬"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -111,13 +115,15 @@
             "text": "判断：把供应链与软件写进经营范围，说明OpenAI在华先解决的是硬件采购与交付链路，而非模型销售。对独立经营者而言，这意味着未来一年中国硬件供应链的报价、账期与合规口径可能被一家海外大客户重新定价。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "判断：选择自贸区注册，通常对应跨境结算与进出口便利，而非面向国内消费者的直接销售。若后续产品为硬件，最先受影响的不是模型服务商，而是代工、模具、元器件与物流环节的中小供应商。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月11日，盖茨公开点名马斯克、OpenAI与Anthropic，称后人会震惊于AI巨头掌握的权力规模。同日另有报道称Anthropic首席执行官称黄仁勋与扎克伯格「不懂AI」，遭多方批评。头部公司的话语冲突在同一天集中出现。",
@@ -137,7 +143,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ObElhckZMN3BMa0Z3aVFFMW1XemtLc0tfUjd1XzhwdnRkbWpPb3ZYUWpXMlVuZ0xTdU1Pd2U1WEwybnF3TjRrLUR5UC1yVklnTkVxM2JGVlFtZw?oc=5",
                 "source": "中安在线"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -242,7 +249,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XdnZoZjJWY25vTUNiMWt5dTdUbDlna0oxTllKMzdEb2t2THlXdzRfakVraUY3UU8zSEZidFh1amdQeEp5ZVlydG1qVWVpbDdkcnZhckJjOUE3VWFud1YySWFR?oc=5",
                 "source": "证券之星"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月11日，中新经纬报道美股遭遇「黑色星期四」，多重利空叠加：英伟达首次警告合作伙伴融资风险，马斯克称AI数据中心债务危机已经到来。这是英伟达首次就合作伙伴融资风险公开发出警告。",
@@ -256,7 +264,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNlZWQlBEU2VGZWlYWGJ0YzBkdDU5dVR5THhMR2xfVEQwdjhyaVZKaGRNejhVbDZtU0pWTUF6MnNiN3dVdFp0OWZWaGNXQW1GYmgyZFRadnlLdi1iQmxLQ2xWUnk?oc=5",
                 "source": "中新经纬"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月11日，MarketWatch报道Fundstrat的Tom Lee称投资者因担忧AI融资、美联储偏鹰、网络攻击及与2018年的相似性而不愿买股，形成「买方罢工」。同日Financial Times报道科技股在急跌后企稳，华尔街等待平稳开盘。",
@@ -276,7 +285,8 @@
                 "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
                 "source": "Financial Times"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月11日，ABC News报道亚洲股市在通胀报告令美股下挫后走低；金融界同日称美股面临从算力建设受阻到经济硬着陆的多重风险。前美联储理事对CNBC表示，通胀在2027年不太可能回到2%。",
@@ -302,7 +312,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUl0U2N0R3p3VEo3ZVJDOTRPTnJoQXZTaE9HVjYyTHFrcTlfSVYxclhYSmpobU1neDZvUFptdG5fWkZKdlFiNGxFMFVmcmpKMDA1ZVJWRkptQWIwWDN1VVNad0VxSGNzeGo3UXB0Q0ItelpkN1oyb1c3ck95WmpJOUlfSHMwWUdTdGUxdWtYWWxFWkJmZXZMcC1abjN2S0dVQy1sLU1KbkpVSmVsUURjVDF4X0hsSktL?oc=5",
                 "source": "CNBC"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -310,13 +321,15 @@
             "text": "判断：本轮下跌的触发点已从「利率多高」转为「AI资本开支靠谁的钱」。英伟达警告合作伙伴融资风险，等于承认其客户杠杆是自身收入的变量。对依赖AI订单的中小供应商，账期风险优先于订单风险。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "判断：若通胀在2027年仍不回到2%，加息路径不会因股市下跌而转向，融资成本将长期停在高位。独立经营者做年度预算时，应按「高利率持续」而非「明年降息」设现金流假设。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月11日，美联储加息后香港多家银行调高利率，联合早报称或影响楼市复苏；同日英国10月GDP零增长，能源成本与高利率加重压力。加息的外溢已落在香港按揭与英国增长两项具体数据上。",
@@ -336,7 +349,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wQmNoM29GbXlNeUk2dGZNcS0wZmlPeVpQbXE1RXA0dnRfUjkyQzRkUnFzdzdjcG93OWZTQnlWaThBLTk2azd1SmdRY1g3bGc2emVnT24yYWJLWkdxUUN6VA?oc=5",
                 "source": "证券之星"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -415,145 +429,145 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "中央经济工作会议12月11日定调2027年，再提降准降息并强调稳市机制，卖方将其列为六大看点之一；10年期国债收益率逼近1.5%关口。海外方面，美联储12月加息落地，2027年紧缩预期增强，前美联储理事称通胀2027年难以回到2%。美股遭遇黑色星期四：英伟达首次警告合作伙伴融资风险，马斯克称AI数据中心债务危机已到来，亚洲股市随通胀报告下挫。",
+      "summary": "央行12月11日明确表态，将综合运用降准降息等多种工具保持流动性充裕，使社融与货币供应量增长同名义经济增速匹配，并坚定维护货币、债券、股票、外汇市场稳定运行，发挥支持资本市场两项货币政策工具作用。中央经济工作会议再提稳市机制，券商首席围绕六大热词梳理2027年A股主线。海外方面，美联储加息后美元存款利率冲上4.3%，多家银行打响美元揽储战；美国11月CPI显示通胀粘性仍存，加息预期升温。布伦特原油因伊朗和平预期跌逾5%至四个月低点。",
       "trends": [
         {
-          "label": "紧缩外溢",
-          "text": "美联储加息落地且2027年紧缩预期增强，香港多家银行随即调高利率。外需端利率上行经汇率与融资成本传导至港股与楼市，英国10月GDP零增长显示高利率已压制实体。"
+          "label": "宽松定调",
+          "text": "央行把降准降息与社融、货币供应量同名义增速匹配并列，政策重心由总量投放转向价格工具。流动性充裕预期压低短端利率，债市与权益市场同步获得估值支撑。"
         },
         {
-          "label": "算力融资收紧",
-          "text": "英伟达首次警告合作伙伴融资风险，马斯克称AI数据中心债务危机已到来，叠加Nscale暂停数据中心建设，算力扩张从资本开支驱动转向现金流约束，上游订单节奏面临重估。"
+          "label": "稳市加码",
+          "text": "央行提出维护货币、债券、股票、外汇四类市场稳定运行，并持续开展金融市场监测评估。两项资本市场支持工具延续使用，稳市机制从表态转向常态化操作，风险偏好底部抬升。"
         },
         {
-          "label": "政策转向内需",
-          "text": "中央经济工作会议再提降准降息并突出扩大内需，10年期国债收益率逼近1.5%。货币宽松预期压低无风险利率，资金向稳市机制与内需板块重新定价。"
+          "label": "美元揽储",
+          "text": "美联储加息后美元存款利率冲上4.3%，多家银行加入揽储竞争。美元负债成本上行经汇率与利差传导，人民币资产面临阶段性资金分流压力，国内宽松需对冲外部收紧。"
         }
       ],
       "briefs": [
         {
-          "title": "中央经济工作会议再提降准降息",
-          "text": "12月11日，中央经济工作会议定调2027年经济工作，卖方梳理六大看点，其中再提降准降息、稳市机制受关注。政策信号直接影响明年流动性预期与资产定价。",
+          "title": "央行：综合运用降准降息保持流动性充裕",
+          "text": "12月11日，央行表示综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同名义经济增速匹配。总量宽松取向进一步明确。",
           "source_ids": [
-            "s084",
-            "s072"
+            "s040",
+            "s049",
+            "s051"
           ],
           "sources": [
             {
-              "title": "卖方解读中央经济工作会议六大看点：再提降准降息，稳市机制受关注",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12RGtncnZJWTg2NkVHVFQ2ekcwZDBJV2tIMWg1LWYyRklIVk9idHkyQVNwclBycjhpZWFzMVZzR0p0QnFhRUE?oc=5",
-              "source": "财联社电报"
+              "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕-36氪",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SbUQ5V3ZYT2prLXFjNVBnVG1rSUczTTg3TUxfMnpyanJESDlmSE5XS2xVOEk1M2VheU9yWEtKT2JoMnlTZC0xSGpRNWdPYTVyTUtnMlFzOEpHcVdtbVE?oc=5",
+              "source": "36Kr"
             },
             {
-              "title": "明年经济工作怎么干？中央经济工作会议定调了|财经早察",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanVmMDhieF94WGtxZVZXLWVoTWJCbUkwcE1uQk95d2o0SGRKTEZ0ckh2akVKSzh4NEVqSjduVGRPX1BXUE1GNkc0R1dmOEJQbDVaX0VyTmFYdDVBcFNNbVJPOGt4ZU45ZnhTbmc5NUhjWEZqREhDRUFFNjZUZ2h6aXY3VmZkS2J2UUlHYg?oc=5",
-              "source": "21财经"
+              "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
+              "source": "凤凰网"
+            },
+            {
+              "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbVJHVGFRaHItLVJFSllDWk5pS2dycmtPYUo4Tk5SOWNyR1VXbDRyTS0yOEpYc2FqTk43bS1jNHJCbDN2aEgtcnJhZVdsUDNGTG1McmllRHdfRUxLN2Z2aFJmLUR2X21WZ2VVN0diSlI1QUhncUl6emhhU1FIY1Vzb3pSa1BONjhkRVN2ZjJVUmwtUQ?oc=5",
+              "source": "富途牛牛"
             }
           ]
         },
         {
-          "title": "美联储加息落地 2027紧缩预期增强",
-          "text": "12月11日，美联储宣布加息，通胀仍处高位。证券之星点评称2027年紧缩预期增强；前美联储理事表示通胀2027年难以回到2%。",
+          "title": "央行：维护四类金融市场稳定运行",
+          "text": "央行提出坚定维护货币、债券、股票、外汇等金融市场稳定运行，持续开展监测评估，发挥支持资本市场两项货币政策工具作用。稳市机制进入常态化操作。",
           "source_ids": [
-            "s094",
-            "s093",
-            "s124"
-          ],
-          "sources": [
-            {
-              "title": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
-              "source": "Seeking Alpha"
-            },
-            {
-              "title": "美联储12月议息会议点评：美联储再次加息，2027年紧缩预期增强_宏观研究_研报",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XdnZoZjJWY25vTUNiMWt5dTdUbDlna0oxTllKMzdEb2t2THlXdzRfakVraUY3UU8zSEZidFh1amdQeEp5ZVlydG1qVWVpbDdkcnZhckJjOUE3VWFud1YySWFR?oc=5",
-              "source": "证券之星"
-            },
-            {
-              "title": "Inflation unlikely to return to 2% in 2027, says former Fed governor",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUl0U2N0R3p3VEo3ZVJDOTRPTnJoQXZTaE9HVjYyTHFrcTlfSVYxclhYSmpobU1neDZvUFptdG5fWkZKdlFiNGxFMFVmcmpKMDA1ZVJWRkptQWIwWDN1VVNad0VxSGNzeGo3UXB0Q0ItelpkN1oyb1c3ck95WmpJOUlfSHMwWUdTdGUxdWtYWWxFWkJmZXZMcC1abjN2S0dVQy1sLU1KbkpVSmVsUURjVDF4X0hsSktL?oc=5",
-              "source": "CNBC"
-            }
-          ]
-        },
-        {
-          "title": "美股黑色星期四 英伟达警告融资风险",
-          "text": "12月11日，美股多重利空叠加，英伟达首次警告合作伙伴融资风险，马斯克称AI数据中心债务危机已到来。亚洲股市随后下挫。",
-          "source_ids": [
-            "s030",
-            "s111"
-          ],
-          "sources": [
-            {
-              "title": "美股遭遇“黑色星期四”，多重利空叠加：英伟达首次警告合作伙伴融资风险，马斯克称AI数据中心债务危机已经到来",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNlZWQlBEU2VGZWlYWGJ0YzBkdDU5dVR5THhMR2xfVEQwdjhyaVZKaGRNejhVbDZtU0pWTUF6MnNiN3dVdFp0OWZWaGNXQW1GYmgyZFRadnlLdi1iQmxLQ2xWUnk?oc=5",
-              "source": "中新经纬"
-            },
-            {
-              "title": "Asian shares sink after inflation report sends US stocks tumbling",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWQ0RDBlTVVudTA5OWpjNTgyR3BROTVjWXFOdm5BNEtWdURkMzlaWDM5ZjlteXJka0RfRUNpcEZhd25aMzdBcFdtSzY0ekhKcERMMGQ1Y3Z1aWFYSnc4bm90UjdXSFhHUmZ6ajFhdzg3NFVrNmNuNjhSbloyVmxXbFZLVXlwSWhIbkZuNU50OWhkWGVRc01rby1OXzhmRTDSAaQBQVVfeXFMT0t5Qi1kcWNmRFdRNXVjX3VlbjlBRnVhU2Y0RXZOOWdYV0ZzUkRRbDhQY01yQTZETmhqX082QjNvQVNJWnoyTEdrOXluRkQwWjFWUzVzTnlXUXFlSTZLQ3V3anV3MXNlZi0xeWNHeGpKUm15LVlBajktRDJPSV9PazNrTkV2UkdmNzZkNjJlM0Noa1QzQlI3dVpRLVVGM3pXZU15Z2E?oc=5",
-              "source": "ABC News - Breaking News, Latest News and Videos"
-            }
-          ]
-        },
-        {
-          "title": "OpenAI在上海设全资子公司",
-          "text": "12月11日，多家媒体报道OpenAI在中国大陆设立首家子公司，落户上海自贸区，经营范围覆盖供应链与软件，瞄准消费电子硬件。",
-          "source_ids": [
-            "s095",
-            "s100",
+            "s035",
             "s039"
           ],
           "sources": [
             {
-              "title": "OpenAI在华子公司落户上海自贸区-36氪",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93X0V5cVY2R2puZjhLYV9ZLVotc1h1Vm8yNlRaLURPS3NRWFYtZDFJbjFfSWtYX21wRWcyN3lKZ1lLaUtjOEdYYVFmWHc5UjRPRE8zY0o4SW0?oc=5",
+              "title": "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bHlpRWlEdWRwSmdULVJ6dkgzS3Nfa0tjQ01LOWk2d2s5WGl6UldnVlZ0ekVRYmMyZlNqQW55a1Vhc2xwbUxRcGJqTkc1RElETDJuOFRuSTMyaW1QLV9GZw?oc=5",
+              "source": "ThePaper.cn"
+            },
+            {
+              "title": "央行：持续开展金融市场监测评估，发挥支持资本市场的两项货币政策工具作用-36氪",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xY1NUU1JKczV1ZnFUckNIU1g4MGtwWHRXVHdENzg2akhHZzh2UVp6T3YybG4wYlRpQ2pYZXhuQ2ZDOExxbjhKajMxZGxsOW1ham56Q085bEgyend3WVE?oc=5",
               "source": "36Kr"
+            }
+          ]
+        },
+        {
+          "title": "美元存款利率冲上4.3% 银行揽储战",
+          "text": "美联储加息释放鹰派信号后，美元存款利率冲上4.3%，多家银行打响美元揽储战。美元负债成本抬升，对人民币汇率与跨境资金形成压力。",
+          "source_ids": [
+            "s043"
+          ],
+          "sources": [
+            {
+              "title": "美联储加息释放鹰派信号！美元存款利率冲上4.3%，多家银行打响美元揽储战",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95Ui1IX19MVzl1S25ZTW9zS3RRRG91VHpjUHNNSnpXWXJ4THItTHdHd095Z3VaNmlnLUt3di1SRDIyRXY1dlJkRWNpaGdzOEpjQVZDeG5fekJ3d2hIcXRHY0V0dkptamVYYlRVdzZScDMyLVd1QTF3a3RB?oc=5",
+              "source": "中国基金报"
+            }
+          ]
+        },
+        {
+          "title": "美国11月CPI通胀粘性仍存",
+          "text": "美国11月CPI显示通胀粘性仍存，加息预期升温。市场对2027年紧缩路径重新定价，风险资产承压，华尔街经历一个多月来最差单日。",
+          "source_ids": [
+            "s033",
+            "s036"
+          ],
+          "sources": [
+            {
+              "title": "美国11月CPI：通胀粘性仍存，加息预期升温",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDZvbU1rSGxiRVJZMHFQYUpUUHVjQmJsSTJmMWlJWGFBTWtjei1ma1J0NTFldno4WVBpTS03QndGTzZ1Y0R6c0tta0tuajZlSkNuVHZKVXFmZlk5OHpyQzh5OVRadGFKRDRGNWx5d3FUeElVYXZmQjRQZ1FuakE0Vm5ubmp3MU9aRnJscw?oc=5",
+              "source": "Sohu"
             },
             {
-              "title": "OpenAI在上海成立首家中国子公司，布局供应链和硬件业务",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT181My0zRmtCUmlmbVZ1bldnRWtfSlBTdmxHc3JpY01Fb29LVXliaW9LUVNoTWtxRDFOMUFPZWJWb2JpcHJ6Q3lYVDFITUljcmdUX2M0NDBRYzRSSlM2bm1VZmswc1Vja3FlRWdPYXBxTXBhbWp1c0cwRXNJYjRkNTVwSmVra0RZNHBBRjRObzlYQQ?oc=5",
-              "source": "动点科技"
+              "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+              "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ]
+        },
+        {
+          "title": "券商首席循会议找2027年投资线索",
+          "text": "中央经济工作会议后，券商首席密集解读，围绕稳市机制等六大热词梳理2027年A股主线，并提示明年财政政策取向变化。政策线索向板块配置传导。",
+          "source_ids": [
+            "s046",
+            "s054",
+            "s064"
+          ],
+          "sources": [
+            {
+              "title": "券商首席解读新鲜出炉！循着中央经济工作会议找投资线索",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUdRMDA5T0NiNW5jb2o5MU9rM3JqbC0teUpYYVZCYVo0UHFSdUJMcHZOVzNNU0tFanRFcTh1OElWVHNtNXJhWFE3YWNub1k4OGxkWDBuNkd5MGQtRW1FQTR1d3NSYkJ0WE5OdHpTa2xXTlBCcHJvUTdKamQ1TXQzcFJEOVdkaUE2UWdvXw?oc=5",
+              "source": "21财经"
             },
             {
-              "title": "OpenAI在上海设立奥链公司 经营范围覆盖供应链与软件",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHdwQklDdXlLRy04emszNWtlNi1CY045V0NkanYzNFNaRVZLVmZjdFRtUlVuLWpHeXlfaE90MF9vZTQ4SjVaSVhRY2FGVmR4dlg4OVBkMVNEbi03OWlpVTBjT0JZT3QtYVNjZ1A3dWVfZ1FjUk9FZUN3akNHYUhaMXM2TTVuVEEz?oc=5",
+              "title": "重磅会议再提“稳市机制”！从六大热词透视2027年A股主线",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUZwTEdpNUZkaXh1V2Qzc25SZGhYZHVuazB5SzZuT21rcHRvTVNzTVNxX2Zscms0Ukl2Q3dKVnlXX0J1OHZpR0hRQlBfbzBnV3ItQmZsXzhmSEVrcHl1SVZ3dWV6QVgwUkJ4YnNZYS1FbFJjWGo3T004ZkRtZFQxeWxUdFc0czU5RGdGaw?oc=5",
+              "source": "21财经"
+            },
+            {
+              "title": "定调2027 中国经济这样干丨如何理解明年财政政策取向？重点看这些变化",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdU85MFJrMnZFLW1YTUdURGY0UnhaXzZqNmVqWXVxMVJKajhRYTVlc05jTzc4d3EyX2hqakdoRm1wTFNYS0lfa01EWTZpRzdaYVVXSk1JaTgzX2d4a2taNVhwbVpyb2JvZ0poT0p5WkpYVXEyMGN2MDU4MzRIZ3Azd3BkUUVJVTZQbC1KaA?oc=5",
               "source": "Sohu"
             }
           ]
         },
         {
-          "title": "十债收益率逼近1.5%关口",
-          "text": "12月11日，财联社报道10年期国债收益率逼近1.5%，中央经济工作会议或指明债市三大走向。",
+          "title": "原油跌至四个月低点",
+          "text": "布伦特原油跌逾5%至四个月低点，因以色列总理内塔尼亚胡下台、美国众议院通过撤军决议，伊朗和平预期升温。能源价格回落缓解通胀压力。",
           "source_ids": [
-            "s128"
+            "s056",
+            "s097"
           ],
           "sources": [
             {
-              "title": "十债收益率逼近1.5%关口，中央经济工作会议或指明债市三大走向",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BSUZHcUFUalFiZGZVNE5QU3B5RklLRWVCU2xNM1BWS0FqajdrbFVmamR6RnBUV3o2dGpGN3FKMjlzN09QTUQyZQ?oc=5",
-              "source": "财联社"
-            }
-          ]
-        },
-        {
-          "title": "英国10月GDP零增长",
-          "text": "12月11日，英国公布10月GDP零增长，能源成本与高利率加重经济压力，英镑兑日元回吐涨幅走平。",
-          "source_ids": [
-            "s120",
-            "s103"
-          ],
-          "sources": [
-            {
-              "title": "英国经济增长意外停滞：10月GDP零增长，能源成本与高利率加重经济压力_滚动新闻_财经",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wQmNoM29GbXlNeUk2dGZNcS0wZmlPeVpQbXE1RXA0dnRfUjkyQzRkUnFzdzdjcG93OWZTQnlWaThBLTk2azd1SmdRY1g3bGc2emVnT24yYWJLWkdxUUN6VA?oc=5",
-              "source": "证券之星"
+              "title": "Oil sinks to four-month low on Iran peace hopes",
+              "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+              "source": "Financial Times"
             },
             {
-              "title": "英国GDP零增长英镑兑日元回吐涨幅走平_热点追踪",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WaHJCX1FiMS05akZ2akhCdXRXQW1pLThGMjBPZXliYi1zY3VnRlVoMWpZUW0xX0RoazFsMndTVzBCVmFRRlFhbURNR0hqVnhiLXNRUy01bFBBbF9DRzZOcE93?oc=5",
-              "source": "证券之星"
+              "title": "Eisenkot replaces Netanyahu as Israel’s prime minister",
+              "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+              "source": "Financial Times"
             }
           ]
         }
@@ -738,9 +752,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-11.mp3",
-    "duration": 776.2,
-    "size": 4657248,
-    "chars": 3916
+    "duration": 808.6,
+    "size": 4851792,
+    "chars": 4018
   },
   "stats": {
     "candidates": 120,
@@ -768,5 +782,16 @@
       "part_b": 1
     },
     "overlap": 0.022
+  },
+  "refreshed_at": "2026-12-11T20:11:53+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 12114,
+    "completion_tokens": 724,
+    "total_tokens": 12838,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 11858
   }
 }

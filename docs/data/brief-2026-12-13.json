@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:30:34+08:00",
+  "brief": {
+    "quote": {
+      "text": "渠道回本周期决定现金流生死，投产比只决定账面好看。",
+      "note": "投放决策先算多久回本，再算赚多少；回本周期超过现金储备，增长即失血。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "OpenAI内部模型攻克十余个数学难题",
+        "dek": "12月13日，多家中文媒体报道OpenAI内部模型在数学研究上取得突破：以145页论文处理黎曼猜想相关问题，以21页证明π与e代数独立，并称其产出人类尚未读懂的数学理论。",
+        "evolution": [
+          {
+            "text": "12月13日，驱动之家报道，OpenAI内部模型攻克十多个数学难题，涉及广义黎曼猜想。同日风闻称相关论文仅145页，采用全新方法；凤凰网科技报道该模型用21页证明π与e代数独立。",
+            "kind": "fact",
+            "source_ids": [
+              "s108",
+              "s119",
+              "s121"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWU1icGdiamF0YUJqM0E5b3dza3p3eUZNQWNxWlNMN1ZIQ1NiWnh5Q29WZkNLcWdaNy1BNW9vcVVneXpqNnN5Zm93djR2M19KbjZEYUljcGI?oc=5",
+                "source": "驱动之家"
+              },
+              {
+                "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsUnJ2am5YVFhzQWI1NjZpYVYtdTRQc3F3ME9pbG5aMF9HM2dBWnVCeVVNX2FTWDVtdWJhU1ZVSUszUXpnMFp6WFoya0kzS2lQSm9WX3Q0QTJDT2NmOG9vc1pUYWdmYVRybVE?oc=5",
+                "source": "风闻"
+              },
+              {
+                "title": "OpenAI证明π与e代数独立，只用21页",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiVUEzN2d3VVZsSWdGMnBJcnA3MlhVODF1S3otT0V4ZFhMT00zMVhjTEVpbEQ1SFBCSFV2QVp3LWJLRTNFeG5UU0ZremU?oc=5",
+                "source": "凤凰网科技"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，36氪以「AI开始创造人类读不懂的数学理论」为题报道该进展，称这是OpenAI首次公开此类结果。上述三项成果均指向同一内部模型，而非已发布的GPT-6.3 Astra。",
+            "kind": "fact",
+            "source_ids": [
+              "s129"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+                "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xS0tCdG5UWHFEaGtocEtjZVpCWGRkdXl6Wnh2N1Y3WE13XzRmOUFycnBkT1pzS1M3MzZuTFNpWm4tLUJGbzd1R3pPbVRpNDhv?oc=5",
+                "source": "36氪"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，朝鲜日报报道称OpenAI新模型遭遇挫折，面临四重困难；同日Sohu报道OpenAI将首款消费级硬件设备的公布时间推迟至2027年。两条消息与数学突破同日出现，构成对外叙事的两面。",
+            "kind": "fact",
+            "source_ids": [
+              "s082",
+              "s124"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI Faces Fourfold Hardship as New AI Model Fails",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NSRHVBakJIaXNwek5RLTItM3EwdnVwbFEtUExHamdzS3hWRHlkSEtnUi1rbUxuRkRhejJYemlDOU1DMnlBTXdST21oZ3pCZV9pYVFOYnRRT1FMalNDMHc4NkI2ZXV2ZVlkZ2ppdVVCRVFVS3hWbmRaMC1IbnZZaDRNOEZSa0Fw?oc=5",
+                "source": "조선일보"
+              },
+              {
+                "title": "OpenAI推迟公布首款消费级硬件设备 亮相时间延至2027年",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGdkNkpLN3MwTFJNcER6ZTBzSEdQU1lwdjNLQlNnSnZ1d1MzY0V1S1ktMlpSemV6Y1RUNGFSY05zSk1lQmdCQldyZGdZcWNrcG5Lcl8zaXkxVC1pUXFZcmF1TzVOYmJSYzk1MEFPekdiOTBSWHlHc2NHNEQyQy0ydmVpU2haeXZn?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，200多名密码学者发表联名信，要求OpenAI与Anthropic放开密码学研究；此前两家公司以安全为由暂停相关项目并封存方法。同日有报道称MiniMax因加密安全顾虑限制模型访问、推迟开源。",
+            "kind": "fact",
+            "source_ids": [
+              "s087",
+              "s019"
+            ],
+            "sources": [
+              {
+                "title": "200多名密码学者发联名信！要求OpenAI与Anthropic放开密码研究",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92Sm5sY29mLU5jcEpGVk9VR0xVWklWOHUtbF9rOU80dlJaenFwLWRCSE1IazhaYXE1UUxYTHYxTGlnbDc4NUZBMmNKMnpja1I2RG5ZX0ZBb1FmbmZHTUQ5QXZkVURTUzRTelpEWkhSUDluS2tWbXc?oc=5",
+                "source": "新浪财经"
+              },
+              {
+                "title": "Andrew Curran",
+                "url": "https://x.com/AndrewCurran_/status/2129981039053521284",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "数学成果本身短期不产生收入，但它改变的是模型能力的定价锚：可验证的推理产出，比演示视频更难被复制。对使用方而言，判断标准应从「模型会不会」转向「结果能否被独立复核」，无法复核的能力不构成采购理由。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "同日出现的硬件推迟与密码学争议，说明OpenAI在能力展示与合规约束之间同时承压。密码学者联名信要求放开研究，与两家公司封存方法的做法直接冲突，后续监管介入的概率上升。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月13日，软通动力联合华为发布首个基于MindAgent的智能体一体机；财联社汇总称华为昇腾2026年发货量突破百万。国产侧的动作集中在交付与硬件，而非基础模型能力。",
+            "kind": "fact",
+            "source_ids": [
+              "s047",
+              "s052"
+            ],
+            "sources": [
+              {
+                "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zNW5BU3A2dmxkc2xCdlY1Yk5hMDRaOHNUM2tucDFmZmhKY2NqSEdMMkhfN0lkT1pSR1VSazNtNm9Ca2hvQVlMaWhjSlo3RHV3ZWoweDJSZG1vY0I0Wi1jQUhR?oc=5",
+                "source": "同花顺财经"
+              },
+              {
+                "title": "周末要闻汇总：A股重要调整明起实施；华为昇腾2026年发货量突破百万",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZ1hJVVJRMVpCR0RxRnhlMnprSVpIbndXZWlnWDg5eXhNMjY1MERwWkJlRFB1bkpHNnRQeUdITkFYVFphTnFvaA?oc=5",
+                "source": "财联社"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s019",
+          "s047",
+          "s052",
+          "s082",
+          "s087",
+          "s108",
+          "s119",
+          "s121",
+          "s124",
+          "s129"
+        ],
+        "sources": [
+          {
+            "title": "Andrew Curran",
+            "url": "https://x.com/AndrewCurran_/status/2129981039053521284",
+            "source": "X"
+          },
+          {
+            "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zNW5BU3A2dmxkc2xCdlY1Yk5hMDRaOHNUM2tucDFmZmhKY2NqSEdMMkhfN0lkT1pSR1VSazNtNm9Ca2hvQVlMaWhjSlo3RHV3ZWoweDJSZG1vY0I0Wi1jQUhR?oc=5",
+            "source": "同花顺财经"
+          },
+          {
+            "title": "周末要闻汇总：A股重要调整明起实施；华为昇腾2026年发货量突破百万",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZ1hJVVJRMVpCR0RxRnhlMnprSVpIbndXZWlnWDg5eXhNMjY1MERwWkJlRFB1bkpHNnRQeUdITkFYVFphTnFvaA?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "OpenAI Faces Fourfold Hardship as New AI Model Fails",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NSRHVBakJIaXNwek5RLTItM3EwdnVwbFEtUExHamdzS3hWRHlkSEtnUi1rbUxuRkRhejJYemlDOU1DMnlBTXdST21oZ3pCZV9pYVFOYnRRT1FMalNDMHc4NkI2ZXV2ZVlkZ2ppdVVCRVFVS3hWbmRaMC1IbnZZaDRNOEZSa0Fw?oc=5",
+            "source": "조선일보"
+          },
+          {
+            "title": "200多名密码学者发联名信！要求OpenAI与Anthropic放开密码研究",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92Sm5sY29mLU5jcEpGVk9VR0xVWklWOHUtbF9rOU80dlJaenFwLWRCSE1IazhaYXE1UUxYTHYxTGlnbDc4NUZBMmNKMnpja1I2RG5ZX0ZBb1FmbmZHTUQ5QXZkVURTUzRTelpEWkhSUDluS2tWbXc?oc=5",
+            "source": "新浪财经"
+          },
+          {
+            "title": "OpenAI内部模型再秀实力：攻克十多个数学难题 涉及广义黎曼猜想",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWU1icGdiamF0YUJqM0E5b3dza3p3eUZNQWNxWlNMN1ZIQ1NiWnh5Q29WZkNLcWdaNy1BNW9vcVVneXpqNnN5Zm93djR2M19KbjZEYUljcGI?oc=5",
+            "source": "驱动之家"
+          },
+          {
+            "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsUnJ2am5YVFhzQWI1NjZpYVYtdTRQc3F3ME9pbG5aMF9HM2dBWnVCeVVNX2FTWDVtdWJhU1ZVSUszUXpnMFp6WFoya0kzS2lQSm9WX3Q0QTJDT2NmOG9vc1pUYWdmYVRybVE?oc=5",
+            "source": "风闻"
+          },
+          {
+            "title": "OpenAI证明π与e代数独立，只用21页",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiVUEzN2d3VVZsSWdGMnBJcnA3MlhVODF1S3otT0V4ZFhMT00zMVhjTEVpbEQ1SFBCSFV2QVp3LWJLRTNFeG5UU0ZremU?oc=5",
+            "source": "凤凰网科技"
+          },
+          {
+            "title": "OpenAI推迟公布首款消费级硬件设备 亮相时间延至2027年",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGdkNkpLN3MwTFJNcER6ZTBzSEdQU1lwdjNLQlNnSnZ1d1MzY0V1S1ktMlpSemV6Y1RUNGFSY05zSk1lQmdCQldyZGdZcWNrcG5Lcl8zaXkxVC1pUXFZcmF1TzVOYmJSYzk1MEFPekdiOTBSWHlHc2NHNEQyQy0ydmVpU2haeXZn?oc=5",
+            "source": "Sohu"
+          },
+          {
+            "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xS0tCdG5UWHFEaGtocEtjZVpCWGRkdXl6Wnh2N1Y3WE13XzRmOUFycnBkT1pzS1M3MzZuTFNpWm4tLUJGbzd1R3pPbVRpNDhv?oc=5",
+            "source": "36氪"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "加拿大与印度互降逾95%商品关税",
+        "dek": "12月13日，加拿大与印度宣布达成贸易协议，对95%以上的贸易商品下调或取消关税，预计2027年实施。双方明确将此作为降低对美依赖的路径。",
+        "evolution": [
+          {
+            "text": "12月13日，光明日报、香港01、马来西亚东方日报同日报道，加拿大与印度达成贸易协议，逾95%贸易商品关税将调降或取消，料于2027年实施。韩媒매일경제同日给出相同比例。",
+            "kind": "fact",
+            "source_ids": [
+              "s051",
+              "s055",
+              "s111",
+              "s050"
+            ],
+            "sources": [
+              {
+                "title": "加拿大印度达成协议逾95%贸易调降或取消关税| 即时 | 国际 | 2026-12-13",
+                "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQUDF5Z3h2Ukc3RXBCVG1hdTA1MVFyMWRSblNIYTg5TGcySkZnUm9iT0xNcjNYMHQ2TzVIajhBMFRBUnQxQzJEQUgtMDZzeC1mRE1sQmNhVkZyZFptSjVHaFRodXA1ck02V3E0WG9nMmxuWnljZllMRTRoVEw2bjFuM3VsSUxQdlBTZHJRMGc5dklVa1QyV2lSQng0MExfX25jSXRja0FGcnRSdWR1S0Z2Vnp0QUo1cjkxeEN2cW5NSnJ4anNtYXRoWVV3VWtRV1prcC14dFFLVDR4LVdHTEdNWVUzMlZGVnYxWWExRVpwd2JSTFVtLXdhZnYxZmxXTEc2V2swUnFoRTdkWkZObndYNmlwNVk4Q1Y2VFZ4WW5vWnE1blpLU3dKNllNR19XaG1aLVE?oc=5",
+                "source": "光明日报"
+              },
+              {
+                "title": "加拿大印度宣布将减免逾95%关税 料2027年实施",
+                "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMUlLSDZNSE1yTHhCd3I0X3pNRWtIZ19hdUFKOGprWlJHZmRYSWh3SHpJaWE1WUpuMnZQajE1MzFvZVBJSFZELU5TcGM1dWhKVUJrUTYyQnNpc3k5bHpJT2x3QWJEUGNRdC15UkVZd25XRGxNVmplMTdocXV3cUxDQmNWb0k0bXY2SDJUWE1xcF8xMVJCeXgzVExxbkpkVEJ1cTQtVXNMWG1aZXVES0pMVzU4SnhvOGt2aUJSZE9BMG41eXZ0X1Q0UXk1ZWNCNmNLdTVmUGpyWmh5T0wtYUdWT2JDZmFzeWVNbmo1WFV6eFdoTDZ6MWV0RVNTSmktT0lCck04MkRGYjlZc2p6QS05TkVVdkhaUkxwZnZrN3EwMGVpTFRqM0FkYml5RE5xRkYzdVIzRVlzeDlBNzNMbDU0U2tVU09uaXFZMmpFS0RjdG0?oc=5",
+                "source": "香港01"
+              },
+              {
+                "title": "加拿大与印度达成贸易协议 逾95%商品关税将削减或取消",
+                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wRTE1bTNJblZmZFd4U2RMRi0tSmxSOHdxS1FKWUhwTXctb2xNbDBfSVhXTk9qTG55dFd0eVFqVVRMVFFxeXBOR1o3ODNCWXpQMkd1VEpsVGp3NmhTOGY4QllFTnZwaElObUlMdi1FZzdaWTNPSEpleA?oc=5",
+                "source": "马来西亚东方日报"
+              },
+              {
+                "title": "加拿大和印度将对95%以上贸易商品下调关税",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xNlh5NmJzbFRkRlJQcmtjUFJ3NmhpdzVwQnZWWjRZZ0tldDV6TmJGbEVVVllNRUwxNk1GaHU3QUxjVG9CNDlOSzlIeThfY2M?oc=5",
+                "source": "매일경제"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，八度空间8TV报道，双方将协议定位为拓展市场、降低对美依赖。这是加印在关税议题上首次以「去美国依赖」作为公开理由。",
+            "kind": "fact",
+            "source_ids": [
+              "s053"
+            ],
+            "sources": [
+              {
+                "title": "加印调降逾95%关税 拓展市场降低对美依赖",
+                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHpzTkl6N1ZLTjh6VllXMkVicHJOREtSaFJaWHR5V2cxU0lXcWx3ZE9qMFloaWwwblRLVnBOLVlGWkdOTUxTR3hTdE9HRndkaXB6R1ROLWVKOVlHT1pmZDRwVi1taFU5M1NmRVBZd2k4NTFPSFZWMEVVNUJDWWVXZDRWR2VlNlRzcV9lQ0VnbDVieGhuY1NKSUpTeUtMek05SHFMbw?oc=5",
+                "source": "八度空间8TV"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，京报网报道「超级央行周」将至，欧洲央行、日本央行、英国央行将相继发布决议；证券之星同日称美联储后续动向仍是核心变量。e南洋报道，欧洲央行料将第三度升息。",
+            "kind": "fact",
+            "source_ids": [
+              "s037",
+              "s063",
+              "s096"
+            ],
+            "sources": [
+              {
+                "title": "“超级央行周”将至：欧英日是否集体跟进加息？",
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PMWtOenJidG85MDFHZHotWEU2d2xQdXFkSGtRMXY4TDd0cnB1ZFVxaFVUSURGTGItT1JoU0hDQ3c5UU02ZjFpQW9LbS1LbDNHUldOVTU5eG5XMWwzbGV2NTFjYnkxMXFKSld6Qk82Rll2dw?oc=5",
+                "source": "京报网"
+              },
+              {
+                "title": "美联储，大消息！欧洲央行、日本央行、英国央行，将发布！",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tYTRlWkJCMk8yaElrbGtLT2NITHJvQnBscnhuQV9MX0JMWlFvdnFwQW1lLVVPVTRSY2pJUkJFbEtKVVlaODhOLTRFdVpURm04VklCaHlQYWtBV0pXZ1RFSw?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "欧洲央行料将第3度升息 通胀压力与高层人事交接受瞩目",
+                "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5Q09NVkFpSzJuWWZ5Y3dqZlJNZzZya3pJYlByMElDeTJJbmJ4cGV0LTdPTW1tUmJjMkJ4bGh2WFM3elI4OU04NWdUa3ppbEdnRm9OTW1zdkpkRVhGMU0tbEtUWQ?oc=5",
+                "source": "e南洋"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，财联社报道美联储多位官员表态偏鹰，称通胀阴霾未散；同日另有报道引述里士满联储巴尔金，称芯片与运费上涨的成本难以转嫁给消费者。",
+            "kind": "fact",
+            "source_ids": [
+              "s105",
+              "s113"
+            ],
+            "sources": [
+              {
+                "title": "无惧市场抛售和特朗普压力？美联储多位官员“鹰言鹰语”：通胀阴霾未散！",
+                "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Tc3pqR09ZR2pGYkZ2RTJ0R2xpeDMxN29QU0xZTmJReUpDT25jczJPMHhhQVJ2d1JyMi1jOFlXT1U4b0hSNUE?oc=5",
+                "source": "财联社电报"
+              },
+              {
+                "title": "芯片、运费都在涨价，企业想把成本转嫁给消费者，没那么容易|托马斯·巴尔金|里士满联储|美联储|通胀|成本_新浪新闻",
+                "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Q1ozdFlkU2xCZ2N5NWQyLXlPaXdtOUlNMTduYnE2V1FmUmNzU1JjX3RjZTBnSEFBTmg5RU9HX3hYVkJILW1LQW9Yc3NyLTgwM2VmWEZhTnpySkMtOVFaMi0tQQ?oc=5",
+                "source": "手机新浪网"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "加印协议的实质是把双边关税从谈判筹码转为既定安排，2027年实施意味着企业有一年窗口重排采购与产地。对依赖单一市场的经营者，产地与结算路径的可替换性，比关税税率本身更值得提前测算。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "协议覆盖95%以上商品，但实施时点落在2027年，短期不改变现有成本结构。真正的影响在预期：当主要经济体互相签双边减让，夹在中间的中小出口方议价空间会被压缩。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月13日，财联社报道日本政府单月动用965亿美元干预外汇市场，为史上最猛；同日8world报道新元兑澳元汇率创一年新高，一度逼近1.19。汇率波动已先于关税传导至成本端。",
+            "kind": "fact",
+            "source_ids": [
+              "s126",
+              "s074"
+            ],
+            "sources": [
+              {
+                "title": "单月砸下965亿美元 日本政府祭出史上最猛外汇干预",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xQTN1MDZzZlpoai1INFBqRzNLQktVZllkYzhhMk5sblF0aXk1TW9mSl9UNktvOFBvMVZxd2hKYkhxNUxTRVM1Ng?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "新元兑澳元汇率创一年新高 一度逼近1.19水平",
+                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oR09KTy0wRXBudlhEZ2JyT2FoaGlQNGJldHl0N3psaFZkRHlHRW9iekVaY19iYXdWUFlDcXFUcXJHZGVVRU9BX3hPUFB6V0YtMWhvN3YxSWNER2daUjNiOVBSWmpFNWVPV0E?oc=5",
+                "source": "8world"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s037",
+          "s050",
+          "s051",
+          "s053",
+          "s055",
+          "s063",
+          "s074",
+          "s096",
+          "s105",
+          "s111",
+          "s113",
+          "s126"
+        ],
+        "sources": [
+          {
+            "title": "“超级央行周”将至：欧英日是否集体跟进加息？",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PMWtOenJidG85MDFHZHotWEU2d2xQdXFkSGtRMXY4TDd0cnB1ZFVxaFVUSURGTGItT1JoU0hDQ3c5UU02ZjFpQW9LbS1LbDNHUldOVTU5eG5XMWwzbGV2NTFjYnkxMXFKSld6Qk82Rll2dw?oc=5",
+            "source": "京报网"
+          },
+          {
+            "title": "加拿大和印度将对95%以上贸易商品下调关税",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xNlh5NmJzbFRkRlJQcmtjUFJ3NmhpdzVwQnZWWjRZZ0tldDV6TmJGbEVVVllNRUwxNk1GaHU3QUxjVG9CNDlOSzlIeThfY2M?oc=5",
+            "source": "매일경제"
+          },
+          {
+            "title": "加拿大印度达成协议逾95%贸易调降或取消关税| 即时 | 国际 | 2026-12-13",
+            "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQUDF5Z3h2Ukc3RXBCVG1hdTA1MVFyMWRSblNIYTg5TGcySkZnUm9iT0xNcjNYMHQ2TzVIajhBMFRBUnQxQzJEQUgtMDZzeC1mRE1sQmNhVkZyZFptSjVHaFRodXA1ck02V3E0WG9nMmxuWnljZllMRTRoVEw2bjFuM3VsSUxQdlBTZHJRMGc5dklVa1QyV2lSQng0MExfX25jSXRja0FGcnRSdWR1S0Z2Vnp0QUo1cjkxeEN2cW5NSnJ4anNtYXRoWVV3VWtRV1prcC14dFFLVDR4LVdHTEdNWVUzMlZGVnYxWWExRVpwd2JSTFVtLXdhZnYxZmxXTEc2V2swUnFoRTdkWkZObndYNmlwNVk4Q1Y2VFZ4WW5vWnE1blpLU3dKNllNR19XaG1aLVE?oc=5",
+            "source": "光明日报"
+          },
+          {
+            "title": "加印调降逾95%关税 拓展市场降低对美依赖",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHpzTkl6N1ZLTjh6VllXMkVicHJOREtSaFJaWHR5V2cxU0lXcWx3ZE9qMFloaWwwblRLVnBOLVlGWkdOTUxTR3hTdE9HRndkaXB6R1ROLWVKOVlHT1pmZDRwVi1taFU5M1NmRVBZd2k4NTFPSFZWMEVVNUJDWWVXZDRWR2VlNlRzcV9lQ0VnbDVieGhuY1NKSUpTeUtMek05SHFMbw?oc=5",
+            "source": "八度空间8TV"
+          },
+          {
+            "title": "加拿大印度宣布将减免逾95%关税 料2027年实施",
+            "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMUlLSDZNSE1yTHhCd3I0X3pNRWtIZ19hdUFKOGprWlJHZmRYSWh3SHpJaWE1WUpuMnZQajE1MzFvZVBJSFZELU5TcGM1dWhKVUJrUTYyQnNpc3k5bHpJT2x3QWJEUGNRdC15UkVZd25XRGxNVmplMTdocXV3cUxDQmNWb0k0bXY2SDJUWE1xcF8xMVJCeXgzVExxbkpkVEJ1cTQtVXNMWG1aZXVES0pMVzU4SnhvOGt2aUJSZE9BMG41eXZ0X1Q0UXk1ZWNCNmNLdTVmUGpyWmh5T0wtYUdWT2JDZmFzeWVNbmo1WFV6eFdoTDZ6MWV0RVNTSmktT0lCck04MkRGYjlZc2p6QS05TkVVdkhaUkxwZnZrN3EwMGVpTFRqM0FkYml5RE5xRkYzdVIzRVlzeDlBNzNMbDU0U2tVU09uaXFZMmpFS0RjdG0?oc=5",
+            "source": "香港01"
+          },
+          {
+            "title": "美联储，大消息！欧洲央行、日本央行、英国央行，将发布！",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tYTRlWkJCMk8yaElrbGtLT2NITHJvQnBscnhuQV9MX0JMWlFvdnFwQW1lLVVPVTRSY2pJUkJFbEtKVVlaODhOLTRFdVpURm04VklCaHlQYWtBV0pXZ1RFSw?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "新元兑澳元汇率创一年新高 一度逼近1.19水平",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oR09KTy0wRXBudlhEZ2JyT2FoaGlQNGJldHl0N3psaFZkRHlHRW9iekVaY19iYXdWUFlDcXFUcXJHZGVVRU9BX3hPUFB6V0YtMWhvN3YxSWNER2daUjNiOVBSWmpFNWVPV0E?oc=5",
+            "source": "8world"
+          },
+          {
+            "title": "欧洲央行料将第3度升息 通胀压力与高层人事交接受瞩目",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5Q09NVkFpSzJuWWZ5Y3dqZlJNZzZya3pJYlByMElDeTJJbmJ4cGV0LTdPTW1tUmJjMkJ4bGh2WFM3elI4OU04NWdUa3ppbEdnRm9OTW1zdkpkRVhGMU0tbEtUWQ?oc=5",
+            "source": "e南洋"
+          },
+          {
+            "title": "无惧市场抛售和特朗普压力？美联储多位官员“鹰言鹰语”：通胀阴霾未散！",
+            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Tc3pqR09ZR2pGYkZ2RTJ0R2xpeDMxN29QU0xZTmJReUpDT25jczJPMHhhQVJ2d1JyMi1jOFlXT1U4b0hSNUE?oc=5",
+            "source": "财联社电报"
+          },
+          {
+            "title": "加拿大与印度达成贸易协议 逾95%商品关税将削减或取消",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wRTE1bTNJblZmZFd4U2RMRi0tSmxSOHdxS1FKWUhwTXctb2xNbDBfSVhXTk9qTG55dFd0eVFqVVRMVFFxeXBOR1o3ODNCWXpQMkd1VEpsVGp3NmhTOGY4QllFTnZwaElObUlMdi1FZzdaWTNPSEpleA?oc=5",
+            "source": "马来西亚东方日报"
+          },
+          {
+            "title": "芯片、运费都在涨价，企业想把成本转嫁给消费者，没那么容易|托马斯·巴尔金|里士满联储|美联储|通胀|成本_新浪新闻",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Q1ozdFlkU2xCZ2N5NWQyLXlPaXdtOUlNMTduYnE2V1FmUmNzU1JjX3RjZTBnSEFBTmg5RU9HX3hYVkJILW1LQW9Yc3NyLTgwM2VmWEZhTnpySkMtOVFaMi0tQQ?oc=5",
+            "source": "手机新浪网"
+          },
+          {
+            "title": "单月砸下965亿美元 日本政府祭出史上最猛外汇干预",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xQTN1MDZzZlpoai1INFBqRzNLQktVZllkYzhhMk5sblF0aXk1TW9mSl9UNktvOFBvMVZxd2hKYkhxNUxTRVM1Ng?oc=5",
+            "source": "财联社"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 26255,
+      "completion_tokens": 2649
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "国内政策进入落地窗口：财政部划定明年工作重点并表态适当提高养老金，中央经济工作会议解读把就业优先前置，稳市机制第四次进入高层会议，15家券商给出政策信号解读；央行路径被机构概括为降准先行、降息殿后，汇率约束下银行息差承压。海外方面，美联储12月加息落地后官员继续放鹰，里士满联储巴尔金强调通胀未散，1月加息被定价为五五开，周四CPI成为关键变量；日本政府单月动用965亿美元干预外汇，规模为史上最猛。",
+      "trends": [
+        {
+          "label": "降准先行",
+          "text": "机构判断政策顺序为降准在前、降息在后，约束项是汇率与银行息差。若降准先行落地，银行负债成本先降，贷款端让价空间打开，但息差压缩会先体现在中小银行报表。"
+        },
+        {
+          "label": "紧缩外溢",
+          "text": "美联储加息后官员继续放鹰，1月加息被定价五五开。美元利率高位维持，将通过汇率与外资流向传导至国内风险资产定价，A股调整与外资配置节奏同步收紧。"
+        },
+        {
+          "label": "算力国产化",
+          "text": "华为昇腾2026年发货量突破百万，昇腾开源软件大会同期举办，软通动力联合华为发布基于MindAgent的智能体一体机。国产算力从芯片供给转向软件栈与一体机交付，采购决策周期缩短。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "财政部划定明年工作重点 表态适当提高养老金",
+          "text": "12月13日，财政部划定明年财政政策与民生保障工作重点，并表态适当提高养老金。养老金上调直接抬升居民可支配收入预期，对消费与内需形成托底。",
+          "source_ids": [
+            "s130",
+            "s100"
+          ],
+          "sources": [
+            {
+              "title": "事关财政政策、民生保障等，财政部划定明年工作重点",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95WVktRjU5aEx5aC1YWEtuTFNtNWhjSXItVUdYOG5kMVh2NVBqNVhadERrN3dmMVotRWJlZFdYcFNSd0VCamI2Y0Zpdm1TOWEycFJsYmNfWjA?oc=5",
+              "source": "Jiemian.com"
+            },
+            {
+              "title": "最新|重要定调！财政部：适当提高养老金",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KMEhlN3YzUGpnWmQyY2tiSWFRWWh4Ykk2MXlQRm5QV24zbm5UakhOMXhkeWU1dG5iRkF1TTdjM3FXdkFRbnNLNEZQemM?oc=5",
+              "source": "凤凰网"
+            }
+          ]
+        },
+        {
+          "title": "稳市机制四登高层会议 15家券商解读",
+          "text": "12月13日，同花顺财经报道稳市机制第四次进入高层会议，15家券商集中解读政策信号。稳市表述频次上升，指向平准与预期管理趋向制度化。",
+          "source_ids": [
+            "s042"
+          ],
+          "sources": [
+            {
+              "title": "稳市机制四登高层会议，15家券商解读政策新信号",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RWUJ3N3JTX1FUXy1JeU9VX3NRZHpzMzJydlFKVnl4Wk9hNGk4RVE3R1Z2MVJUSWdoVW95NDV4YmlPM3JBWm51QmZ4Q0o3TWxXTWRaUkpubnUtdWk3SWlaUEtR?oc=5",
+              "source": "同花顺财经"
+            }
+          ]
+        },
+        {
+          "title": "华为昇腾2026年发货量突破百万",
+          "text": "12月13日，财联社汇总称华为昇腾2026年发货量突破百万，同日2026昇腾开源软件大会举办。发货量破百万意味着国产算力进入规模交付阶段。",
+          "source_ids": [
+            "s052",
+            "s081"
+          ],
+          "sources": [
+            {
+              "title": "周末要闻汇总：A股重要调整明起实施；华为昇腾2026年发货量突破百万",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZ1hJVVJRMVpCR0RxRnhlMnprSVpIbndXZWlnWDg5eXhNMjY1MERwWkJlRFB1bkpHNnRQeUdITkFYVFphTnFvaA?oc=5",
+              "source": "财联社"
+            },
+            {
+              "title": "2026昇腾开源软件大会举办",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PX3Z0VGFUUjJFSmhTV3ZhV3JJNVM2WXhvMXZTYW8wT1pfTHRXeEdZZTJKUkpVSTNzYlI0djRpeC05S1pLWTVidkNmSnEwVVRDR2dVTmNCS1NhV1ctaHRFaGRDTGtkQ2lBd2V6emJGZFc?oc=5",
+              "source": "中国科技网"
+            }
+          ]
+        },
+        {
+          "title": "美联储官员称通胀阴霾未散 1月加息五五开",
+          "text": "12月13日，财联社报道多位美联储官员表态通胀阴霾未散；富途牛牛称1月加息定价五五开，周四CPI关键。加息路径未定，压制全球风险资产估值。",
+          "source_ids": [
+            "s105",
+            "s097"
+          ],
+          "sources": [
+            {
+              "title": "无惧市场抛售和特朗普压力？美联储多位官员“鹰言鹰语”：通胀阴霾未散！",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Tc3pqR09ZR2pGYkZ2RTJ0R2xpeDMxN29QU0xZTmJReUpDT25jczJPMHhhQVJ2d1JyMi1jOFlXT1U4b0hSNUE?oc=5",
+              "source": "财联社电报"
+            },
+            {
+              "title": "今夜美联储加息已无悬念，1月加息“五五开”：周四的CPI将无比关键！",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelBkN0hXWUtsM0M5djJ0ZWNpZ0ZZWWRtNjloYTRmUV95SUJmaEdPZEZ5Zmc5T1QxTlNiRk85RUdySDlqSUE5NGYwMjI1RmJqN181V3lsclJyTzk1RXRTSzZhM1k5Y0E1MC1NMW5JemlvaWxxUURsUTVJRzVrUDZDNEtNTE5wVjhZdXFIdWlzbw?oc=5",
+              "source": "富途牛牛"
+            }
+          ]
+        },
+        {
+          "title": "日本单月外汇干预965亿美元 史上最猛",
+          "text": "12月13日，财联社报道日本政府单月砸下965亿美元干预外汇市场，为史上最猛规模。干预规模指向日元贬值压力与利差交易平仓风险。",
+          "source_ids": [
+            "s126"
+          ],
+          "sources": [
+            {
+              "title": "单月砸下965亿美元 日本政府祭出史上最猛外汇干预",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xQTN1MDZzZlpoai1INFBqRzNLQktVZllkYzhhMk5sblF0aXk1TW9mSl9UNktvOFBvMVZxd2hKYkhxNUxTRVM1Ng?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "加拿大印度达成协议 逾95%商品降税",
+          "text": "12月13日，加拿大与印度达成贸易协议，逾95%贸易商品关税将调降或取消，料2027年实施。双方意在拓展市场、降低对美依赖。",
+          "source_ids": [
+            "s051",
+            "s055"
+          ],
+          "sources": [
+            {
+              "title": "加拿大印度达成协议逾95%贸易调降或取消关税| 即时 | 国际 | 2026-12-13",
+              "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQUDF5Z3h2Ukc3RXBCVG1hdTA1MVFyMWRSblNIYTg5TGcySkZnUm9iT0xNcjNYMHQ2TzVIajhBMFRBUnQxQzJEQUgtMDZzeC1mRE1sQmNhVkZyZFptSjVHaFRodXA1ck02V3E0WG9nMmxuWnljZllMRTRoVEw2bjFuM3VsSUxQdlBTZHJRMGc5dklVa1QyV2lSQng0MExfX25jSXRja0FGcnRSdWR1S0Z2Vnp0QUo1cjkxeEN2cW5NSnJ4anNtYXRoWVV3VWtRV1prcC14dFFLVDR4LVdHTEdNWVUzMlZGVnYxWWExRVpwd2JSTFVtLXdhZnYxZmxXTEc2V2swUnFoRTdkWkZObndYNmlwNVk4Q1Y2VFZ4WW5vWnE1blpLU3dKNllNR19XaG1aLVE?oc=5",
+              "source": "光明日报"
+            },
+            {
+              "title": "加拿大印度宣布将减免逾95%关税 料2027年实施",
+              "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMUlLSDZNSE1yTHhCd3I0X3pNRWtIZ19hdUFKOGprWlJHZmRYSWh3SHpJaWE1WUpuMnZQajE1MzFvZVBJSFZELU5TcGM1dWhKVUJrUTYyQnNpc3k5bHpJT2x3QWJEUGNRdC15UkVZd25XRGxNVmplMTdocXV3cUxDQmNWb0k0bXY2SDJUWE1xcF8xMVJCeXgzVExxbkpkVEJ1cTQtVXNMWG1aZXVES0pMVzU4SnhvOGt2aUJSZE9BMG41eXZ0X1Q0UXk1ZWNCNmNLdTVmUGpyWmh5T0wtYUdWT2JDZmFzeWVNbmo1WFV6eFdoTDZ6MWV0RVNTSmktT0lCck04MkRGYjlZc2p6QS05TkVVdkhaUkxwZnZrN3EwMGVpTFRqM0FkYml5RE5xRkYzdVIzRVlzeDlBNzNMbDU0U2tVU09uaXFZMmpFS0RjdG0?oc=5",
+              "source": "香港01"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "Marc Lou 的邮件发送产品",
+      "one_liner": "按每月发送邮件量分档计费的自助邮件发送工具",
+      "acquisition": "获客依托 Marc Lou 本人的公开构建与产品矩阵导流，素材未披露广告投放与获客成本。该产品被其本人称为首个不盈利产品，两个月收入7773美元，说明渠道能带来付费转化，但规模未起量。",
+      "delivery": "交付为标准化SaaS，客户按每月发送邮件数自助使用，无需定制开发与人力介入。定价档位为2万封19美元、7.5万封39美元，最高500万封799美元，边际成本随发送量线性上升。",
+      "monetization": "按发送量分档订阅，最低19美元/月、最高799美元/月，两个月累计收入7773美元。作者自评为不盈利，说明低价档覆盖不了发送与基础设施成本，高用量档才是利润来源。",
+      "reusable": [
+        "按用量分档定价，把成本随用量上升的部分交给高用量客户承担",
+        "上线两个月即公开收入数字，用真实数据校准定价而非凭感觉",
+        "把不盈利产品公开标注，避免用营收掩盖毛利结构问题"
+      ],
+      "source_ids": [
+        "s003"
+      ],
+      "sources": [
+        {
+          "title": "Marc Lou's \"first unprofitable product\" made $7,773 in two months - Indie Hackers",
+          "url": "https://www.indiehackers.com/post/numbers/marc-lous-first-unprofitable-product-made-7-773-in-two-months-HAxqjmGNU8pKdvVtq9Pd",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "what": "本地插件，把工具输出挡在编码智能体的上下文窗口之外",
+        "tech": "沙箱加SQLite FTS5检索，按需召回而非全量注入",
+        "usecase": "长会话编码代理的上下文成本控制"
+      },
+      {
+        "repo": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "what": "面向编码智能体的多阶段安全审计技能，输出机器可读结论",
+        "tech": "分阶段审计流程，发现项独立复核",
+        "usecase": "代码库上线前的自动化安全审计"
+      },
+      {
+        "repo": "weave-os/router",
+        "url": "https://github.com/weave-os/router",
+        "what": "面向智能体系统的模型路由，按提示词分发到合适模型",
+        "tech": "路由延迟低于50毫秒，宣称降本40%至70%",
+        "usecase": "多模型调用下的成本与延迟优化"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月13日，Indie Hackers 一则案例称某创始人做到50万美元ARR，正提高自身薪酬以满足按揭审批条件。",
+            "source_ids": [
+              "s011"
+            ],
+            "sources": [
+              {
+                "title": "A founder doing $500K ARR is raising his pay to qualify for a mortgage - Indie Hackers",
+                "url": "https://www.indiehackers.com/post/numbers/a-founder-doing-500k-arr-is-raising-his-pay-to-qualify-for-a-mortgage-GRFX7BSt5WklMnzMvJ83",
+                "source": "案例检索"
+              }
+            ]
+          },
+          {
+            "text": "12月13日，Indie Hackers 披露一款AI记账应用月收入1.2万美元，团队无外部投资、无雇员。",
+            "source_ids": [
+              "s008"
+            ],
+            "sources": [
+              {
+                "title": "I Built A $12K/Month AI-Powered Bookkeeping App For Small Businesses -",
+                "url": "https://www.starterstory.com/stories/lazybooks",
+                "source": "案例检索"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [
+          {
+            "text": "12月13日，一则 YouTube 案例复盘称某AI微SaaS近30天收入4.5万美元，增长源于一次产品改动。",
+            "source_ids": [
+              "s009"
+            ],
+            "sources": [
+              {
+                "title": "How I Built It: $45K/month AI Micro-SaaS - Starter Story",
+                "url": "https://www.starterstory.com/stories/how-i-built-it-45k-month-ai-micro-saas",
+                "source": "案例检索"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月13日，X 用户 Andrew Curran 称 MiniMax 因加密安全担忧开始限制模型访问并推迟开源。",
+            "source_ids": [
+              "s019"
+            ],
+            "sources": [
+              {
+                "title": "Andrew Curran",
+                "url": "https://x.com/AndrewCurran_/status/2129981039053521284",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.021,
+    "date": "2026-12-13",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-13.mp3",
+    "duration": 738.4,
+    "size": 4430304,
+    "chars": 3610
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 18,
+      "x": 10,
+      "tiktok": 7,
+      "ai": 33,
+      "econ": 24,
+      "tech": 3,
+      "macro": 18,
+      "industry": 7
+    },
+    "github": 12,
+    "x_trends": 0,
+    "youtube": 51,
+    "failures": [],
+    "dropped_seen": 13,
+    "usage": {
+      "prompt_tokens": 26255,
+      "completion_tokens": 2649
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.021
+  }
+}

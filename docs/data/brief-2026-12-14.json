@@ -1,0 +1,652 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:54:47+08:00",
+  "brief": {
+    "quote": {
+      "text": "免费的是入口，收费的是信任；入口可以换，信任只能自己建。",
+      "note": "政府与平台把AI做成免费基础设施时，独立经营者的护城河只剩交付质量与客户关系。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "韩国推出免费本土AI服务，覆盖手机与电视",
+        "dek": "12月14日，韩国政府上线「AI for All」免费服务，基于本土大模型，覆盖手机、即时通讯与电视，用户不装App即可使用。这是主权AI首次以公共品形式直接触达终端用户。",
+        "evolution": [
+          {
+            "text": "12月14日，Reuters报道，韩国政府宣布推出基于本土大模型的免费AI服务，官方定位为与外国竞争对手直接竞争。同日凤凰网科技称，该服务覆盖手机、即时通讯与电视三类入口，用户无需安装独立App即可调用。",
+            "kind": "fact",
+            "source_ids": [
+              "s124",
+              "s083"
+            ],
+            "sources": [
+              {
+                "title": "South Korea to launch free homegrown AI service taking on foreign rivals",
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+                "source": "Reuters"
+              },
+              {
+                "title": "韩国推出“全民AI”免费服务：基于本土大模型，不装App也能用",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jMzBUZDFES0pDa1lublQ4S1d4WXItQU5qZzZnRWNkR08tRHdYMF8xa0dJbGdadE5EU25zY2hnTUgzTWZ6Ym1BdnNmaU8?oc=5",
+                "source": "凤凰网科技"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，The Defiant报道，韩国将同时上线三款免费公共AI助手。朝鲜日报同日称，该服务以「AI for All」名义发布，平台合作方成为服务能否触达用户的关键变量。",
+            "kind": "fact",
+            "source_ids": [
+              "s061",
+              "s095",
+              "s096"
+            ],
+            "sources": [
+              {
+                "title": "South Korea to Launch Three Free Public AI Assistants",
+                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX2d1aTUzOEJINHV1aGFwYW56Q09QZW1GM3V3VHR2WDZMdE95ZGU2Zi1fb2pOU1BBckpEOXhwaEJtWVVKdE5MemVGS0NOVzFxdUFZamdSRlowZFBHa0xOdG5yQ0dXeThqOHFkdjhKVjM5ZlFNVmtxSjlTRTZEOWk1WGt2alJwa1Jxdnp6R0NmWTY?oc=5",
+                "source": "The Defiant"
+              },
+              {
+                "title": "AI for All Launches as Platform Partnerships Become Key Variable",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZC1JdmlXdUVmOTJHSUhQb2xHLTNLMFdESllFaHJKTWN6cnlMSmFvUEZHcGNLZmFkQjZla3p1ajlHeFZieFVRWHRGY3hrbldNNkNZZjFoN3lUZmUzRFBFbjBfV0RlN3hEQnRlamRvY0JKZkc3REZPRHNmU1VzcFV0a01CYmlTOFdq?oc=5",
+                "source": "조선일보"
+              },
+              {
+                "title": "Government Launches 'AI for All' Service Across Phone, Messenger, and TV",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkZMRnIxTnRlSExVMjhkNDFTbkFyZ3BBbHRuTFZRTEhtblNDcEJ2WnJBd1lpOUxwV0FfR0E1LU9UQkx2ZVA5Z3JOdEpORGNscGNGajVjZzI3UHhhcHZpVzZncWVmQnNRbDhoUmNOUFhlM2tUVUhSZGR4U25qRWMzbU5GSURUVUhM?oc=5",
+                "source": "조선일보"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，Tech in Asia报道，韩国政府将提供国家背书的免费AI服务。此前一天，韩国央行60年来首次购买本土精炼黄金，两条动作同指向降低对外部依赖。",
+            "kind": "fact",
+            "source_ids": [
+              "s028",
+              "s032"
+            ],
+            "sources": [
+              {
+                "title": "South Korea to launch free state-backed AI services",
+                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkRkMWJreC16dlBCY28wMnlsS2tlb1BSaWFwcTZqVGtsdkY3SnM5cy16ZkZJTnExdXI5RGh5c1ZYeTZDMVJmbnlwSjVCNlZDNnN5Zy1IUmtYdEcxRGR2Z3BOd1R6WWZhY2JEVENsbHJKM1J1bXFxY0dhLXZhQ2dWVHFCdE1ydw?oc=5",
+                "source": "Tech in Asia"
+              },
+              {
+                "title": "韩国央行60年来首次购买本土精炼黄金",
+                "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02bjZLRk9VY2dOR1dHS3pJNFJNOEZvaThwcWdDbkNLQVVzRnhuc196OWNOZlM1SmN1SFBQNzNYOExpcld1TlZiMXozSDR2X3lrYWxF?oc=5",
+                "source": "大河财立方"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "判断：政府把AI做成免费公共品，最先被挤压的是通用问答与基础写作类订阅工具。独立经营者若产品价值停留在「能对话」，价格锚点将被拉到零，付费理由必须转向行业数据、流程嵌入与责任承担。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月14日，财联社报道，算力与模型环节分化显现，AI产业进入分化阶段。同日凤凰网科技称，GPT-6.3 Astra跑分第二，价格对标DeepSeek。模型层价格战与公共免费服务同时推进。",
+            "kind": "fact",
+            "source_ids": [
+              "s111",
+              "s114"
+            ],
+            "sources": [
+              {
+                "title": "算力、模型环节分化显现 AI产业进入“达尔文时刻”",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sRG1LaTd0aFFHM1E5M2hHdVZjSkNPRDFqb2VKaDlfaFRGeDA1V2J0eWdmdUdhMkFGS19aNWExbllDQ0duVDFoRQ?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "GPT-6.3 Astra开局强劲：跑分第二，价格甚至对标DeepSeek",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xX0pvanJTVXlSVVZ5Q3BkWGFEUGdLTWgwMDZLU0tfTHg2N3ZtWTI0a3NNTUo4aUZ5WWxGS1JMSm5EOEozN0Y0YzRIS0Q?oc=5",
+                "source": "凤凰网科技"
+              }
+            ]
+          },
+          {
+            "text": "判断：后续看三点——韩国服务是否开放第三方接入、本土模型在韩语场景的实际留存、以及平台方（手机、通讯、电视）的分成条款。这三项决定独立开发者能否借公共入口分发，而非被其替代。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s028",
+          "s032",
+          "s061",
+          "s083",
+          "s095",
+          "s096",
+          "s111",
+          "s114",
+          "s124"
+        ],
+        "sources": [
+          {
+            "title": "South Korea to launch free state-backed AI services",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVkRkMWJreC16dlBCY28wMnlsS2tlb1BSaWFwcTZqVGtsdkY3SnM5cy16ZkZJTnExdXI5RGh5c1ZYeTZDMVJmbnlwSjVCNlZDNnN5Zy1IUmtYdEcxRGR2Z3BOd1R6WWZhY2JEVENsbHJKM1J1bXFxY0dhLXZhQ2dWVHFCdE1ydw?oc=5",
+            "source": "Tech in Asia"
+          },
+          {
+            "title": "韩国央行60年来首次购买本土精炼黄金",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02bjZLRk9VY2dOR1dHS3pJNFJNOEZvaThwcWdDbkNLQVVzRnhuc196OWNOZlM1SmN1SFBQNzNYOExpcld1TlZiMXozSDR2X3lrYWxF?oc=5",
+            "source": "大河财立方"
+          },
+          {
+            "title": "South Korea to Launch Three Free Public AI Assistants",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX2d1aTUzOEJINHV1aGFwYW56Q09QZW1GM3V3VHR2WDZMdE95ZGU2Zi1fb2pOU1BBckpEOXhwaEJtWVVKdE5MemVGS0NOVzFxdUFZamdSRlowZFBHa0xOdG5yQ0dXeThqOHFkdjhKVjM5ZlFNVmtxSjlTRTZEOWk1WGt2alJwa1Jxdnp6R0NmWTY?oc=5",
+            "source": "The Defiant"
+          },
+          {
+            "title": "韩国推出“全民AI”免费服务：基于本土大模型，不装App也能用",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jMzBUZDFES0pDa1lublQ4S1d4WXItQU5qZzZnRWNkR08tRHdYMF8xa0dJbGdadE5EU25zY2hnTUgzTWZ6Ym1BdnNmaU8?oc=5",
+            "source": "凤凰网科技"
+          },
+          {
+            "title": "AI for All Launches as Platform Partnerships Become Key Variable",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZC1JdmlXdUVmOTJHSUhQb2xHLTNLMFdESllFaHJKTWN6cnlMSmFvUEZHcGNLZmFkQjZla3p1ajlHeFZieFVRWHRGY3hrbldNNkNZZjFoN3lUZmUzRFBFbjBfV0RlN3hEQnRlamRvY0JKZkc3REZPRHNmU1VzcFV0a01CYmlTOFdq?oc=5",
+            "source": "조선일보"
+          },
+          {
+            "title": "Government Launches 'AI for All' Service Across Phone, Messenger, and TV",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkZMRnIxTnRlSExVMjhkNDFTbkFyZ3BBbHRuTFZRTEhtblNDcEJ2WnJBd1lpOUxwV0FfR0E1LU9UQkx2ZVA5Z3JOdEpORGNscGNGajVjZzI3UHhhcHZpVzZncWVmQnNRbDhoUmNOUFhlM2tUVUhSZGR4U25qRWMzbU5GSURUVUhM?oc=5",
+            "source": "조선일보"
+          },
+          {
+            "title": "算力、模型环节分化显现 AI产业进入“达尔文时刻”",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sRG1LaTd0aFFHM1E5M2hHdVZjSkNPRDFqb2VKaDlfaFRGeDA1V2J0eWdmdUdhMkFGS19aNWExbllDQ0duVDFoRQ?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "GPT-6.3 Astra开局强劲：跑分第二，价格甚至对标DeepSeek",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xX0pvanJTVXlSVVZ5Q3BkWGFEUGdLTWgwMDZLU0tfTHg2N3ZtWTI0a3NNTUo4aUZ5WWxGS1JMSm5EOEozN0Y0YzRIS0Q?oc=5",
+            "source": "凤凰网科技"
+          },
+          {
+            "title": "South Korea to launch free homegrown AI service taking on foreign rivals",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+            "source": "Reuters"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "芯片抵押AI债务规模突破2000亿美元",
+        "dek": "12月14日，Financial Times报道，以芯片为抵押的AI债务交易规模已超过2000亿美元，成为新的资产类别，预计未来数年将超过数据中心债务，但贷款方面临芯片折旧风险。",
+        "evolution": [
+          {
+            "text": "12月14日，Financial Times报道，以芯片为抵押的AI债务交易规模已突破2000亿美元。报道称该资产类别预计在未来数年超过数据中心债务，但贷款方可能暴露于芯片折旧风险之下。",
+            "kind": "fact",
+            "source_ids": [
+              "s037"
+            ],
+            "sources": [
+              {
+                "title": "Chip-backed AI debt deals surpass $200bn",
+                "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，财联社报道，英伟达暂停向东南亚四国交付AI服务器。同日Newswav报道，英伟达对华芯片策略转为「只租不卖」，以阻止芯片流入中国。",
+            "kind": "fact",
+            "source_ids": [
+              "s121",
+              "s055"
+            ],
+            "sources": [
+              {
+                "title": "【早报】美股休市，欧洲股市全线反弹；广东发布重要规划！事关算力发展；英伟达暂停向东南亚四国交付AI服务器",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wMWt3RmJmSk1ieGhPODdMa25rOUlGZFJpNGVjczloRWVSQzN4SXAxcHRHdEQtNHV3MG9hOURaaTFtbG1zOHlONg?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "防止芯片流入中国 英伟达往后“只租不卖”",
+                "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVnA4bkNhYmRUZnp1QXVwc2tJMW40R2ZON1BoYlNKR3doNUhlQTNHcUd5MHJfdFJxSDV4NHllXy1reTlMT05KcnNnRWhPTFB0X3lha0Y4R0dtNWx5Z19mR21jczNqU3IwTDZhSnhVLVUyME1QZ0JGcExlTWFQYkdUWFcxSHFHSWt1ZF9MS05xa281QkR2TWhJZFhLeWZIWVhaY1hINzQtZjdjTHd0YVZyblJUam5zT1JiRUZ4dXMzQXpVQ0FzOTlILVh3aFlzQ3pzeGJWaW1wTEpOdVZYRk5vbjJyMl9veFNBUkdfVHlVUUUtMGdEaDFsUTBQTXE4ejFNdjZqb3lDYW91UmZDemJMQ3RsVEFGZHVqQkk3SF9YQ1pBQQ?oc=5",
+                "source": "Newswav"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，金十数据报道，美联储一边谋划缩表，一边准备重启购债，报税季前或注入2000亿美元流动性。同日财联社称，美债收益率飙升，华尔街警告美联储9月加息风险并未解除。",
+            "kind": "fact",
+            "source_ids": [
+              "s127",
+              "s059"
+            ],
+            "sources": [
+              {
+                "title": "美联储一边谋划缩表，一边准备重启购债！报税季前或注入2000亿美元流动性-市场参考",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56OU1YNzhnNUd1bnhNZFVhaHpsVmRNYmlrTlllbkR0dElIdTZtV3RYeGlHSks4bmFGOUFfem03UFVzVkpvQk53RDgzdTBtQ3c?oc=5",
+                "source": "金十数据"
+              },
+              {
+                "title": "美债收益率飙升！华尔街拉响警报：美联储9月加息风险并未解除",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nSzhUejBMbnZicU90UGsydDd3T1QwUGdCZGZnMWI3bG1hOVNCNmlzWC03d3pKSWtLWjd6R3R6MXlxeHI4MWZMLQ?oc=5",
+                "source": "财联社"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "判断：AI资本开支的融资结构正在从股权转向以硬件为抵押的债务。芯片折旧周期短于债务久期，一旦算力价格下行，抵押品估值与还款现金流同时收缩，风险会从科技公司传导至信贷市场。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月14日，汇通财经报道，黄金跌破3700美元，美联储1月加息押注与强美元双重施压。同日证券之星称，美联储鹰派预期施压下白银跌破43美元关口。",
+            "kind": "fact",
+            "source_ids": [
+              "s041",
+              "s080"
+            ],
+            "sources": [
+              {
+                "title": "黄金跌破3700美元，美联储1月加息押注与强美元双重施压",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01SnRBU3VyX2pDdHgxa1hpcjQyNlhzMFU2ek1maWd2cHNkYjVvX1llcjJHempXdUxKRVVVMnRlZzhnZmIxOHllNXcyNGE5VE1TdEtXNEQ5NHlBWGc?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "美联储鹰派预期施压 白银跌破43美元关口",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Z01qTFNldEtBV0NSYlpaRFU2UU45a0o4OVF4SmZvVUxoQTBObzkxTTNxSXRDMGNMckRyaW1yZFhPd2ljZnVhZ1hYWXUtZy1OdG10MkNKVUFBSlNDX0FxSndyQVU?oc=5",
+                "source": "证券之星"
+              }
+            ]
+          },
+          {
+            "text": "判断：对独立经营者的直接影响是融资与汇率两端收紧。若2027年利率路径继续上移，设备租赁、云算力预付与美元计价采购的成本将同步抬升，现金流规划应按加息情形做压力测试。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s037",
+          "s041",
+          "s055",
+          "s059",
+          "s080",
+          "s121",
+          "s127"
+        ],
+        "sources": [
+          {
+            "title": "Chip-backed AI debt deals surpass $200bn",
+            "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "黄金跌破3700美元，美联储1月加息押注与强美元双重施压",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01SnRBU3VyX2pDdHgxa1hpcjQyNlhzMFU2ek1maWd2cHNkYjVvX1llcjJHempXdUxKRVVVMnRlZzhnZmIxOHllNXcyNGE5VE1TdEtXNEQ5NHlBWGc?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "防止芯片流入中国 英伟达往后“只租不卖”",
+            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVnA4bkNhYmRUZnp1QXVwc2tJMW40R2ZON1BoYlNKR3doNUhlQTNHcUd5MHJfdFJxSDV4NHllXy1reTlMT05KcnNnRWhPTFB0X3lha0Y4R0dtNWx5Z19mR21jczNqU3IwTDZhSnhVLVUyME1QZ0JGcExlTWFQYkdUWFcxSHFHSWt1ZF9MS05xa281QkR2TWhJZFhLeWZIWVhaY1hINzQtZjdjTHd0YVZyblJUam5zT1JiRUZ4dXMzQXpVQ0FzOTlILVh3aFlzQ3pzeGJWaW1wTEpOdVZYRk5vbjJyMl9veFNBUkdfVHlVUUUtMGdEaDFsUTBQTXE4ejFNdjZqb3lDYW91UmZDemJMQ3RsVEFGZHVqQkk3SF9YQ1pBQQ?oc=5",
+            "source": "Newswav"
+          },
+          {
+            "title": "美债收益率飙升！华尔街拉响警报：美联储9月加息风险并未解除",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nSzhUejBMbnZicU90UGsydDd3T1QwUGdCZGZnMWI3bG1hOVNCNmlzWC03d3pKSWtLWjd6R3R6MXlxeHI4MWZMLQ?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "美联储鹰派预期施压 白银跌破43美元关口",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Z01qTFNldEtBV0NSYlpaRFU2UU45a0o4OVF4SmZvVUxoQTBObzkxTTNxSXRDMGNMckRyaW1yZFhPd2ljZnVhZ1hYWXUtZy1OdG10MkNKVUFBSlNDX0FxSndyQVU?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "【早报】美股休市，欧洲股市全线反弹；广东发布重要规划！事关算力发展；英伟达暂停向东南亚四国交付AI服务器",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wMWt3RmJmSk1ieGhPODdMa25rOUlGZFJpNGVjczloRWVSQzN4SXAxcHRHdEQtNHV3MG9hOURaaTFtbG1zOHlONg?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "美联储一边谋划缩表，一边准备重启购债！报税季前或注入2000亿美元流动性-市场参考",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56OU1YNzhnNUd1bnhNZFVhaHpsVmRNYmlrTlllbkR0dElIdTZtV3RYeGlHSks4bmFGOUFfem03UFVzVkpvQk53RDgzdTBtQ3c?oc=5",
+            "source": "金十数据"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 27237,
+      "completion_tokens": 2741
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "12月14日央行重申适度宽松货币政策，中央财办提出深入整治“内卷式”竞争；海外美联储加息后，1月再加息押注与强美元共同压制风险资产，现货黄金跌破3700美元，白银跌破43美元。英国央行周四决议连续加息概率约八成。AI资产端出现分化：芯片支持的AI债务交易规模超过2000亿美元，OpenAI隐含估值反弹至1.4万亿美元，但算力与模型环节分化加剧。",
+      "trends": [
+        {
+          "label": "全球紧缩延续",
+          "text": "美联储12月加息后，市场对1月再加息的押注升温，美元维持高位，现货黄金跌破3700美元、白银跌破43美元。融资成本上行将压制高估值AI资产与硬件采购节奏。"
+        },
+        {
+          "label": "AI债务扩张",
+          "text": "芯片支持的AI债务交易规模已超过2000亿美元，将成为新资产类别。放贷方面临设备折旧风险，一旦算力利用率不及预期，风险会沿供应链向设备商与云厂商传导。"
+        },
+        {
+          "label": "整治内卷竞争",
+          "text": "中央财办提出深入整治“内卷式”竞争，为各类经营主体营造环境。政策指向价格战与地方重复补贴，短期压缩低价订单，长期抬高中小经营者的合规与差异化门槛。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "央行重申适度宽松货币政策",
+          "text": "12月14日，央行重申适度宽松货币政策立场，与中央经济工作会议定调一致。市场关注后续降准降息与流动性投放节奏。",
+          "source_ids": [
+            "s120"
+          ],
+          "sources": [
+            {
+              "title": "财中ETF风向标｜央行重申适度宽松货币政策与指数样本“吐故纳新”同步落地，全指现金流ETF兴业(563620)今日上涨0.82%",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BWTI1RlFpcm4zZVIyb1dZN0pNQzNWUTMzclZ3bVRRTF8wQlNwc0VUTEtMVDloM3hOaVgxQ2pYT0tHVGtrNUJibXpDNGxKa1NvMkV3OGhCQXM4bUhUekRtcEFSTXQ?oc=5",
+              "source": "财中社"
+            }
+          ]
+        },
+        {
+          "title": "中央财办部署整治内卷式竞争",
+          "text": "12月14日，中央财办有关负责同志详解2026年中央经济工作会议精神，提出深入整治“内卷式”竞争，为各类经营主体健康发展营造良好环境。",
+          "source_ids": [
+            "s044",
+            "s029"
+          ],
+          "sources": [
+            {
+              "title": "中央财办：深入整治“内卷式”竞争 为各类经营主体健康发展营造良好环境",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uNWNFUUR3VTNKWU05bEVRMzZvY2E1Z2hDclVFU3ZFc2I2MmM2Qmc1NWl1T2V0TW1pTHR5NFh3OFp1aExjSExTbkIzeEV0d0E1dnlr?oc=5",
+              "source": "大河财立方"
+            },
+            {
+              "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DejRwY2VROWFBSVNsN2k3ZEdILTg3VWRqazByaFB5cWpRVnRQNmk0QWxHOFVmX0V6VDNOV0RLXzhZU1dIZ3BaNVZvZFcxOU5JVXlPRFM0Y0tmMHRwVTUxSk11UXM0UkFB?oc=5",
+              "source": "中国新闻网"
+            }
+          ]
+        },
+        {
+          "title": "芯片支持AI债务交易超2000亿美元",
+          "text": "12月14日，Financial Times报道，芯片支持的AI债务交易规模已超过2000亿美元，预计未来数年将超过数据中心债务，放贷方需承担设备折旧风险。",
+          "source_ids": [
+            "s037"
+          ],
+          "sources": [
+            {
+              "title": "Chip-backed AI debt deals surpass $200bn",
+              "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+              "source": "Financial Times"
+            }
+          ]
+        },
+        {
+          "title": "黄金跌破3700美元",
+          "text": "12月14日，美联储鹰派信号与1月加息押注升温推动美元走强，现货黄金跌破3700美元，白银跌破43美元关口。",
+          "source_ids": [
+            "s041",
+            "s080",
+            "s022"
+          ],
+          "sources": [
+            {
+              "title": "黄金跌破3700美元，美联储1月加息押注与强美元双重施压",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01SnRBU3VyX2pDdHgxa1hpcjQyNlhzMFU2ek1maWd2cHNkYjVvX1llcjJHempXdUxKRVVVMnRlZzhnZmIxOHllNXcyNGE5VE1TdEtXNEQ5NHlBWGc?oc=5",
+              "source": "汇通财经"
+            },
+            {
+              "title": "美联储鹰派预期施压 白银跌破43美元关口",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Z01qTFNldEtBV0NSYlpaRFU2UU45a0o4OVF4SmZvVUxoQTBObzkxTTNxSXRDMGNMckRyaW1yZFhPd2ljZnVhZ1hYWXUtZy1OdG10MkNKVUFBSlNDX0FxSndyQVU?oc=5",
+              "source": "证券之星"
+            },
+            {
+              "title": "美联储鹰派信号压制！黄金失守3700整体偏空，技术面盯紧这一支撑",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1VWRUhEVXRkLTJvb1ZTWTNwTUphS2tiNjFmOUxaVTlYVnNlRmt6cWROb1pwXzlBeFRHNkpDdzBMaWtGZmJ6eG15dlNaWDY2M25kZkg2WXJEX2g5QklNVFlLYkJpNnZXTm5pN2N5aHRPM0xhWVh6ekFJcXZjdFBrdUJBN3E?oc=5",
+              "source": "FX168财经"
+            }
+          ]
+        },
+        {
+          "title": "韩国推出免费本土AI服务",
+          "text": "12月14日，韩国政府推出“AI for All”免费服务，基于本土大模型，覆盖手机、即时通讯与电视，不装App也可使用。",
+          "source_ids": [
+            "s083",
+            "s124",
+            "s096"
+          ],
+          "sources": [
+            {
+              "title": "韩国推出“全民AI”免费服务：基于本土大模型，不装App也能用",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jMzBUZDFES0pDa1lublQ4S1d4WXItQU5qZzZnRWNkR08tRHdYMF8xa0dJbGdadE5EU25zY2hnTUgzTWZ6Ym1BdnNmaU8?oc=5",
+              "source": "凤凰网科技"
+            },
+            {
+              "title": "South Korea to launch free homegrown AI service taking on foreign rivals",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Government Launches 'AI for All' Service Across Phone, Messenger, and TV",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkZMRnIxTnRlSExVMjhkNDFTbkFyZ3BBbHRuTFZRTEhtblNDcEJ2WnJBd1lpOUxwV0FfR0E1LU9UQkx2ZVA5Z3JOdEpORGNscGNGajVjZzI3UHhhcHZpVzZncWVmQnNRbDhoUmNOUFhlM2tUVUhSZGR4U25qRWMzbU5GSURUVUhM?oc=5",
+              "source": "조선일보"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI隐含估值反弹至1.4万亿美元",
+          "text": "12月14日，证券之星报道，GPT-6.3 Astra发布提振市场信心，OpenAI隐含估值反弹至1.4万亿美元，并计划2027年IPO。",
+          "source_ids": [
+            "s123"
+          ],
+          "sources": [
+            {
+              "title": "GPT-6.3 Astra提振市场信心!OpenAI隐含估值反弹至1.4万亿美元剑指2027年IPO_滚动新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14emFiaS1KY004M0xfZzBlZ0NleXJmd3BKNVRDcUFhNm1xandMU0dwVzFXalhNaHNpdEFkZlVKOV9peWw3cWVsTUpxN2JsUlA2b09qZDFFMjhlS0V4dDYxTQ?oc=5",
+              "source": "证券之星"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "Postiz",
+      "one_liner": "开源社交媒体排期工具，支持AI代理调用，创始人称年经常性收入突破600万美元。",
+      "acquisition": "获客以开源分发与AI应用内工具目录为主。创始人Nevo David称，被列入ChatGPT等AI应用的工具目录是其最大客户来源之一。开源代码降低试用门槛，目录收录带来被动流量，获客不依赖付费投放，边际获客成本接近零。",
+      "delivery": "交付以开源代码库加托管服务为主，支持AI代理调用排期接口。团队规模小，产品迭代与社区反馈并行，托管侧按租户扩展，边际交付成本主要为服务器与存储，随订阅量线性增长。",
+      "monetization": "采用订阅制，按功能与用量分档，面向个人创作者与小型团队。创始人称年经常性收入已超过600万美元；2025年7月月收入6523美元，8月升至12648美元，单月接近翻倍。",
+      "reusable": [
+        "把开源仓库当作获客入口，让代码本身承担试用与传播",
+        "主动把产品提交进ChatGPT等AI应用的工具目录，获取被动流量",
+        "按月收入而非注册数复盘增长，用单月翻倍节点验证定价与渠道"
+      ],
+      "source_ids": [
+        "s001",
+        "s007"
+      ],
+      "sources": [
+        {
+          "title": "A founder says listings inside AI apps like ChatGPT helped him reach $6M ARR - Indie Hackers",
+          "url": "https://www.indiehackers.com/post/case-studies/a-founder-says-listings-inside-ai-apps-like-chatgpt-helped-him-reach-6m-arr-r3SJ1utbhpCJ1ac3ab1M",
+          "source": "案例检索"
+        },
+        {
+          "title": "An open-source social media scheduler has passed $400K MRR, its founder says - Indie Hackers",
+          "url": "https://www.indiehackers.com/post/numbers/nevo-david-says-postiz-passed-400k-mrr-up-from-113k-in-june-oP6Ojv6lcrtLTEBWbl9h",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "what": "本地插件，把工具输出移出编码智能体的上下文窗口，提供沙箱与SQLite FTS5检索。",
+        "tech": "本地运行，SQLite FTS5全文检索，声称可减少约99%上下文占用。",
+        "usecase": "长会话编码智能体的上下文管理与历史输出检索。"
+      },
+      {
+        "repo": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "what": "让AI编码智能体按“最懒资深开发者”思路工作，优先不写代码、少写代码。",
+        "tech": "以提示与规则约束智能体行为，减少无效代码生成。",
+        "usecase": "控制智能体过度实现，降低代码审查与维护成本。"
+      },
+      {
+        "repo": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "what": "面向编码智能体的多阶段安全审计技能，输出可机器读取、经独立验证的发现。",
+        "tech": "多阶段审计流程，发现结果结构化并独立校验。",
+        "usecase": "代码库与API的自动化安全审计。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月14日，Indie Hackers报道，Marc Lou抽查的初创公司中过半近30天无收入，仅24家同期收入达10万美元以上。",
+            "source_ids": [
+              "s006"
+            ],
+            "sources": [
+              {
+                "title": "Over half the startups Marc Lou checked made no revenue in the last 30 days - Indie Hackers",
+                "url": "https://www.indiehackers.com/post/numbers/over-half-the-startups-marc-lou-checked-made-no-revenue-in-the-last-30-days-OkTfo4k1PYD8IEm97yC8",
+                "source": "案例检索"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，Indie Hackers报道，TrustMRR的16489美元月经常性收入全部来自广告，仅11个活跃订阅，单价1499美元。",
+            "source_ids": [
+              "s005"
+            ],
+            "sources": [
+              {
+                "title": "TrustMRR's MRR is all ads, and Marc Lou might switch them off - Indie Hackers",
+                "url": "https://www.indiehackers.com/post/numbers/trustmrrs-mrr-is-all-ads-and-marc-lou-might-switch-them-off-iUQlBMmFl4ZRkDnsPOdC",
+                "source": "案例检索"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，佛瑞亚海拉与辰致集团签约，将在中国成立照明合资公司。",
+            "source_ids": [
+              "s027"
+            ],
+            "sources": [
+              {
+                "title": "佛瑞亚海拉携手辰致集团将在中国成立照明合资公司",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoSGR6VUE2cVQ4cmJSUWRlWmhTUTNPQ2wxVEZZYzlCam11SUI3OWtyeVZsZzN0SXVaWWQxajJqZC1nU1MxSVVrNllxN2lWYzdvVTA1Q3ZVd3JKdw?oc=5",
+                "source": "荣格工业传媒"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，长安汽车与宁德时代签约百万级换电合作。",
+            "source_ids": [
+              "s031"
+            ],
+            "sources": [
+              {
+                "title": "又一百万级换电合作！长安汽车与宁德时代签约",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wUTViOHVXUTFUSzNuMUlvZU8ycmR2YVpuN09NbkE4bS02ZEUxV0JaWWdtZE1QQk1kc01VUnE2dnh0M3c0eEtGcHByY3U0S2J5OVpFa3lqVU1DQQ?oc=5",
+                "source": "荣格工业传媒"
+              }
+            ]
+          },
+          {
+            "text": "12月14日，财联社报道，英伟达暂停向东南亚四国交付AI服务器。",
+            "source_ids": [
+              "s121"
+            ],
+            "sources": [
+              {
+                "title": "【早报】美股休市，欧洲股市全线反弹；广东发布重要规划！事关算力发展；英伟达暂停向东南亚四国交付AI服务器",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wMWt3RmJmSk1ieGhPODdMa25rOUlGZFJpNGVjczloRWVSQzN4SXAxcHRHdEQtNHV3MG9hOURaaTFtbG1zOHlONg?oc=5",
+                "source": "财联社"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月14日，Anthropic CEO Dario Amodei在X称，本周多州出现AI安全法案，预计下月国会将有实质推进。",
+            "source_ids": [
+              "s009"
+            ],
+            "sources": [
+              {
+                "title": "Dario Amodei on X: &quot;We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human… / X",
+                "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.022,
+    "date": "2026-12-14",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-14.mp3",
+    "duration": 720.0,
+    "size": 4320288,
+    "chars": 3560
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 17,
+      "x": 10,
+      "tiktok": 10,
+      "econ": 24,
+      "industry": 10,
+      "ai": 32,
+      "macro": 16,
+      "tech": 1
+    },
+    "github": 12,
+    "x_trends": 0,
+    "youtube": 51,
+    "failures": [],
+    "dropped_seen": 7,
+    "usage": {
+      "prompt_tokens": 27237,
+      "completion_tokens": 2741
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.022
+  }
+}

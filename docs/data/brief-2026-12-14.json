@@ -31,7 +31,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jMzBUZDFES0pDa1lublQ4S1d4WXItQU5qZzZnRWNkR08tRHdYMF8xa0dJbGdadE5EU25zY2hnTUgzTWZ6Ym1BdnNmaU8?oc=5",
                 "source": "凤凰网科技"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月14日，The Defiant报道，韩国将同时上线三款免费公共AI助手。朝鲜日报同日称，该服务以「AI for All」名义发布，平台合作方成为服务能否触达用户的关键变量。",
@@ -57,7 +58,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkZMRnIxTnRlSExVMjhkNDFTbkFyZ3BBbHRuTFZRTEhtblNDcEJ2WnJBd1lpOUxwV0FfR0E1LU9UQkx2ZVA5Z3JOdEpORGNscGNGajVjZzI3UHhhcHZpVzZncWVmQnNRbDhoUmNOUFhlM2tUVUhSZGR4U25qRWMzbU5GSURUVUhM?oc=5",
                 "source": "조선일보"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月14日，Tech in Asia报道，韩国政府将提供国家背书的免费AI服务。此前一天，韩国央行60年来首次购买本土精炼黄金，两条动作同指向降低对外部依赖。",
@@ -77,7 +79,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02bjZLRk9VY2dOR1dHS3pJNFJNOEZvaThwcWdDbkNLQVVzRnhuc196OWNOZlM1SmN1SFBQNzNYOExpcld1TlZiMXozSDR2X3lrYWxF?oc=5",
                 "source": "大河财立方"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -85,7 +88,8 @@
             "text": "判断：政府把AI做成免费公共品，最先被挤压的是通用问答与基础写作类订阅工具。独立经营者若产品价值停留在「能对话」，价格锚点将被拉到零，付费理由必须转向行业数据、流程嵌入与责任承担。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月14日，财联社报道，算力与模型环节分化显现，AI产业进入分化阶段。同日凤凰网科技称，GPT-6.3 Astra跑分第二，价格对标DeepSeek。模型层价格战与公共免费服务同时推进。",
@@ -105,13 +109,15 @@
                 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xX0pvanJTVXlSVVZ5Q3BkWGFEUGdLTWgwMDZLU0tfTHg2N3ZtWTI0a3NNTUo4aUZ5WWxGS1JMSm5EOEozN0Y0YzRIS0Q?oc=5",
                 "source": "凤凰网科技"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "判断：后续看三点——韩国服务是否开放第三方接入、本土模型在韩语场景的实际留存、以及平台方（手机、通讯、电视）的分成条款。这三项决定独立开发者能否借公共入口分发，而非被其替代。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -192,7 +198,8 @@
                 "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
                 "source": "Financial Times"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月14日，财联社报道，英伟达暂停向东南亚四国交付AI服务器。同日Newswav报道，英伟达对华芯片策略转为「只租不卖」，以阻止芯片流入中国。",
@@ -212,7 +219,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVnA4bkNhYmRUZnp1QXVwc2tJMW40R2ZON1BoYlNKR3doNUhlQTNHcUd5MHJfdFJxSDV4NHllXy1reTlMT05KcnNnRWhPTFB0X3lha0Y4R0dtNWx5Z19mR21jczNqU3IwTDZhSnhVLVUyME1QZ0JGcExlTWFQYkdUWFcxSHFHSWt1ZF9MS05xa281QkR2TWhJZFhLeWZIWVhaY1hINzQtZjdjTHd0YVZyblJUam5zT1JiRUZ4dXMzQXpVQ0FzOTlILVh3aFlzQ3pzeGJWaW1wTEpOdVZYRk5vbjJyMl9veFNBUkdfVHlVUUUtMGdEaDFsUTBQTXE4ejFNdjZqb3lDYW91UmZDemJMQ3RsVEFGZHVqQkk3SF9YQ1pBQQ?oc=5",
                 "source": "Newswav"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月14日，金十数据报道，美联储一边谋划缩表，一边准备重启购债，报税季前或注入2000亿美元流动性。同日财联社称，美债收益率飙升，华尔街警告美联储9月加息风险并未解除。",
@@ -232,7 +240,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nSzhUejBMbnZicU90UGsydDd3T1QwUGdCZGZnMWI3bG1hOVNCNmlzWC03d3pKSWtLWjd6R3R6MXlxeHI4MWZMLQ?oc=5",
                 "source": "财联社"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -240,7 +249,8 @@
             "text": "判断：AI资本开支的融资结构正在从股权转向以硬件为抵押的债务。芯片折旧周期短于债务久期，一旦算力价格下行，抵押品估值与还款现金流同时收缩，风险会从科技公司传导至信贷市场。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月14日，汇通财经报道，黄金跌破3700美元，美联储1月加息押注与强美元双重施压。同日证券之星称，美联储鹰派预期施压下白银跌破43美元关口。",
@@ -260,13 +270,15 @@
                 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Z01qTFNldEtBV0NSYlpaRFU2UU45a0o4OVF4SmZvVUxoQTBObzkxTTNxSXRDMGNMckRyaW1yZFhPd2ljZnVhZ1hYWXUtZy1OdG10MkNKVUFBSlNDX0FxSndyQVU?oc=5",
                 "source": "证券之星"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "判断：对独立经营者的直接影响是融资与汇率两端收紧。若2027年利率路径继续上移，设备租赁、云算力预付与美元计价采购的成本将同步抬升，现金流规划应按加息情形做压力测试。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -327,133 +339,145 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "12月14日央行重申适度宽松货币政策，中央财办提出深入整治“内卷式”竞争；海外美联储加息后，1月再加息押注与强美元共同压制风险资产，现货黄金跌破3700美元，白银跌破43美元。英国央行周四决议连续加息概率约八成。AI资产端出现分化：芯片支持的AI债务交易规模超过2000亿美元，OpenAI隐含估值反弹至1.4万亿美元，但算力与模型环节分化加剧。",
+      "summary": "国内政策端延续稳增长与整治竞争并举，中央财办详解2026年中央经济工作会议精神，涉及扩内需与房地产；央行最新金融数据出炉，市场关注后续流动性投放信号。海外紧缩预期未退，美联储加息后2027年进一步加息可能性上升，美元逼近21个月高位，现货黄金跌破3700美元。印度11月零售通胀升至6.17%，连续高于央行6%上限，或触发两次加息。AI资本端分化：OpenAI拟2027年上半年IPO，估值约1.25万亿美元，xAI融资200亿美元。",
       "trends": [
         {
-          "label": "全球紧缩延续",
-          "text": "美联储12月加息后，市场对1月再加息的押注升温，美元维持高位，现货黄金跌破3700美元、白银跌破43美元。融资成本上行将压制高估值AI资产与硬件采购节奏。"
+          "label": "紧缩预期升温",
+          "text": "美联储加息后，2027年进一步加息押注上升，美元逼近21个月高位，黄金跌破3700美元。融资成本抬升将压制高估值科技股与AI资本开支节奏。"
         },
         {
-          "label": "AI债务扩张",
-          "text": "芯片支持的AI债务交易规模已超过2000亿美元，将成为新资产类别。放贷方面临设备折旧风险，一旦算力利用率不及预期，风险会沿供应链向设备商与云厂商传导。"
+          "label": "AI资本竞赛",
+          "text": "xAI融资200亿美元、估值超2300亿美元，Anthropic洽谈100亿至250亿美元融资、估值最高3500亿美元。一级市场资金向头部集中，抬高算力采购与债务融资需求。"
         },
         {
-          "label": "整治内卷竞争",
-          "text": "中央财办提出深入整治“内卷式”竞争，为各类经营主体营造环境。政策指向价格战与地方重复补贴，短期压缩低价订单，长期抬高中小经营者的合规与差异化门槛。"
+          "label": "国产算力替代",
+          "text": "国产大模型集体迁移昇腾芯片，云知声与海光信息共建联合创新实验室。算力自主化推进将重塑服务器与封装材料订单结构，但商业化验收仍待观察。"
         }
       ],
       "briefs": [
         {
-          "title": "央行重申适度宽松货币政策",
-          "text": "12月14日，央行重申适度宽松货币政策立场，与中央经济工作会议定调一致。市场关注后续降准降息与流动性投放节奏。",
+          "title": "中央财办详解2026年经济工作会议精神",
+          "text": "12月14日，中央财办有关负责同志详解2026年中央经济工作会议精神，涉及扩内需、房地产等部署，并重申深入整治“内卷式”竞争。政策指向价格战与地方重复补贴。",
           "source_ids": [
-            "s120"
+            "s058",
+            "s082",
+            "s024"
           ],
           "sources": [
             {
-              "title": "财中ETF风向标｜央行重申适度宽松货币政策与指数样本“吐故纳新”同步落地，全指现金流ETF兴业(563620)今日上涨0.82%",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BWTI1RlFpcm4zZVIyb1dZN0pNQzNWUTMzclZ3bVRRTF8wQlNwc0VUTEtMVDloM3hOaVgxQ2pYT0tHVGtrNUJibXpDNGxKa1NvMkV3OGhCQXM4bUhUekRtcEFSTXQ?oc=5",
-              "source": "财中社"
-            }
-          ]
-        },
-        {
-          "title": "中央财办部署整治内卷式竞争",
-          "text": "12月14日，中央财办有关负责同志详解2026年中央经济工作会议精神，提出深入整治“内卷式”竞争，为各类经营主体健康发展营造良好环境。",
-          "source_ids": [
-            "s044",
-            "s029"
-          ],
-          "sources": [
+              "title": "事关扩内需、房地产等，中央财办重磅发声，信息量很大",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85RVc5SFIyekJ0M0Y3V2xTbnNBcy1yMzd6R3J6eWlXOExsWll5dDR2T3FHQmhNTTdvQ0Z4QnMxOGFHdjNCMEluMVJuTWJMNVJrWGc?oc=5",
+              "source": "Sohu"
+            },
             {
               "title": "中央财办：深入整治“内卷式”竞争 为各类经营主体健康发展营造良好环境",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uNWNFUUR3VTNKWU05bEVRMzZvY2E1Z2hDclVFU3ZFc2I2MmM2Qmc1NWl1T2V0TW1pTHR5NFh3OFp1aExjSExTbkIzeEV0d0E1dnlr?oc=5",
               "source": "大河财立方"
             },
             {
-              "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DejRwY2VROWFBSVNsN2k3ZEdILTg3VWRqazByaFB5cWpRVnRQNmk0QWxHOFVmX0V6VDNOV0RLXzhZU1dIZ3BaNVZvZFcxOU5JVXlPRFM0Y0tmMHRwVTUxSk11UXM0UkFB?oc=5",
-              "source": "中国新闻网"
+              "title": "中央财办有关负责同志详解2026年中央经济工作会议精神- 中国日报网",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RWEQ5bHR4b2U5WlhkYVA4N2FqOWNRR0c2UndIZXZGRDl6emMzMHZxS2ZKa0dWa0FFbUhuRmVROTVSeEdMRkltdFpsYWl5VGhpT1VWMGpMTlBNSmRfMmZIZkNsdHRkY2hSNGwtb0tyV29nSGVxMzVST0dXRlpfd00?oc=5",
+              "source": "China Daily"
             }
           ]
         },
         {
-          "title": "芯片支持AI债务交易超2000亿美元",
-          "text": "12月14日，Financial Times报道，芯片支持的AI债务交易规模已超过2000亿美元，预计未来数年将超过数据中心债务，放贷方需承担设备折旧风险。",
+          "title": "央行最新金融数据出炉",
+          "text": "12月14日，央行最新金融数据发布，市场关注信贷与社融结构变化及后续降准降息节奏。数据将影响开盘前流动性预期与债市定价。",
           "source_ids": [
-            "s037"
+            "s075"
           ],
           "sources": [
             {
-              "title": "Chip-backed AI debt deals surpass $200bn",
-              "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
-              "source": "Financial Times"
+              "title": "央行最新金融数据出炉，透露哪些重要信号？",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qUHdvMEJKODhaZ3c5ckluN2xhVWMyaVRNNDNxb3RVa1ZtVllKTkxmRlRKMUFaVEhOOGZRZ3dtaTZOcEMtdjliWkxsT3Y3U3pIME00R3Nzc0Q?oc=5",
+              "source": "Jiemian.com"
             }
           ]
         },
         {
-          "title": "黄金跌破3700美元",
-          "text": "12月14日，美联储鹰派信号与1月加息押注升温推动美元走强，现货黄金跌破3700美元，白银跌破43美元关口。",
+          "title": "美联储2027年加息可能性上升",
+          "text": "12月14日，机构提示美联储2027年进一步加息的可能性有所上升。叠加美元逼近21个月高位，黄金跌破3700美元，风险资产承压。",
           "source_ids": [
-            "s041",
-            "s080",
-            "s022"
+            "s047",
+            "s049",
+            "s079"
           ],
           "sources": [
+            {
+              "title": "美联储2027年进一步加息的可能性或有所上升｜宏观晚6点",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01QVZReEN6QlUtV3hnVjZaWlBtcGt2c3BremFXUzAxaGo3dnIxanpHVTV2LWgwS0FteWJha3IyNDY5UUJwLUlXbGtabklMRGdWOXFZVHJHWEw?oc=5",
+              "source": "Jiemian.com"
+            },
+            {
+              "title": "Gold Extends Losses as Dollar Nears 21-Month High and Further Monetary Tightening Remains in Focus",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1JLVzFlUS1kcjJPM2FIWTRYRjd4emk5XzJ4b25oX0U3S3RYSkxkT0tmNERlc2hYVTZSLVlYem9TamQ3Z0tMbG02SzhNQkwxanl0ZG5OOEdORTFweGFyb2xpVnRYcXpRWDRnOTlsZlZ2dlNKbXFua3E4UkNNR2NFbnpHS1FQX1Vo?oc=5",
+              "source": "Yahoo Finance UK"
+            },
             {
               "title": "黄金跌破3700美元，美联储1月加息押注与强美元双重施压",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01SnRBU3VyX2pDdHgxa1hpcjQyNlhzMFU2ek1maWd2cHNkYjVvX1llcjJHempXdUxKRVVVMnRlZzhnZmIxOHllNXcyNGE5VE1TdEtXNEQ5NHlBWGc?oc=5",
               "source": "汇通财经"
-            },
-            {
-              "title": "美联储鹰派预期施压 白银跌破43美元关口",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42Z01qTFNldEtBV0NSYlpaRFU2UU45a0o4OVF4SmZvVUxoQTBObzkxTTNxSXRDMGNMckRyaW1yZFhPd2ljZnVhZ1hYWXUtZy1OdG10MkNKVUFBSlNDX0FxSndyQVU?oc=5",
-              "source": "证券之星"
-            },
-            {
-              "title": "美联储鹰派信号压制！黄金失守3700整体偏空，技术面盯紧这一支撑",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1VWRUhEVXRkLTJvb1ZTWTNwTUphS2tiNjFmOUxaVTlYVnNlRmt6cWROb1pwXzlBeFRHNkpDdzBMaWtGZmJ6eG15dlNaWDY2M25kZkg2WXJEX2g5QklNVFlLYkJpNnZXTm5pN2N5aHRPM0xhWVh6ekFJcXZjdFBrdUJBN3E?oc=5",
-              "source": "FX168财经"
             }
           ]
         },
         {
-          "title": "韩国推出免费本土AI服务",
-          "text": "12月14日，韩国政府推出“AI for All”免费服务，基于本土大模型，覆盖手机、即时通讯与电视，不装App也可使用。",
+          "title": "印度11月零售通胀升至6.17%",
+          "text": "印度11月零售通胀升至6.17%，低于预期但高于央行6%上限。市场预计通胀或连续三个季度超限，可能触发两次加息。",
           "source_ids": [
-            "s083",
-            "s124",
-            "s096"
+            "s021"
           ],
           "sources": [
             {
-              "title": "韩国推出“全民AI”免费服务：基于本土大模型，不装App也能用",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jMzBUZDFES0pDa1lublQ4S1d4WXItQU5qZzZnRWNkR08tRHdYMF8xa0dJbGdadE5EU25zY2hnTUgzTWZ6Ym1BdnNmaU8?oc=5",
-              "source": "凤凰网科技"
-            },
-            {
-              "title": "South Korea to launch free homegrown AI service taking on foreign rivals",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
-              "source": "Reuters"
-            },
-            {
-              "title": "Government Launches 'AI for All' Service Across Phone, Messenger, and TV",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkZMRnIxTnRlSExVMjhkNDFTbkFyZ3BBbHRuTFZRTEhtblNDcEJ2WnJBd1lpOUxwV0FfR0E1LU9UQkx2ZVA5Z3JOdEpORGNscGNGajVjZzI3UHhhcHZpVzZncWVmQnNRbDhoUmNOUFhlM2tUVUhSZGR4U25qRWMzbU5GSURUVUhM?oc=5",
-              "source": "조선일보"
+              "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+              "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+              "source": "CNBC"
             }
           ]
         },
         {
-          "title": "OpenAI隐含估值反弹至1.4万亿美元",
-          "text": "12月14日，证券之星报道，GPT-6.3 Astra发布提振市场信心，OpenAI隐含估值反弹至1.4万亿美元，并计划2027年IPO。",
+          "title": "OpenAI拟2027年上半年IPO",
+          "text": "12月14日，OpenAI计划于2027年上半年完成IPO，估值约1.25万亿美元。GPT-6.3 Astra发布提振情绪，但首席科学家呼吁放慢AI开发。",
           "source_ids": [
-            "s123"
+            "s030",
+            "s042",
+            "s099"
           ],
           "sources": [
             {
-              "title": "GPT-6.3 Astra提振市场信心!OpenAI隐含估值反弹至1.4万亿美元剑指2027年IPO_滚动新闻_财经",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14emFiaS1KY004M0xfZzBlZ0NleXJmd3BKNVRDcUFhNm1xandMU0dwVzFXalhNaHNpdEFkZlVKOV9peWw3cWVsTUpxN2JsUlA2b09qZDFFMjhlS0V4dDYxTQ?oc=5",
+              "title": "OpenAI拟于明年上半年完成IPO 估值约为1.25万亿美元",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxR240RV9EV3JLZjZhRTFJb1AyZzlFYUhpSHZ1Zl9pTjdHZ0ZnWUpHZDY5RG5CMUVlZ1JzRGZTYjZmeVFXaUN4Nm5GbC1ZYkllekV4enM4QTFEV0hRWFE?oc=5",
+              "source": "证券时报"
+            },
+            {
+              "title": "OpenAI 计划于 2027 年上半年完成 IPO ｜#AI资讯# #OpenAI# #资本市场#",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHVMZFlOa3oxYmNuNTVSWHlhMnRld0RPR1g1UW9jdzhHbHFFQXB6dV81R0VqS0luUjhkWE1kU1BOUWtaYTI3X3VPWWFRYVZmems4N1BGTHFtel9zMGp2SzRiWEg3bmpoc3NHVnJiOXladk05eS02T0dNUlkwSUhoRWdvVkRsYVpvUjNrag?oc=5",
+              "source": "Sohu"
+            },
+            {
+              "title": "发布“地球最强”模型仅几天后 OpenAI首席科学家发长文呼吁放慢AI开发",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtOWJ1NTJ1WnRiUW5vbE82MzVDMVJoY2l4NjdtS0VTQWh3d0E0TmpRSENCYllLemw3NFprbUdyRzF1QmRmaF9ReA?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "云知声与海光信息共建国产算力实验室",
+          "text": "12月14日，云知声与海光信息订立战略合作协议，共建国产算力与大模型联合创新实验室。国产大模型加速迁移昇腾等本土芯片。",
+          "source_ids": [
+            "s065",
+            "s060"
+          ],
+          "sources": [
+            {
+              "title": "云知声(09678)与海光信息订立战略合作协议共建国产算力与大模型联合创新实验室_经济时评_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWbkpLV0RnRG5KMHJ2V2dJZUdQd0NJTnR6b1pGdkFmampqeFdEZ2RoZjROdDZneURsaUFWNlVJZ2M5SDk4UXptOGhLMG1IajZYcjN4ZlZjSTNDV0hFRzRYQg?oc=5",
               "source": "证券之星"
+            },
+            {
+              "title": "国产大模型，集体跑上昇腾芯片",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlBsZ3JiYXE5UHlvNVMtclREbEZIb3ZUR2ZaaHdnenNXaW1feVlLb2dsVTFkaFJmNWR1MXJEM0tqWmtDV1JQZzFLTHR0WThtYWUyazVHc01sb3pWVnJsVUtnR0JISi13TWlEQXR0TnEwQ0lwNXdaWnZnb0ZRUEpUbUY3WHIzTnJwMTNCRQ?oc=5",
+              "source": "Sohu"
             }
           ]
         }
@@ -618,9 +642,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-14.mp3",
-    "duration": 720.0,
-    "size": 4320288,
-    "chars": 3560
+    "duration": 736.3,
+    "size": 4417632,
+    "chars": 3630
   },
   "stats": {
     "candidates": 120,
@@ -648,5 +672,16 @@
       "part_b": 1
     },
     "overlap": 0.022
+  },
+  "refreshed_at": "2026-12-14T18:55:00+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 10825,
+    "completion_tokens": 686,
+    "total_tokens": 11511,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 10825
   }
 }

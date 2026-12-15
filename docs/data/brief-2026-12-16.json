@@ -1,0 +1,642 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:57:10+08:00",
+  "brief": {
+    "quote": {
+      "text": "利率不等人，现金流也不等人；能提前定价的，只有自己的成本。",
+      "note": "加息周期里，订单价格与融资成本都随政策重估，经营者须先锁定自身成本结构。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "OpenAI推出Skydive，语音实时操控电脑",
+        "dek": "12月15日，OpenAI发布Skydive，用户可用语音实时操控电脑，反应速度较此前提升17倍。同期，SenseTime推出SenseNova 6.9 Flash，Claude在iOS与Android上线自建小组件功能，AI交互层竞争从模型能力转向操作入口。",
+        "evolution": [
+          {
+            "text": "12月15日，OSCHINA报道，OpenAI推出名为Skydive的功能，允许用户以语音实时操控电脑，官方称反应速度较此前版本快17倍。该功能将语音指令直接接入桌面操作，而非停留在对话问答。",
+            "kind": "fact",
+            "source_ids": [
+              "s117"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIeWU2b1dRd011V211WUFDbGt2U2VEckthczFrRDBpcXdIeU1xcWYtNWdybElZdDgyb3RMZEJid1Z6N3drSmMtMDJlaFcxT2NzVXdmemJodmgzZHB1aHlz?oc=5",
+                "source": "OSCHINA"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，TechCrunch报道，Claude在iOS与Android上线自定义小组件功能，用户可创建运行于本机的小型应用，无需提交应用商店审核。该功能把模型能力封装为设备端可调用的界面组件。",
+            "kind": "fact",
+            "source_ids": [
+              "s126"
+            ],
+            "sources": [
+              {
+                "title": "Claude now lets you create widgets on iOS and Android",
+                "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+                "source": "TechCrunch"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，Tech Edition报道，SenseTime发布SenseNova 6.9 Flash，支持3D创作与代码生成视频。同日，The Verge报道，前微软高管Joe Belfiore与其子推出实验性AI聊天应用Galileo，定位为不替代主流助手的补充工具。",
+            "kind": "fact",
+            "source_ids": [
+              "s108",
+              "s029"
+            ],
+            "sources": [
+              {
+                "title": "SenseTime launches SenseNova 6.9 Flash with 3D creation and code-generated video",
+                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEw5ZkdHYWVxZWdvS2J6QXBlSXJKMS1FcnpOTWdTUks3Z3ROVXFYOVItREtzaEVBbDdWWmJEM0RYUUV6TVg0UEwyTUNIVFpmNkRrT0VfNWUtY3lRdTAxalNjTVQzRkp2RzM1aUVoSzVLRDdzc05JRWJfb2NyZWtVeWp4bmltYk1Fb1dod2VZYWxaM3JDNGVrOXJDaTZQUWMxbjQwMDdMbw?oc=5",
+                "source": "Tech Edition"
+              },
+              {
+                "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+                "source": "The Verge"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，TechCrunch报道，英国竞争与市场管理局要求WhatsApp在调查期间允许其他AI代理接入，此前WhatsApp封禁了Instinct。监管介入使即时通讯入口的AI代理准入成为强制议题。",
+            "kind": "fact",
+            "source_ids": [
+              "s119"
+            ],
+            "sources": [
+              {
+                "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+                "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+                "source": "TechCrunch"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "语音操控电脑、设备端小组件、通讯入口开放代理，三条路径指向同一变化：AI竞争从模型参数转向用户日常操作的入口控制权。对独立经营者而言，产品价值将更多取决于能否嵌入既有工作流，而非模型本身。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月15日，The Verge报道，The Browser Company首席执行官Josh Miller称团队多年构建AI浏览器Dia后得出的结论是用户并不关心AI本身，公司因此将重心转向分屏功能。该表态来自一线产品团队对AI功能付费意愿的直接反馈。",
+            "kind": "fact",
+            "source_ids": [
+              "s050"
+            ],
+            "sources": [
+              {
+                "title": "The Dia browser is going all in on the split screen",
+                "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+                "source": "The Verge"
+              }
+            ]
+          },
+          {
+            "text": "入口开放与本地组件降低了分发门槛，也压缩了中间层工具的生存空间。后续需观察两点：Skydive的17倍提速能否转化为实际使用频次，以及监管强制开放代理后，通讯平台是否对第三方调用设置新的技术与商业条件。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s029",
+          "s050",
+          "s108",
+          "s117",
+          "s119",
+          "s126"
+        ],
+        "sources": [
+          {
+            "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+            "source": "The Verge"
+          },
+          {
+            "title": "The Dia browser is going all in on the split screen",
+            "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+            "source": "The Verge"
+          },
+          {
+            "title": "SenseTime launches SenseNova 6.9 Flash with 3D creation and code-generated video",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEw5ZkdHYWVxZWdvS2J6QXBlSXJKMS1FcnpOTWdTUks3Z3ROVXFYOVItREtzaEVBbDdWWmJEM0RYUUV6TVg0UEwyTUNIVFpmNkRrT0VfNWUtY3lRdTAxalNjTVQzRkp2RzM1aUVoSzVLRDdzc05JRWJfb2NyZWtVeWp4bmltYk1Fb1dod2VZYWxaM3JDNGVrOXJDaTZQUWMxbjQwMDdMbw?oc=5",
+            "source": "Tech Edition"
+          },
+          {
+            "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIeWU2b1dRd011V211WUFDbGt2U2VEckthczFrRDBpcXdIeU1xcWYtNWdybElZdDgyb3RMZEJid1Z6N3drSmMtMDJlaFcxT2NzVXdmemJodmgzZHB1aHlz?oc=5",
+            "source": "OSCHINA"
+          },
+          {
+            "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+            "source": "TechCrunch"
+          },
+          {
+            "title": "Claude now lets you create widgets on iOS and Android",
+            "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+            "source": "TechCrunch"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "核心PPI涨幅达预期两倍，下月加息概率80%",
+        "dek": "12月15日，美国11月PPI环比降0.1%，但核心PPI环比升0.4%，为市场预期的两倍。数据公布后，市场对美联储下月FOMC会议再加息25个基点的概率定价为80%，美元指数创21个月新高。",
+        "evolution": [
+          {
+            "text": "12月15日，Barron's与ABC News报道，美国11月生产者价格指数环比下降0.1%，主要受能源价格下跌拖累；剔除食品与能源的核心PPI环比上升0.4%。同日FX168财经称，核心PPI涨幅为市场预期的两倍。",
+            "kind": "fact",
+            "source_ids": [
+              "s042",
+              "s071",
+              "s027"
+            ],
+            "sources": [
+              {
+                "title": "Wholesale Inflation Dipped 0.1% in November, PPI Shows",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnRiZWJFZ051c0FyTk16UjNDNFhBaUZVZ1dIR0hhakxGSXAyMFkycWtjWXdxYUtkMWF4OURSaVdqU0VKamFJYlBsa2dlTFdMUmtCVllxTWtqTGFmSjR6cHh5YUV6TWN1X2VnY0Vma1IxYURnR3REZmZ2Y3dUd1VsdWhDaV9rMnJs?oc=5",
+                "source": "Barron's"
+              },
+              {
+                "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTE03X0RDVmpPZ3UyTFUzY1pHcTRFZmxyS2M4bjhxdGlxQWhmVm5VdkJULWVCeGJQSXpuajNCUXROOGxIcDQzSUJQWE53MzIydEt0eGZIM25Bam9rcjZ1YzhiSnJ2RzZFYmhLN3ZTeWcwZ19nYlZuMldHVGw1Qm4yU3NQWDFoQjljaHM4T3RsZkZVcVRfU05hWWNHN0JtS1JndGVIQnVIa9IBrAFBVV95cUxQTTVURjVVWjUzR095X3l0SExEcXA4QU5VLTFoYlAybjZ2N0xscEJnR09YWHJBMXRYckVLOU9GN0FkRXFRdHB4SXBsRE5KeEIyNnN4U3VWd3RVaTZIT01Xbjh5cmlnLWRjbDBhUUVlbGxRdUZEUi10S2czZEQzU3dTNzRmWmZiU3hZVzU5X0JCY2gxSmFjemZ5WEdZcHZLOXpSOHhRb2owVkE2S2h5?oc=5",
+                "source": "ABC News - Breaking News, Latest News and Videos"
+              },
+              {
+                "title": "黄金、白银联袂反弹！美国核心PPI涨幅是预期两倍，美元创21个月新高，金银为何逆势走强？",
+                "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0cnVZaEJMd2RyMWRFU1h0R3BpTUlUVWx3UzgtQnZaNzBmUDdJY0cyMmo5d19pWWVhTHBGYm1HZHEwRmhLeG03Z1JXMEliUzhjUUR4SFpYdmpTTkNFUTRleXFqbEFidUtYNnZUZg?oc=5",
+                "source": "FX168财经"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，手机新浪网报道，数据公布后，市场对美联储在下月FOMC会议上再次加息25个基点的概率定价为80%。同日FX168财经报道，美元指数创21个月新高。",
+            "kind": "fact",
+            "source_ids": [
+              "s043",
+              "s027"
+            ],
+            "sources": [
+              {
+                "title": "美联储在下月FOMC会议上再次加息25个基点的概率为80%。",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXbFhxY19pUDNQU1c2VWEwWkNUNnc1WXBQVDBQQ3NTcFVmaVdCZS1PT1YyVnF5VmRWWTBEN2hCVldzMEFkYTdZRkxYdw?oc=5",
+                "source": "手机新浪网"
+              },
+              {
+                "title": "黄金、白银联袂反弹！美国核心PPI涨幅是预期两倍，美元创21个月新高，金银为何逆势走强？",
+                "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0cnVZaEJMd2RyMWRFU1h0R3BpTUlUVWx3UzgtQnZaNzBmUDdJY0cyMmo5d19pWWVhTHBGYm1HZHEwRmhLeG03Z1JXMEliUzhjUUR4SFpYdmpTTkNFUTRleXFqbEFidUtYNnZUZg?oc=5",
+                "source": "FX168财经"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，Reuters报道，通胀担忧使美联储加息押注维持，黄金回吐部分涨幅；汇通财经同日称，美联储的鹰派前景仍是金价阻力。同日，ing think判断，核心通胀粘性难以安抚鹰派。",
+            "kind": "fact",
+            "source_ids": [
+              "s077",
+              "s041",
+              "s075"
+            ],
+            "sources": [
+              {
+                "title": "Gold pares gains as inflation fears keep Fed hike bets alive",
+                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+                "source": "Reuters"
+              },
+              {
+                "title": "黄金守住涨幅，但美联储的鹰派前景仍是阻力_外汇动态报道",
+                "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PaE1QYnJjY1ZKSmd6b3hyYXpkQjFaalRUOHMzMjNGMkZRdW45M0FWNUhoVWdEb20zamlKY1JPVG44T2xBeG9nRzJCNFN5TkVqMTBBXzZ5S0pNUQ?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "US PPI falls, but sticky core will do little to placate the hawks",
+                "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09mR3owMWpiTW0taHhEX3NDQXhyY094TW1TX1VwREpwaHhrT1dzQXV2WExWN085eE4zcHY4NHlCUlNITWF3VEZDcWJXTlVwSVp4TzJZUHFZRGdORlNBSlhuZFNZcDFwUHV2RFBVVTlBeTh0dFBDRGpwWS1DWmVDSFZBODRxQTRITHRfWVhhei1rYUpp?oc=5",
+                "source": "ing think"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，FXStreet报道，BNY称市场已定价2027年上半年两次加息。Continuum Economics同日发布美国展望，判断美联储紧缩将同时压低GDP与通胀。",
+            "kind": "fact",
+            "source_ids": [
+              "s084",
+              "s034"
+            ],
+            "sources": [
+              {
+                "title": "Federal Reserve: Markets see two hikes in first half of 2027 - BNY",
+                "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JMYjBJbnpNZkhUT042SVl2YzB1ZnRQdElDUTBnVzJCRlFOTUlZVVFpUnU2QWxIYTJZOUY3dksxbkZKclhWRklwVThnQXkzTTh4dXBNWjlaeW9DQ1RSblM1OTJ1dzYwNDJ5aWlzMlpFeE5ZYzVHQWxSajdzeExZbHpGZTRRUTZpU3VUM0R3X0taRHdGbG1DMEdkVnZKdE9kRUp2dUwxalRIdw?oc=5",
+                "source": "FXStreet"
+              },
+              {
+                "title": "U.S. Outlook: Fed Tightening to Slow Both GDP and Inflation, Canada moving past the tariff shock",
+                "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUphbVd1amRpOEQ4ekxLamc5WDBsZzZKd19kcGp4UGNEOUhiUy1WenF0dzQ5V3puOEJCZlpaRDZhdm1xNnNWUkV3OGNxVHNFeXp5cUY3T2lPeGpOaERDZVpQNnVFa1pOdTZoSzhFUU1yZktYa2Z0azlIcmhFdDRmUlZEUWVnWm1iSkNDUjZHWVp6aG43RjBsQjN5eUlnWFFIdXB3MjUwZnFaRHpSeUhhTVNrTGVmbUZHbDFvVWotZWs2alk4a0FCR3EzaE1fdjg?oc=5",
+                "source": "Continuum Economics"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "核心PPI环比0.4%意味着批发环节的价格压力尚未随能源回落而消退，传导至消费端只是时间问题。市场把下月加息概率定在80%，说明政策路径的重估已从预期层面进入定价层面，融资成本上行不再是尾部情形。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月15日，Orlando Sentinel发表社论，称美联储主席Kevin Warsh顶住特朗普的降息施压。同日中华网报道，美联储在金融稳定与通胀控制之间选择继续加息。政策独立性与紧缩延续性同时被市场计入。",
+            "kind": "fact",
+            "source_ids": [
+              "s066",
+              "s049"
+            ],
+            "sources": [
+              {
+                "title": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster",
+                "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVZOcmt0ZzhkZ0g5anp0VHVhMXhaUTMwaUZwNXhKOUZJX3ZKMmlEQkRib1FWS05CbGdaczRNWUo3RU03UXRHSHFkZG8xZWs3OTdOTll1bzRJSTRfQ2hiblo4VUJUNnFfbG5zQmxYZ2YyMW40TmhkN29pNVZJS01DRXJ5R3JYZm8zNWc0Ry1xbkhEYUJtMjFJZHVIb3ZPMzBQQTBMckZIMmk0d3Ji?oc=5",
+                "source": "Orlando Sentinel"
+              },
+              {
+                "title": "美联储为何宁愿得罪特朗普也要加息 金融稳定与通胀控制的抉择",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uc29obTZ5LVVnLXNUZWpnaHhKRTRlajFuczIzdlNIZzVQekVKYWQ0NmE1dlJienJGbTJKN09veFlrSUxlNlZWRWs4a1hHcnJJbDFlaWJRLWNmOE1MSEJnb2ZzR2gxR3ZhXzhtVWZMZ2w?oc=5",
+                "source": "中华网"
+              }
+            ]
+          },
+          {
+            "text": "对持有美元负债或以美元结算采购的经营者，未来两个季度的资金成本应按两次加息情形测算，而非按单次。后续需观察下月FOMC点阵图与核心PPI的连续读数：若核心项连续两月维持0.4%，紧缩终点将后移。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s027",
+          "s034",
+          "s041",
+          "s042",
+          "s043",
+          "s049",
+          "s066",
+          "s071",
+          "s075",
+          "s077",
+          "s084"
+        ],
+        "sources": [
+          {
+            "title": "黄金、白银联袂反弹！美国核心PPI涨幅是预期两倍，美元创21个月新高，金银为何逆势走强？",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0cnVZaEJMd2RyMWRFU1h0R3BpTUlUVWx3UzgtQnZaNzBmUDdJY0cyMmo5d19pWWVhTHBGYm1HZHEwRmhLeG03Z1JXMEliUzhjUUR4SFpYdmpTTkNFUTRleXFqbEFidUtYNnZUZg?oc=5",
+            "source": "FX168财经"
+          },
+          {
+            "title": "U.S. Outlook: Fed Tightening to Slow Both GDP and Inflation, Canada moving past the tariff shock",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUphbVd1amRpOEQ4ekxLamc5WDBsZzZKd19kcGp4UGNEOUhiUy1WenF0dzQ5V3puOEJCZlpaRDZhdm1xNnNWUkV3OGNxVHNFeXp5cUY3T2lPeGpOaERDZVpQNnVFa1pOdTZoSzhFUU1yZktYa2Z0azlIcmhFdDRmUlZEUWVnWm1iSkNDUjZHWVp6aG43RjBsQjN5eUlnWFFIdXB3MjUwZnFaRHpSeUhhTVNrTGVmbUZHbDFvVWotZWs2alk4a0FCR3EzaE1fdjg?oc=5",
+            "source": "Continuum Economics"
+          },
+          {
+            "title": "黄金守住涨幅，但美联储的鹰派前景仍是阻力_外汇动态报道",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PaE1QYnJjY1ZKSmd6b3hyYXpkQjFaalRUOHMzMjNGMkZRdW45M0FWNUhoVWdEb20zamlKY1JPVG44T2xBeG9nRzJCNFN5TkVqMTBBXzZ5S0pNUQ?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "Wholesale Inflation Dipped 0.1% in November, PPI Shows",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnRiZWJFZ051c0FyTk16UjNDNFhBaUZVZ1dIR0hhakxGSXAyMFkycWtjWXdxYUtkMWF4OURSaVdqU0VKamFJYlBsa2dlTFdMUmtCVllxTWtqTGFmSjR6cHh5YUV6TWN1X2VnY0Vma1IxYURnR3REZmZ2Y3dUd1VsdWhDaV9rMnJs?oc=5",
+            "source": "Barron's"
+          },
+          {
+            "title": "美联储在下月FOMC会议上再次加息25个基点的概率为80%。",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXbFhxY19pUDNQU1c2VWEwWkNUNnc1WXBQVDBQQ3NTcFVmaVdCZS1PT1YyVnF5VmRWWTBEN2hCVldzMEFkYTdZRkxYdw?oc=5",
+            "source": "手机新浪网"
+          },
+          {
+            "title": "美联储为何宁愿得罪特朗普也要加息 金融稳定与通胀控制的抉择",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uc29obTZ5LVVnLXNUZWpnaHhKRTRlajFuczIzdlNIZzVQekVKYWQ0NmE1dlJienJGbTJKN09veFlrSUxlNlZWRWs4a1hHcnJJbDFlaWJRLWNmOE1MSEJnb2ZzR2gxR3ZhXzhtVWZMZ2w?oc=5",
+            "source": "中华网"
+          },
+          {
+            "title": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVZOcmt0ZzhkZ0g5anp0VHVhMXhaUTMwaUZwNXhKOUZJX3ZKMmlEQkRib1FWS05CbGdaczRNWUo3RU03UXRHSHFkZG8xZWs3OTdOTll1bzRJSTRfQ2hiblo4VUJUNnFfbG5zQmxYZ2YyMW40TmhkN29pNVZJS01DRXJ5R3JYZm8zNWc0Ry1xbkhEYUJtMjFJZHVIb3ZPMzBQQTBMckZIMmk0d3Ji?oc=5",
+            "source": "Orlando Sentinel"
+          },
+          {
+            "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTE03X0RDVmpPZ3UyTFUzY1pHcTRFZmxyS2M4bjhxdGlxQWhmVm5VdkJULWVCeGJQSXpuajNCUXROOGxIcDQzSUJQWE53MzIydEt0eGZIM25Bam9rcjZ1YzhiSnJ2RzZFYmhLN3ZTeWcwZ19nYlZuMldHVGw1Qm4yU3NQWDFoQjljaHM4T3RsZkZVcVRfU05hWWNHN0JtS1JndGVIQnVIa9IBrAFBVV95cUxQTTVURjVVWjUzR095X3l0SExEcXA4QU5VLTFoYlAybjZ2N0xscEJnR09YWHJBMXRYckVLOU9GN0FkRXFRdHB4SXBsRE5KeEIyNnN4U3VWd3RVaTZIT01Xbjh5cmlnLWRjbDBhUUVlbGxRdUZEUi10S2czZEQzU3dTNzRmWmZiU3hZVzU5X0JCY2gxSmFjemZ5WEdZcHZLOXpSOHhRb2owVkE2S2h5?oc=5",
+            "source": "ABC News - Breaking News, Latest News and Videos"
+          },
+          {
+            "title": "US PPI falls, but sticky core will do little to placate the hawks",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09mR3owMWpiTW0taHhEX3NDQXhyY094TW1TX1VwREpwaHhrT1dzQXV2WExWN085eE4zcHY4NHlCUlNITWF3VEZDcWJXTlVwSVp4TzJZUHFZRGdORlNBSlhuZFNZcDFwUHV2RFBVVTlBeTh0dFBDRGpwWS1DWmVDSFZBODRxQTRITHRfWVhhei1rYUpp?oc=5",
+            "source": "ing think"
+          },
+          {
+            "title": "Gold pares gains as inflation fears keep Fed hike bets alive",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+            "source": "Reuters"
+          },
+          {
+            "title": "Federal Reserve: Markets see two hikes in first half of 2027 - BNY",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JMYjBJbnpNZkhUT042SVl2YzB1ZnRQdElDUTBnVzJCRlFOTUlZVVFpUnU2QWxIYTJZOUY3dksxbkZKclhWRklwVThnQXkzTTh4dXBNWjlaeW9DQ1RSblM1OTJ1dzYwNDJ5aWlzMlpFeE5ZYzVHQWxSajdzeExZbHpGZTRRUTZpU3VUM0R3X0taRHdGbG1DMEdkVnZKdE9kRUp2dUwxalRIdw?oc=5",
+            "source": "FXStreet"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 28644,
+      "completion_tokens": 2953
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "12月15日，美国11月PPI环比降0.1%，核心PPI环比升0.4%，为预期两倍，美元指数创21个月新高，市场对下月FOMC再加息25个基点的定价升至80%。国内方面，年末公开市场三项工具操作资金超万亿元，为跨年资金面提供确定性；中央经济工作会议后，政策执行强调「有效」二字。海外，Meta被英国竞争与市场管理局（CMA）要求向第三方AI代理开放WhatsApp；AI算力融资分化，CoreWeave获43亿美元贷款，Nscale项目暂停。",
+      "trends": [
+        {
+          "label": "紧缩预期回摆",
+          "text": "核心PPI环比升0.4%推动美元指数创21个月新高，市场对下月加息25个基点的定价升至80%。传导链条为美元走强、进口成本与融资成本上行，独立经营者的美元计价采购与订阅支出将同步抬升。"
+        },
+        {
+          "label": "算力融资分化",
+          "text": "CoreWeave获43亿美元贷款，Nscale项目暂停。资金向有订单与抵押物的头部集中，中小算力供给方融资窗口收窄，租赁价格与交付周期的不确定性上升，依赖外部算力的产品需预留替代方案。"
+        },
+        {
+          "label": "平台开放义务",
+          "text": "英国CMA要求Meta在调查期间允许第三方AI代理接入WhatsApp。即时通讯入口的封闭性被监管打破，代理类产品获得新的分发通道，但接入条款与数据边界仍由平台与监管博弈决定。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美国核心PPI环比升0.4%，美元创21个月新高",
+          "text": "12月15日，美国11月PPI环比降0.1%，核心PPI环比升0.4%，为预期两倍；美元指数创21个月新高。通胀粘性支撑紧缩预期，美元计价成本上行。",
+          "source_ids": [
+            "s027",
+            "s071",
+            "s075"
+          ],
+          "sources": [
+            {
+              "title": "黄金、白银联袂反弹！美国核心PPI涨幅是预期两倍，美元创21个月新高，金银为何逆势走强？",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0cnVZaEJMd2RyMWRFU1h0R3BpTUlUVWx3UzgtQnZaNzBmUDdJY0cyMmo5d19pWWVhTHBGYm1HZHEwRmhLeG03Z1JXMEliUzhjUUR4SFpYdmpTTkNFUTRleXFqbEFidUtYNnZUZg?oc=5",
+              "source": "FX168财经"
+            },
+            {
+              "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTE03X0RDVmpPZ3UyTFUzY1pHcTRFZmxyS2M4bjhxdGlxQWhmVm5VdkJULWVCeGJQSXpuajNCUXROOGxIcDQzSUJQWE53MzIydEt0eGZIM25Bam9rcjZ1YzhiSnJ2RzZFYmhLN3ZTeWcwZ19nYlZuMldHVGw1Qm4yU3NQWDFoQjljaHM4T3RsZkZVcVRfU05hWWNHN0JtS1JndGVIQnVIa9IBrAFBVV95cUxQTTVURjVVWjUzR095X3l0SExEcXA4QU5VLTFoYlAybjZ2N0xscEJnR09YWHJBMXRYckVLOU9GN0FkRXFRdHB4SXBsRE5KeEIyNnN4U3VWd3RVaTZIT01Xbjh5cmlnLWRjbDBhUUVlbGxRdUZEUi10S2czZEQzU3dTNzRmWmZiU3hZVzU5X0JCY2gxSmFjemZ5WEdZcHZLOXpSOHhRb2owVkE2S2h5?oc=5",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            },
+            {
+              "title": "US PPI falls, but sticky core will do little to placate the hawks",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS09mR3owMWpiTW0taHhEX3NDQXhyY094TW1TX1VwREpwaHhrT1dzQXV2WExWN085eE4zcHY4NHlCUlNITWF3VEZDcWJXTlVwSVp4TzJZUHFZRGdORlNBSlhuZFNZcDFwUHV2RFBVVTlBeTh0dFBDRGpwWS1DWmVDSFZBODRxQTRITHRfWVhhei1rYUpp?oc=5",
+              "source": "ing think"
+            }
+          ]
+        },
+        {
+          "title": "市场定价下月加息25个基点概率80%",
+          "text": "12月15日，据手机新浪网，市场对美联储在下月FOMC会议再次加息25个基点的概率定价为80%；BNY称市场预期2027年上半年有两次加息。",
+          "source_ids": [
+            "s043",
+            "s084"
+          ],
+          "sources": [
+            {
+              "title": "美联储在下月FOMC会议上再次加息25个基点的概率为80%。",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXbFhxY19pUDNQU1c2VWEwWkNUNnc1WXBQVDBQQ3NTcFVmaVdCZS1PT1YyVnF5VmRWWTBEN2hCVldzMEFkYTdZRkxYdw?oc=5",
+              "source": "手机新浪网"
+            },
+            {
+              "title": "Federal Reserve: Markets see two hikes in first half of 2027 - BNY",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JMYjBJbnpNZkhUT042SVl2YzB1ZnRQdElDUTBnVzJCRlFOTUlZVVFpUnU2QWxIYTJZOUY3dksxbkZKclhWRklwVThnQXkzTTh4dXBNWjlaeW9DQ1RSblM1OTJ1dzYwNDJ5aWlzMlpFeE5ZYzVHQWxSajdzeExZbHpGZTRRUTZpU3VUM0R3X0taRHdGbG1DMEdkVnZKdE9kRUp2dUwxalRIdw?oc=5",
+              "source": "FXStreet"
+            }
+          ]
+        },
+        {
+          "title": "年末公开市场三项工具操作资金超万亿元",
+          "text": "12月15日，临近年底公开市场业务加码，三项工具操作资金超万亿元，专家称其为年末资金面提供确定性。",
+          "source_ids": [
+            "s035"
+          ],
+          "sources": [
+            {
+              "title": "临近年底公开市场业务加码，三项工具操作资金超万亿元 专家：为年末资金面提供确定性",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Qc0RhZnRwQnJjUTUxVUw2WmN2dUJqdTNKTVVtRjBWc3ZuVGFrT2t4U0phZy05Zm9BdVhvQlFHNm9Jb2JiZzcwT1ZnVFVuTU1IczhRTHJWRXh3XzJwQ1hma3UwSWczZw?oc=5",
+              "source": "www.mrjjxw.com"
+            }
+          ]
+        },
+        {
+          "title": "英国CMA要求WhatsApp开放第三方AI代理",
+          "text": "12月15日，英国竞争与市场管理局（CMA）在Meta封堵Instinct后，要求WhatsApp在调查期间允许竞争性AI代理接入。",
+          "source_ids": [
+            "s119"
+          ],
+          "sources": [
+            {
+              "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+              "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "CoreWeave获43亿美元贷款，Nscale项目暂停",
+          "text": "12月15日，AI算力融资分化：CoreWeave获43亿美元贷款，Nscale项目暂停，资金向头部集中。",
+          "source_ids": [
+            "s103"
+          ],
+          "sources": [
+            {
+              "title": "AI算力融资分化：CoreWeave获43亿贷款，Nscale项目暂停",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DMWpkRjNlNkZic09lRjVNd0VJU2YwUFo0UG9SRkZobUhjSlNrbVdQYi1ERHE2UndQTEx1dmx3MExkd0VkQm5neF84cU1WSVA2S0VDVHBMdEFFb2FiMDl5ZkFwVndSaF9NX2Rj?oc=5",
+              "source": "https://zgeo.net/"
+            }
+          ]
+        },
+        {
+          "title": "苹果智能正式入华，更新配置至少15分钟",
+          "text": "12月15日，苹果智能正式入华，实测更新与配置至少需15分钟，评价为「勉强够用」。",
+          "source_ids": [
+            "s127"
+          ],
+          "sources": [
+            {
+              "title": "苹果智能正式入华，亲测：更新和配置至少15分钟,“勉强够用”",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYekQ5WU1GVVJlQXgwNWowMVFGcXhJTl9kb2ZFcGZyYWJOcjJsNktJS1lTdmxQNWEzbmFDTklTakpSNjAzWk0zRG1xQm9uUk1oalg5UHVOaTlFa2NT?oc=5",
+              "source": "上观新闻"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "A Thinking Ape 创始人的AI代理公司",
+      "one_liner": "三人团队以AI代理承担主要工作，年化营收8000万美元。",
+      "acquisition": "素材仅披露团队规模与营收量级，未给出获客渠道、转化率与获客成本。可确认的是公司以三人加一批AI代理运转，并称已盈利；获客路径与投放数据素材未披露。",
+      "delivery": "人力结构为3人，交付由一批AI代理承担，AI相关支出为每天1700美元。按此口径，月度AI成本约5.1万美元，对应8000万美元年化营收，人力与工具成本占比极低，边际交付成本由代理调用量决定。",
+      "monetization": "年化营收8000万美元，创始人称公司已盈利。素材未披露定价、客单价与客户数，无法拆分收入结构；可确认的是收入规模与三人团队、每日1700美元AI支出并存。",
+      "reusable": [
+        "把交付拆成可由AI代理执行的步骤，人力只保留决策与验收岗位。",
+        "按日核算AI调用支出（该案例为每天1700美元），将其作为单位经济模型的核心变量。",
+        "在扩员前先验证代理能否承接新增交付量，避免以人头换增长。"
+      ],
+      "source_ids": [
+        "s001"
+      ],
+      "sources": [
+        {
+          "title": "Three people, an $80M run rate, and a $1,700-a-day AI payroll - Indie Hackers",
+          "url": "https://www.indiehackers.com/post/numbers/three-people-an-80m-run-rate-and-a-1-700-a-day-ai-payroll-joDuQ0HcHG2oO4SDofxC",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "what": "开源AI视频编辑器，可编辑自有素材，或用Claude Code、Codex等代理生成与重制视频。",
+        "tech": "TypeScript实现，以代理调用驱动剪辑流程，今日新增3188星。",
+        "usecase": "短视频批量制作、素材重制与自动化剪辑流水线。"
+      },
+      {
+        "repo": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "what": "本地插件，把工具输出移出编码代理的上下文窗口，支持沙箱与SQLite FTS5检索。",
+        "tech": "JavaScript，SQLite FTS5全文检索，宣称节省99%上下文，今日新增970星。",
+        "usecase": "长会话编码代理、工具输出量大的自动化任务。"
+      },
+      {
+        "repo": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "what": "可随使用持续成长的代理框架。",
+        "tech": "Python实现，今日新增671星。",
+        "usecase": "需要长期积累上下文与技能的代理型应用。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月15日，江西首届AI+OPC微短剧决赛启幕，37组创客同台竞技，推动创意成果在赣落地。",
+            "source_ids": [
+              "s099"
+            ],
+            "sources": [
+              {
+                "title": "江西首届AI+OPC微短剧决赛启幕：37组创客同台PK 推动创意成果在赣落",
+                "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xcjBSLTQ3djU5VkR0MGhpWXBnOFVDcFpqSTk2dXFGU3MzRmJweWxETmJvTHZRTXJhRzdlSGVibHl4Uk1rcUo5cXFhSUFKcFVSc1UtS3h0Vm9zVDg2S1Y4NUZVcWtCUlFmMDRYYl85Z01QTWRWRjNtZ3ktNlJnQQ?oc=5",
+                "source": "新浪网"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，广东为传统制造业「焕新」绘制施工图，明确不换赛道、换发动机的改造路径。",
+            "source_ids": [
+              "s120"
+            ],
+            "sources": [
+              {
+                "title": "不换赛道，换发动机！广东为传统制造业“焕新”绘制施工图",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXBzWXN4MlRERlJkLWdEclI1V3JiQ1Y0RjVPZDdlSl8xUEgzUzFZTVhoeGE0OWlzZzhKUHhXOHpSRVRoblB3MDNSVHlGeHd2MTR6Y3dEdE8xMXdyTlJCV2VjYkpHajRVYWhreDF5MkJEbEdpb0hTQV91ZUpKX05sdWJrOUN1TmtxTUhvMg?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月15日，Adithya S K在X预告次日将发布完全开源的人工智能产品。",
+            "source_ids": [
+              "s012"
+            ],
+            "sources": [
+              {
+                "title": "Adithya S K on X: \"Big, completely open-source AI launch coming tomorrow 👀 Any guesses?\"",
+                "url": "https://x.com/adithya_s_k/status/2131027503586431268",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月15日，ModelScope DevCon 2026次日举行，主办方称将发布新的开源模型消息。",
+            "source_ids": [
+              "s013"
+            ],
+            "sources": [
+              {
+                "title": "青龍聖者 on X: \"go to modelscope devcon 2026，will send new open source model news soon.\"",
+                "url": "https://x.com/bdsqlsz/status/2131562880462168115",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.051,
+    "date": "2026-12-16",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-16.mp3",
+    "duration": 787.0,
+    "size": 4721760,
+    "chars": 4081
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 14,
+      "x": 10,
+      "tiktok": 8,
+      "ai": 34,
+      "econ": 24,
+      "macro": 16,
+      "tech": 6,
+      "industry": 8
+    },
+    "github": 11,
+    "x_trends": 0,
+    "youtube": 61,
+    "failures": [],
+    "dropped_seen": 39,
+    "usage": {
+      "prompt_tokens": 28644,
+      "completion_tokens": 2953
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.051
+  }
+}

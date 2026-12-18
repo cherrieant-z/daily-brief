@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:18:38+08:00",
+  "brief": {
+    "quote": {
+      "text": "当央行开始讨论加息，先算自己的现金流能撑几个月。",
+      "note": "利率上行期，独立经营者最该做的是重算账期与融资成本，而不是等宏观数据确认。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "OpenAI首款硬件推迟至明年3月",
+        "dek": "12月18日，凤凰网报道OpenAI首款AI硬件推迟至最早明年3月，管理层要求补上企业级应用；同日TechRitual与Unite.AI称该智能音箱因评估商业用途延后，硬件路线从消费级转向企业级。",
+        "evolution": [
+          {
+            "text": "12月18日，凤凰网报道，OpenAI首款AI硬件发布时间推迟至最早明年3月。报道称管理层同时要求团队在硬件上补上企业级应用能力，将产品定位从消费级设备向企业场景延伸。",
+            "kind": "fact",
+            "source_ids": [
+              "s049"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI首款AI硬件推迟至最早明年3月 管理层要求补上企业级应用",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPVFBWSkxzR3NvWm1meGtPOUhWdTBWc2YyUHU2RUFvcnRyTkNFWGcxRlBJTUhYdUxnSHlvOS1jd0c2WndSMVE3Yg?oc=5",
+                "source": "凤凰网"
+              }
+            ]
+          },
+          {
+            "text": "同日，TechRitual报道该硬件产品延至明年3月或4月发布；Unite.AI称延后原因是公司正在评估该设备的商业用途，涉及智能音箱形态。两家媒体的时间口径与凤凰网一致。",
+            "kind": "fact",
+            "source_ids": [
+              "s096",
+              "s109"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI to launch its first hardware product next year, release delayed to March or April",
+                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95bDBud3NjbjlkVzVOcGZCczRwUDlJRmJIZExvYnk0WTk4czVsc1BMdmhma0lhdFNHSDhOQjV3MlBCbWtsUHZXUXE0VGhER1p1ZUQxV21RNHpaRUlXdWxEYkpackJKZw?oc=5",
+                "source": "TechRitual"
+              },
+              {
+                "title": "据称，OpenAI 智能音箱因评估商业用途而推迟发布",
+                "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmppckRnYUNsX0VnWENWWm5EZFd4cjJHbUhSNFcyeEViVjVMRFZtbXBIWkNjaW5MRDZDWXljdjBfaFgybVQ2WjB4QWZlbUxRSW9rbXBEMmcwcXk4ZGQyRGpsMy1ZOFlPTjVhY0VhVUJmTkh0Q2xGa2k4elBLN0pUaGdvaHFQS3M4MFBGOWxCNVJiVnZaa0k3M2lB?oc=5",
+                "source": "Unite.AI"
+              }
+            ]
+          },
+          {
+            "text": "12月18日，新浪财经在当日指南中将OpenAI硬件列为消费电子板块的催化因素，称硬件将至。该判断与同日多家媒体给出的推迟时间表并存，市场对发布节奏的预期尚未统一。",
+            "kind": "fact",
+            "source_ids": [
+              "s066"
+            ],
+            "sources": [
+              {
+                "title": "12月18日抱富指南：OpenAI硬件将至，消费电子爆发",
+                "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNY3E3bXBlaWt0eEhyWm9sYXZRaEM4NXp6VU9aWm1Sb1BMdmdNTHQxYld6THByTWJWWXNxWVlCajNNeUx5dWlNV1lqMHVvR0prLU9rZnRYaHE2ME1GTEtoT1hNbHhNcFBvTHhzbVlfY0J1Tk5ZYVdtR0lrWkc?oc=5",
+                "source": "新浪财经"
+              }
+            ]
+          },
+          {
+            "text": "12月18日，新浪网报道OpenAI高管讨论最早于明年2月下旬递交IPO文件，为春季上市做准备。硬件推迟与IPO文件时间表在同一周内披露，两条时间线相互叠加。",
+            "kind": "fact",
+            "source_ids": [
+              "s025",
+              "s069"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备",
+                "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEJrZVphREdNWkJjVFY5UEw5XzVDOG8zcG9HWTlQR2FreFZscG1OTjVrWlZWMTJBYlhPVjNLWjUtWi05ckV0UFBNNklpeHlVZm9WUjVCMFp6cXIyXzhTbmFIR19NREZrM1ZzNW1jcHJMMXpvR2tBNF9mdDdMQUlXTjR3?oc=5",
+                "source": "新浪网"
+              },
+              {
+                "title": "OpenAI讨论最早明年2月底递交IPO文件",
+                "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWkxiR252blNheGVjVUtsTmE1b0RaS0J1VjJySURKdTRwT0paTnJDenFPMjVBanpwTWo3MGxRTzJoY0RUNUlaRzhib3VtOWVrTHUwNDVWQnRfMHN0R3EyN1dndTA2VFh5T0hLVEVUaWhqUmoxRHNvMUlMS205LXZqbGFR?oc=5",
+                "source": "新浪网"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "硬件推迟三个月，意味着OpenAI在上市前把资源从消费级设备转向企业级应用。对独立经营者而言，可判断的信号是：大厂在硬件上的试错成本可以吸收，小团队的硬件窗口期则被压缩到更短。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月18日，凤凰网科技报道，有开发者已将OpenAI Skydive搬到安卓手机，实现AI全本地运行，用户以语音操作手机。该功能12月17日刚在ChatGPT内推送，次日即出现本地化移植。",
+            "kind": "fact",
+            "source_ids": [
+              "s079"
+            ],
+            "sources": [
+              {
+                "title": "开发者把OpenAI Skydive搬到安卓手机：AI全本地运行，动动嘴就能操作手机",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KSFdmTzNHMXBReTZQcDdhR0FPaXBpUHcxaFJlVWZveVJ6T0xwYk1mVUhiYWttRlNhTjhVeDBtMW5fOGNQUnpwVm00dHk?oc=5",
+                "source": "凤凰网科技"
+              }
+            ]
+          },
+          {
+            "text": "同日，36Kr报道称GPT-6.3发布后AI视频的中间层正在塌陷。硬件推迟与中间层收缩同时发生，说明OpenAI的扩张重心正从设备与工具层转向直接面向企业交付的应用层。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s025",
+          "s049",
+          "s066",
+          "s069",
+          "s079",
+          "s096",
+          "s109"
+        ],
+        "sources": [
+          {
+            "title": "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEJrZVphREdNWkJjVFY5UEw5XzVDOG8zcG9HWTlQR2FreFZscG1OTjVrWlZWMTJBYlhPVjNLWjUtWi05ckV0UFBNNklpeHlVZm9WUjVCMFp6cXIyXzhTbmFIR19NREZrM1ZzNW1jcHJMMXpvR2tBNF9mdDdMQUlXTjR3?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "OpenAI首款AI硬件推迟至最早明年3月 管理层要求补上企业级应用",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPVFBWSkxzR3NvWm1meGtPOUhWdTBWc2YyUHU2RUFvcnRyTkNFWGcxRlBJTUhYdUxnSHlvOS1jd0c2WndSMVE3Yg?oc=5",
+            "source": "凤凰网"
+          },
+          {
+            "title": "12月18日抱富指南：OpenAI硬件将至，消费电子爆发",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNY3E3bXBlaWt0eEhyWm9sYXZRaEM4NXp6VU9aWm1Sb1BMdmdNTHQxYld6THByTWJWWXNxWVlCajNNeUx5dWlNV1lqMHVvR0prLU9rZnRYaHE2ME1GTEtoT1hNbHhNcFBvTHhzbVlfY0J1Tk5ZYVdtR0lrWkc?oc=5",
+            "source": "新浪财经"
+          },
+          {
+            "title": "OpenAI讨论最早明年2月底递交IPO文件",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWkxiR252blNheGVjVUtsTmE1b0RaS0J1VjJySURKdTRwT0paTnJDenFPMjVBanpwTWo3MGxRTzJoY0RUNUlaRzhib3VtOWVrTHUwNDVWQnRfMHN0R3EyN1dndTA2VFh5T0hLVEVUaWhqUmoxRHNvMUlMS205LXZqbGFR?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "开发者把OpenAI Skydive搬到安卓手机：AI全本地运行，动动嘴就能操作手机",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KSFdmTzNHMXBReTZQcDdhR0FPaXBpUHcxaFJlVWZveVJ6T0xwYk1mVUhiYWttRlNhTjhVeDBtMW5fOGNQUnpwVm00dHk?oc=5",
+            "source": "凤凰网科技"
+          },
+          {
+            "title": "OpenAI to launch its first hardware product next year, release delayed to March or April",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95bDBud3NjbjlkVzVOcGZCczRwUDlJRmJIZExvYnk0WTk4czVsc1BMdmhma0lhdFNHSDhOQjV3MlBCbWtsUHZXUXE0VGhER1p1ZUQxV21RNHpaRUlXdWxEYkpackJKZw?oc=5",
+            "source": "TechRitual"
+          },
+          {
+            "title": "据称，OpenAI 智能音箱因评估商业用途而推迟发布",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmppckRnYUNsX0VnWENWWm5EZFd4cjJHbUhSNFcyeEViVjVMRFZtbXBIWkNjaW5MRDZDWXljdjBfaFgybVQ2WjB4QWZlbUxRSW9rbXBEMmcwcXk4ZGQyRGpsMy1ZOFlPTjVhY0VhVUJmTkh0Q2xGa2k4elBLN0pUaGdvaHFQS3M4MFBGOWxCNVJiVnZaa0k3M2lB?oc=5",
+            "source": "Unite.AI"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "英国央行按兵不动，欧美紧缩路径分化",
+        "dek": "12月18日，英国央行维持基准利率在4%不变，通胀预期上升背景下暂缓加息；同日欧洲央行年内第三次加息25个基点，美股三大指数集体大涨，纳指涨逾4%，英伟达涨11.75%。",
+        "evolution": [
+          {
+            "text": "12月18日，中国青年网与中华网报道，英国央行维持基准利率在4%不变，决策发生在通胀预期上升的背景下。新浪财经称，下次是否加息取决于能源冲击的第二轮效应。",
+            "kind": "fact",
+            "source_ids": [
+              "s060",
+              "s030",
+              "s122"
+            ],
+            "sources": [
+              {
+                "title": "英国央行维持基准利率在4%",
+                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vOGFtVExVb2Zod2FLQTIwbEljSXJObVZiLXRCejlOMnA0MjJNb0VDMGdlX1o1NmVjVTBBQnlBY1Z4Mk5Dd2M4OUJwNUFfNVpFaFRrOEFrcDhJUjBBc2NnaFR1YnZRdw?oc=5",
+                "source": "中国青年网"
+              },
+              {
+                "title": "英国央行维持利率不变 通胀预期上升背景下决策",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtRTk0LXFxaUF0MUFkbVJxRGhVUW5nU2d5T3J1WVl2ZEh5dGtzb1BXSy1SWGFZUU1aUGRrSXA5M25HUi16SEQ3SXZkaTVWQ0YyQ0h6cW12TDBBQnJZbUtwdTNOZEt5UWpoeXZsUkxtbTM?oc=5",
+                "source": "中华网"
+              },
+              {
+                "title": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应",
+                "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa09EYS1XVEs3dWRMVHRVVjZJQjlKc2VCSlZpTjJnR1RMc3JnbjhBNm9LMUpmeEduR2dYOVcycXdyUTM2cGgtODVEY1M4cDlVaWNiNEpnU2dCVlBma3JCZnlQQjY2QnlscHVZZ3g0SUgxLXF3NFJXOG1PTFJfbnBFWXlLSGJGVjVtdHNtelVBZ0NwRTlZTkc0cTExV0U?oc=5",
+                "source": "新浪财经"
+              }
+            ]
+          },
+          {
+            "text": "同日，中国网与36Kr报道，欧洲央行上调三大关键利率25个基点，为年内第三次加息。上海有色金属网称，欧洲央行官员考虑进一步加息，理由是通胀回落慢于预期。",
+            "kind": "fact",
+            "source_ids": [
+              "s099",
+              "s088",
+              "s045"
+            ],
+            "sources": [
+              {
+                "title": "欧洲央行上调三大关键利率25个基点",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kSHNZTEZ2UXhvSHdnRUZxZEdQdDVUQ1picTBSbjZPTnZGQ3hJdzlnVTgzRl9yZm5MVi1Ea1l5Tmxfd285TktKWVlBUFJkRzRpeHVUSm01Yi15Zmh1Ymk5c3dYbVlqNUJvNzdF?oc=5",
+                "source": "中国网新闻中心"
+              },
+              {
+                "title": "欧洲央行年内第三次加息",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91XzBNU2FJaTFiN1VKSjZYQlR6X3JIYlNjUWJHMnQxYUo1ckUzU2FMdFA4bFJ0VVJWMm93VGhXNkU2TzFNVDBCS2RnaGFsUTh2SEZEMFpCWWJReWo4NHFRWg?oc=5",
+                "source": "36Kr"
+              },
+              {
+                "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56bWgyUTBGalN4d21mMC0tMjJJVlJaUkZfSnZwT09RLXZvcWRzV0NxaUdzakd1bjdXYUh2aTZZYi0zQ21TMUtNRzZkekllLXNfQTducmxuc3hWTXMyaVI2MUtGZGZNN2lyejRDWTh2M1pHdw?oc=5",
+                "source": "上海有色金属网"
+              }
+            ]
+          },
+          {
+            "text": "12月18日，21财经与华盛早报报道，美股三大指数集体大涨，纳指涨逾4%，英伟达涨11.75%。同日，特朗普再次要求美联储降息，并表示对沃什感到失望。",
+            "kind": "fact",
+            "source_ids": [
+              "s040",
+              "s048",
+              "s026"
+            ],
+            "sources": [
+              {
+                "title": "美股三大指数集体大涨，美联储官员称明年或还需加息数次丨美股复盘",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlpyd19Jamlod3JMRmoyX1FZakZudkJjbnpMTWJoRGJCcTJYVVNCeldGakRmUWMwNUtiMG84aHZJcFhIeWJQLXNXcGhfUjZjdW1reGlBQzFEU3NFZ09TS1dVRFdfUzdMeEttU3RyTGV6NUQzX2sxVWl5SDVoZzZILVBnOTRLN2lTSmk0cA?oc=5",
+                "source": "21财经"
+              },
+              {
+                "title": "华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5",
+                "source": "www.hstong.com"
+              },
+              {
+                "title": "施压升级？特朗普再次“开炮”：美联储应降息，对沃什感到失望",
+                "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EdFdrOW9KY2N0cGh4TjIzZ1YzVnFGNXkwUjhkRThDZHlpUUlBQXVBMEtLM0l6OXh5SW4wbDBJY0JKazUxZUFlV1ZFc3dqU05C?oc=5",
+                "source": "凤凰网财经"
+              }
+            ]
+          },
+          {
+            "text": "同日，证券之星称主要央行同步紧缩生变，英欧或已收手、美日料再加息，2027年将迎政策分化。芝加哥联储古尔斯比表示，AI正在推高一种危险的通胀威胁。",
+            "kind": "fact",
+            "source_ids": [
+              "s032",
+              "s036"
+            ],
+            "sources": [
+              {
+                "title": "主要央行“同步紧缩”生变！英欧或已收手、美日料再加息，2027年迎政策分化_滚动新闻_财经",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aMmpmd2lqc2JzelVpVVpodGlXZUh6UDVmMHZkMFFfb2lNZVU1VEJpN1pTLXlnWXFXZjMtYW5sQ3RFM3ZyT3dpXzZTMjJpRU10NWRQSkROOHNYZDg3QXN1dQ?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "Chicago Fed's Goolsbee Says AI Is Pushing a \"Dangerous\" Inflation Threat",
+                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlpkME5DSFNPRGM4WFZmYlY5U0xfclRfeE42a3dDX201RjlYdmhwbDdESmNTYjFCZnFmS1ZrcUViX3BTcHlUdFRSMTRCay0ySmpPZ2JUaDdVeVJ4MmpNVkgwWE9WRUhlNFZpNW5sWklZZVBqaXhUSlFOd2dqQ2NpWDFUcS1ZTGFLU0FQaXlLT2p1QQ?oc=5",
+                "source": "Briefs Finance"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "英国暂停、欧洲继续、美国预期再加，三条路径在同一日分叉。对依靠美元结算或美元融资的独立经营者，这意味着汇率与借贷成本的波动将大于单一央行的政策信号，锁价与账期管理优先于方向判断。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月18日，CNBC报道，日本核心通胀升至一年来最高，总体通胀从2.3%升至2.5%，剔除生鲜与能源的核心核心通胀持稳于2.2%，市场正为日本央行决议做准备。",
+            "kind": "fact",
+            "source_ids": [
+              "s062"
+            ],
+            "sources": [
+              {
+                "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+                "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+                "source": "CNBC"
+              }
+            ]
+          },
+          {
+            "text": "同日，汇通财经指出，央行收紧过程中企业可能通过抬升产品价格修复利润。古尔斯比将AI列为通胀推手，意味着成本端的涨价压力可能被政策制定者视为结构性因素，而非短期波动。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s026",
+          "s030",
+          "s032",
+          "s036",
+          "s040",
+          "s045",
+          "s048",
+          "s060",
+          "s062",
+          "s088",
+          "s099",
+          "s122"
+        ],
+        "sources": [
+          {
+            "title": "施压升级？特朗普再次“开炮”：美联储应降息，对沃什感到失望",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EdFdrOW9KY2N0cGh4TjIzZ1YzVnFGNXkwUjhkRThDZHlpUUlBQXVBMEtLM0l6OXh5SW4wbDBJY0JKazUxZUFlV1ZFc3dqU05C?oc=5",
+            "source": "凤凰网财经"
+          },
+          {
+            "title": "英国央行维持利率不变 通胀预期上升背景下决策",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtRTk0LXFxaUF0MUFkbVJxRGhVUW5nU2d5T3J1WVl2ZEh5dGtzb1BXSy1SWGFZUU1aUGRrSXA5M25HUi16SEQ3SXZkaTVWQ0YyQ0h6cW12TDBBQnJZbUtwdTNOZEt5UWpoeXZsUkxtbTM?oc=5",
+            "source": "中华网"
+          },
+          {
+            "title": "主要央行“同步紧缩”生变！英欧或已收手、美日料再加息，2027年迎政策分化_滚动新闻_财经",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aMmpmd2lqc2JzelVpVVpodGlXZUh6UDVmMHZkMFFfb2lNZVU1VEJpN1pTLXlnWXFXZjMtYW5sQ3RFM3ZyT3dpXzZTMjJpRU10NWRQSkROOHNYZDg3QXN1dQ?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "Chicago Fed's Goolsbee Says AI Is Pushing a \"Dangerous\" Inflation Threat",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlpkME5DSFNPRGM4WFZmYlY5U0xfclRfeE42a3dDX201RjlYdmhwbDdESmNTYjFCZnFmS1ZrcUViX3BTcHlUdFRSMTRCay0ySmpPZ2JUaDdVeVJ4MmpNVkgwWE9WRUhlNFZpNW5sWklZZVBqaXhUSlFOd2dqQ2NpWDFUcS1ZTGFLU0FQaXlLT2p1QQ?oc=5",
+            "source": "Briefs Finance"
+          },
+          {
+            "title": "美股三大指数集体大涨，美联储官员称明年或还需加息数次丨美股复盘",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlpyd19Jamlod3JMRmoyX1FZakZudkJjbnpMTWJoRGJCcTJYVVNCeldGakRmUWMwNUtiMG84aHZJcFhIeWJQLXNXcGhfUjZjdW1reGlBQzFEU3NFZ09TS1dVRFdfUzdMeEttU3RyTGV6NUQzX2sxVWl5SDVoZzZILVBnOTRLN2lTSmk0cA?oc=5",
+            "source": "21财经"
+          },
+          {
+            "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56bWgyUTBGalN4d21mMC0tMjJJVlJaUkZfSnZwT09RLXZvcWRzV0NxaUdzakd1bjdXYUh2aTZZYi0zQ21TMUtNRzZkekllLXNfQTducmxuc3hWTXMyaVI2MUtGZGZNN2lyejRDWTh2M1pHdw?oc=5",
+            "source": "上海有色金属网"
+          },
+          {
+            "title": "华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5",
+            "source": "www.hstong.com"
+          },
+          {
+            "title": "英国央行维持基准利率在4%",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vOGFtVExVb2Zod2FLQTIwbEljSXJObVZiLXRCejlOMnA0MjJNb0VDMGdlX1o1NmVjVTBBQnlBY1Z4Mk5Dd2M4OUJwNUFfNVpFaFRrOEFrcDhJUjBBc2NnaFR1YnZRdw?oc=5",
+            "source": "中国青年网"
+          },
+          {
+            "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+            "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+            "source": "CNBC"
+          },
+          {
+            "title": "欧洲央行年内第三次加息",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91XzBNU2FJaTFiN1VKSjZYQlR6X3JIYlNjUWJHMnQxYUo1ckUzU2FMdFA4bFJ0VVJWMm93VGhXNkU2TzFNVDBCS2RnaGFsUTh2SEZEMFpCWWJReWo4NHFRWg?oc=5",
+            "source": "36Kr"
+          },
+          {
+            "title": "欧洲央行上调三大关键利率25个基点",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kSHNZTEZ2UXhvSHdnRUZxZEdQdDVUQ1picTBSbjZPTnZGQ3hJdzlnVTgzRl9yZm5MVi1Ea1l5Tmxfd285TktKWVlBUFJkRzRpeHVUSm01Yi15Zmh1Ymk5c3dYbVlqNUJvNzdF?oc=5",
+            "source": "中国网新闻中心"
+          },
+          {
+            "title": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa09EYS1XVEs3dWRMVHRVVjZJQjlKc2VCSlZpTjJnR1RMc3JnbjhBNm9LMUpmeEduR2dYOVcycXdyUTM2cGgtODVEY1M4cDlVaWNiNEpnU2dCVlBma3JCZnlQQjY2QnlscHVZZ3g0SUgxLXF3NFJXOG1PTFJfbnBFWXlLSGJGVjVtdHNtelVBZ0NwRTlZTkc0cTExV0U?oc=5",
+            "source": "新浪财经"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 29449,
+      "completion_tokens": 2822
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "全球紧缩路径出现分化：欧洲央行12月18日上调三大关键利率25个基点，为年内第三次加息；英国央行维持基准利率4%不变；日本11月核心通胀升至一年高位，市场等待12月18日日本央行决议。美国方向，芝加哥联储古尔斯比称AI正在推高通胀风险，美股三大指数12月17日集体大涨，纳指涨逾4%，英伟达涨11.75%。国内11月跨境收支同比增长28%，海南自贸港封关一年零关税综合受惠面近八成。",
+      "trends": [
+        {
+          "label": "紧缩分化",
+          "text": "欧洲央行年内第三次加息25个基点，英国央行停在4%，日本核心通胀升至一年高位。政策利率差扩大将改变跨境资金与汇率定价，进口依赖型企业成本先动。"
+        },
+        {
+          "label": "AI通胀链",
+          "text": "芝加哥联储古尔斯比12月18日称AI是危险的通胀推手，与美联储官员此前点名AI热潮一致。算力资本开支与电力需求进入价格体系，加息预期因此难降。"
+        },
+        {
+          "label": "算力变租",
+          "text": "英伟达拟保留服务器所有权并参与GPU租赁收入分成，商业模式由卖硬件转向卖产能。下游云厂商资本开支转为运营支出，现金流压力后移。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "欧洲央行年内第三次加息25个基点",
+          "text": "12月18日，欧洲央行上调三大关键利率25个基点，为年内第三次加息。官员称通胀回落慢于预期，仍在考虑进一步加息，欧元区融资成本继续上行。",
+          "source_ids": [
+            "s088",
+            "s099",
+            "s045"
+          ],
+          "sources": [
+            {
+              "title": "欧洲央行年内第三次加息",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91XzBNU2FJaTFiN1VKSjZYQlR6X3JIYlNjUWJHMnQxYUo1ckUzU2FMdFA4bFJ0VVJWMm93VGhXNkU2TzFNVDBCS2RnaGFsUTh2SEZEMFpCWWJReWo4NHFRWg?oc=5",
+              "source": "36Kr"
+            },
+            {
+              "title": "欧洲央行上调三大关键利率25个基点",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kSHNZTEZ2UXhvSHdnRUZxZEdQdDVUQ1picTBSbjZPTnZGQ3hJdzlnVTgzRl9yZm5MVi1Ea1l5Tmxfd285TktKWVlBUFJkRzRpeHVUSm01Yi15Zmh1Ymk5c3dYbVlqNUJvNzdF?oc=5",
+              "source": "中国网新闻中心"
+            },
+            {
+              "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56bWgyUTBGalN4d21mMC0tMjJJVlJaUkZfSnZwT09RLXZvcWRzV0NxaUdzakd1bjdXYUh2aTZZYi0zQ21TMUtNRzZkekllLXNfQTducmxuc3hWTXMyaVI2MUtGZGZNN2lyejRDWTh2M1pHdw?oc=5",
+              "source": "上海有色金属网"
+            }
+          ]
+        },
+        {
+          "title": "英国央行维持基准利率4%不变",
+          "text": "12月18日，英国央行维持基准利率4%，暂缓加息。该行称下次是否加息取决于能源冲击的第二轮效应，通胀预期仍在上升。",
+          "source_ids": [
+            "s060",
+            "s122",
+            "s030"
+          ],
+          "sources": [
+            {
+              "title": "英国央行维持基准利率在4%",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vOGFtVExVb2Zod2FLQTIwbEljSXJObVZiLXRCejlOMnA0MjJNb0VDMGdlX1o1NmVjVTBBQnlBY1Z4Mk5Dd2M4OUJwNUFfNVpFaFRrOEFrcDhJUjBBc2NnaFR1YnZRdw?oc=5",
+              "source": "中国青年网"
+            },
+            {
+              "title": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa09EYS1XVEs3dWRMVHRVVjZJQjlKc2VCSlZpTjJnR1RMc3JnbjhBNm9LMUpmeEduR2dYOVcycXdyUTM2cGgtODVEY1M4cDlVaWNiNEpnU2dCVlBma3JCZnlQQjY2QnlscHVZZ3g0SUgxLXF3NFJXOG1PTFJfbnBFWXlLSGJGVjVtdHNtelVBZ0NwRTlZTkc0cTExV0U?oc=5",
+              "source": "新浪财经"
+            },
+            {
+              "title": "英国央行维持利率不变 通胀预期上升背景下决策",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtRTk0LXFxaUF0MUFkbVJxRGhVUW5nU2d5T3J1WVl2ZEh5dGtzb1BXSy1SWGFZUU1aUGRrSXA5M25HUi16SEQ3SXZkaTVWQ0YyQ0h6cW12TDBBQnJZbUtwdTNOZEt5UWpoeXZsUkxtbTM?oc=5",
+              "source": "中华网"
+            }
+          ]
+        },
+        {
+          "title": "日本11月核心通胀升至一年高位",
+          "text": "12月18日，日本11月核心通胀升至一年来最高，整体通胀由2.3%升至2.5%，剔除生鲜食品与能源的核心核心指标持平2.2%。市场等待当日日本央行决议。",
+          "source_ids": [
+            "s062",
+            "s074"
+          ],
+          "sources": [
+            {
+              "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+              "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "12月18日日本央行公布利率决议美光美股盘后发布财报_公司新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BeFM5cW1Ham9FT29VVExScnV2Wm1vU0U5M1NGQzhIWHhYT2Y5NFd0Z1lOODlmb05xcFZ0YWZEcjhlbUs5Q1hDbm8wUVp2SE1hSThzREdHZm44M2R2dTlBbg?oc=5",
+              "source": "证券之星"
+            }
+          ]
+        },
+        {
+          "title": "美股三大指数集体大涨 英伟达涨11.75%",
+          "text": "12月17日，美股三大指数集体大涨，纳指涨逾4%，英伟达涨11.75%，费城半导体指数进入新一轮牛市。美联储官员同日称明年或还需加息数次。",
+          "source_ids": [
+            "s040",
+            "s046",
+            "s048",
+            "s081"
+          ],
+          "sources": [
+            {
+              "title": "美股三大指数集体大涨，美联储官员称明年或还需加息数次丨美股复盘",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlpyd19Jamlod3JMRmoyX1FZakZudkJjbnpMTWJoRGJCcTJYVVNCeldGakRmUWMwNUtiMG84aHZJcFhIeWJQLXNXcGhfUjZjdW1reGlBQzFEU3NFZ09TS1dVRFdfUzdMeEttU3RyTGV6NUQzX2sxVWl5SDVoZzZILVBnOTRLN2lTSmk0cA?oc=5",
+              "source": "21财经"
+            },
+            {
+              "title": "T早报｜欧盟因“成瘾性”对TikTok罚款19亿欧元；快手涉“幽灵外卖”被罚超4亿元；美股三大指数集体大涨英伟达涨11.75%",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RNzB3RXdFYmtHRUxDVXZ4Vjdoa3JoakdiM2s2MFJuNk9US1ljYllPVjZTb2pSZTZZa1hoM1pYaEIzSEoxQTZ1RGE1VERBMVhZTFZyNE9pUnBMeHQ1NXdnbnR6ZTk?oc=5",
+              "source": "财新"
+            },
+            {
+              "title": "华盛早报｜美股全线狂飙！纳指飙升逾4%，英伟达领升12%；特朗普再度喊话美联储降息；英伟达拟与云厂商分享GPU租赁收入港美股资讯",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZmluV3MxUU5JVmFRdm5hX1kxWGl6SUtNZFJUTHZKMUI1eWFFMnI4cS1pQ1FFQlAxRmFHVGRNN1JWY2V4dkZPRXlnZk1HMlhFcmlwaDdSYTBBU21ZUVVBX2xn?oc=5",
+              "source": "www.hstong.com"
+            },
+            {
+              "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+              "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI讨论2月底递交IPO文件",
+          "text": "12月18日，OpenAI高管讨论最早于2月下旬提交IPO文件，为春季上市做准备。首款AI硬件发布推迟至最早明年3月，管理层要求补上企业级应用。",
+          "source_ids": [
+            "s025",
+            "s069",
+            "s049",
+            "s096"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEJrZVphREdNWkJjVFY5UEw5XzVDOG8zcG9HWTlQR2FreFZscG1OTjVrWlZWMTJBYlhPVjNLWjUtWi05ckV0UFBNNklpeHlVZm9WUjVCMFp6cXIyXzhTbmFIR19NREZrM1ZzNW1jcHJMMXpvR2tBNF9mdDdMQUlXTjR3?oc=5",
+              "source": "新浪网"
+            },
+            {
+              "title": "OpenAI讨论最早明年2月底递交IPO文件",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWkxiR252blNheGVjVUtsTmE1b0RaS0J1VjJySURKdTRwT0paTnJDenFPMjVBanpwTWo3MGxRTzJoY0RUNUlaRzhib3VtOWVrTHUwNDVWQnRfMHN0R3EyN1dndTA2VFh5T0hLVEVUaWhqUmoxRHNvMUlMS205LXZqbGFR?oc=5",
+              "source": "新浪网"
+            },
+            {
+              "title": "OpenAI首款AI硬件推迟至最早明年3月 管理层要求补上企业级应用",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPVFBWSkxzR3NvWm1meGtPOUhWdTBWc2YyUHU2RUFvcnRyTkNFWGcxRlBJTUhYdUxnSHlvOS1jd0c2WndSMVE3Yg?oc=5",
+              "source": "凤凰网"
+            },
+            {
+              "title": "OpenAI to launch its first hardware product next year, release delayed to March or April",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95bDBud3NjbjlkVzVOcGZCczRwUDlJRmJIZExvYnk0WTk4czVsc1BMdmhma0lhdFNHSDhOQjV3MlBCbWtsUHZXUXE0VGhER1p1ZUQxV21RNHpaRUlXdWxEYkpackJKZw?oc=5",
+              "source": "TechRitual"
+            }
+          ]
+        },
+        {
+          "title": "11月跨境收支同比增长28%",
+          "text": "12月18日，经济日报披露11月我国跨境收支同比增长28%。海南自贸港封关运作一周年，零关税综合受惠面接近八成。",
+          "source_ids": [
+            "s098",
+            "s058"
+          ],
+          "sources": [
+            {
+              "title": "11月我国跨境收支同比增长28%丨财经早餐",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xejNubHBGREhTUkhPalJoTXJfUVpGZEhNRU1HbGNOZUFIeS00cF9kamlDeDN3UHlQQVBadGRLbDN6NGFWeE50SFozRUZsSGdNT1pkZFBuSjN3QlU5VG5XYkhxQQ?oc=5",
+              "source": "http://www.jingjiribao.cn/"
+            },
+            {
+              "title": "评论：海南自贸港封关运作一周年 “零关税” 综合受惠面近八成",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FQlFrVmRVOFJZUDRIQkV0YWE4UlNzdUQzY2hjd3RheHVodDlwQXJvNEZXMy01UlNUOWRVZkNDRjJpNmhieVoxb0dLSTI5bGpHVFE5NmVxQ25CLUhRVTUwREtDNU04bHFyWXB3?oc=5",
+              "source": "早晨报"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "P-1 AI",
+      "one_liner": "单人创始人用10名AI工程师与100万美元种子资金组建飞机公司。",
+      "acquisition": "素材仅披露融资与团队配置：创始人Paul Eremenko以单人身份发起，种子资金100万美元，团队由10名AI工程师构成，未披露获客渠道、投放成本或转化率。可确认的是获客不依赖销售团队扩张，而是以AI工程师替代人力编制压低固定成本。",
+      "delivery": "交付侧以10名AI工程师承担工程工作，创始人不扩编人类团队。素材未给出工具链、交付周期与边际成本数据，无法量化单项目成本。可确认的结构是人力编制被压缩到10人，固定成本上限由融资额约束。",
+      "monetization": "素材未披露定价、客单价或收入量级，仅给出100万美元种子资金与10名AI工程师的配置。变现路径无法核实，本刊不作推算。可确认的是该主体处于早期融资阶段，收入尚未成为公开指标。",
+      "reusable": [
+        "用AI工程师替代人力编制，把固定成本压在融资额之内再谈扩张",
+        "单人创始人先锁定种子资金规模，再按资金上限配置团队人数",
+        "早期不披露收入时，把可核实的团队与资金结构作为对外叙事"
+      ],
+      "source_ids": [
+        "s103"
+      ],
+      "sources": [
+        {
+          "title": "P-1 AI 的 Paul Eremenko 发起挑战:单人创始人借助10名AI工程师与100万美元种子资金打造飞机公司",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jaE5aZDZJT2J6Sm45ZVg0LTBiUWxCOVB6US1wLXRrZVNqX2N6c2JZbmJFRzhoMU9zYkdsM3RmWWN5c3JjSFFLT3hDWHhMVkV6TlU5eW1tS09GSmlYUnRoQTVLU1dwaTNuOVMzejZIdXdYQUNERm1CRGNudnhyZw?oc=5",
+          "source": "Avi-Go"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "what": "OpenAI Plugins 仓库，今日新增1248星，JavaScript实现。",
+        "tech": "JavaScript实现，面向插件扩展的接口层。",
+        "usecase": "为OpenAI产品接入第三方能力。"
+      },
+      {
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "what": "面向工程实践的技能集合，直接取自作者的.agents目录，今日新增1347星。",
+        "tech": "Shell脚本组织，以目录形式分发可复用技能。",
+        "usecase": "给编码代理配置可复用工程技能。"
+      },
+      {
+        "repo": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "面向红队的自主黑客代理，今日新增1419星。",
+        "tech": "Python实现，以代理循环驱动攻击步骤。",
+        "usecase": "红队演练与自动化渗透测试。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月18日，川观新闻报道，一名90后博士的“一人公司”一年成长为18人团队，一年内拿下三轮融资。",
+            "source_ids": [
+              "s100",
+              "s035"
+            ],
+            "sources": [
+              {
+                "title": "90后博士的“一人公司” 一年成长为18人团队丨川报早读",
+                "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JNk1HdmNRdnd4SGtBX0FuTjFvTWVIbDNNaWJZMmFKRDFpWEV1NzFzT3ZwUWxMWWQycE9DTmYtcGwzcThrNVpLaVZCRTZzUQ?oc=5",
+                "source": "川观新闻"
+              },
+              {
+                "title": "“90后”博士的“一人公司”尝试：一年拿下三轮融资丨主理人的年终经济Talk④",
+                "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UeVA5Y0xNQnN6ZXpzUFMyWDNsR3BSdkh4LUR6UUN6ZDZaQzR0ajROMXNfNDQ2MmR1d0FTc2VmeDBKLWpBdUJiUmlhV0NNbXRlNTJVOFN5RU41NTVwLVc5VjVTNUdhTndjYVllMVlHcm5aV3VONFU5ZnJfMFMzNVk?oc=5",
+                "source": "新浪网"
+              }
+            ]
+          },
+          {
+            "text": "12月18日，天津经开区“人工智能+制造”发展报告在京发布，聚焦智能工厂与场景落地。",
+            "source_ids": [
+              "s101"
+            ],
+            "sources": [
+              {
+                "title": "《天津经开区“人工智能+制造”发展报告》在京发布",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFBtalNVcHJFOU91Z0dZOFZQcWt3eDdGYkM5QmRSWlZNRVJWcm5KanVpcVJ0cTRVNm1wU1FwUWc0ZXFJc1EtOVZYRGNDLXJhN0Yxd3BXOWRFdzhhMlRqM0JpYlpCU1FYYnhfcThyaFU0T2I3Z1V6Y3RYUmRNY2JBb3JITURjdW90?oc=5",
+                "source": "Sohu"
+              }
+            ]
+          },
+          {
+            "text": "12月18日，寒武纪回应称产品已在金融、互联网等行业实现规模化商用部署，并布局先进封装。",
+            "source_ids": [
+              "s092",
+              "s090"
+            ],
+            "sources": [
+              {
+                "title": "寒武纪12月17日回应人工智能芯片话题：产品在金融互联网等行业实现规模化商用部署_公司新闻",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGX18zdG5rRlFSeDg5M0Juc2N6Yi1PWjFZaUQ1eWJ6cl9MMGNkQkNPdE5Ja3czOWRUTzhVZ2pvTDltTmhPMW9Ed0tVVkZnVzl6TXN5Uk9hQ1FyZkpMT0wxa1pB?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "寒武纪12月17日回应AI算力话题：智能芯片优化大模型及先进封装布局_公司新闻",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tempJdXI0a0FHaVl2Ti1vTWdsV0F1Y2FaTVBxeE82QXZhcnFiZUpweVBtUS1vdkRuYU9QMW9LQTZfNnBBbG5aWWN1UkN4R3F4ZzhtZVRIbHBvU1VaTVMzOEZR?oc=5",
+                "source": "证券之星"
+              }
+            ]
+          },
+          {
+            "text": "12月18日，谷歌联手英伟达、苹果、英特尔，打通全平台AI算力。",
+            "source_ids": [
+              "s071"
+            ],
+            "sources": [
+              {
+                "title": "谷歌联手英伟达、苹果、英特尔，打通全平台AI算力",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15clRuYm1LOFpMRnEyZjlQZ21XdzJFUU8yV3JDT2lRcWNuUnlRby11X1QtSFZSSXNOUV85cFpHdjJWbTJYMVl1TW5hZ3Y?oc=5",
+                "source": "凤凰网科技"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.023,
+    "date": "2026-12-18",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-18.mp3",
+    "duration": 743.1,
+    "size": 4458816,
+    "chars": 3593
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 12,
+      "tiktok": 10,
+      "x": 9,
+      "econ": 24,
+      "ai": 34,
+      "macro": 19,
+      "tech": 6,
+      "industry": 6
+    },
+    "github": 11,
+    "x_trends": 0,
+    "youtube": 66,
+    "failures": [],
+    "dropped_seen": 15,
+    "usage": {
+      "prompt_tokens": 29449,
+      "completion_tokens": 2822
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.023
+  }
+}

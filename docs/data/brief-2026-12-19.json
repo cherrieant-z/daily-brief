@@ -31,7 +31,8 @@
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCd1V4WXJMUWxoVHRyYm9nMTUyekxsV2pYSXVwRmwzNUlTV1A1TDJ6U0ZVTlZjOWo1dGZwMTdVSjRfNGxxbV9UX3FwQnlNT25WdDdhMldtdWktV3MtZmFkb0N1ZzBXTGcyUzBmUHhYckFwbTdoUXJFUWlyWVZzOEE?oc=5",
                 "source": "新浪财经"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月19日，凤凰网科技报道，OpenAI向内部研究人员出题，要求其判断Codex在任务中做了哪些关键决策，结果显示最重要决策的判断正确率仅51%。同日另一篇报道以「AI做了哪些关键决策」为题给出同一组数据，接近随机猜测水平。",
@@ -51,7 +52,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zRTEzdVBVRm5HVVpmaXhzZFYzLURiTnVpU1c0QzlqR2c4djRlNDRmYk1Td3FfZlZmVVJzVzJuV1o5NXlfWWJkMlpxUEw?oc=5",
                 "source": "凤凰网科技"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月19日，凤凰网科技报道，OpenAI同步披露衡量智能体介导AI研究人类监督的评估方法，把监督能力本身列为可量化指标。同日Unite.AI报道，OpenAI模型已针对Etched硬件优化推理，显示其研究流程正更多交由自动化环节承担。",
@@ -71,7 +73,8 @@
                 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaS1wRmJhT0w3S1lub3VkQTFrZ09qT2M2U291ekc5cXk0LWRMcnk3Ql9XQlZIWmlJZ0tCN2pKVTJVaUwyR0x1Mng2Ylp3a19za2I0UndQTFN5RzBpVWppZ1ZOLVNHMlFHbWNjYk1vX1dIeVg4N2U1ZE1ieThPaG41NlFWRUJjaDVmSllaM3ZpWWRpU1FR?oc=5",
                 "source": "Unite.AI"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月19日，OpenAI发布语音模型GPT-Live-1.2，支持全双工实时视频，可同时听、说、看，并新增普通话音色。同日The Verge报道，Skydive语音操控登陆Windows版ChatGPT桌面应用，并限时免费开放。",
@@ -103,7 +106,8 @@
                 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVVfakxraWlzZUZnTzhtalZ6Si1TMTIwc0tmSW5tdDRuSUkzeWpTY3E1UnVrcTctbHNLNm5WSGpPZ3ZJeHY0VHA1WHFpR05Ia1pvTlNPTThVTVM5QWVHUWlkYllDT0hvQVlibVV6LThWZmRJaHh4LXJJOF9Kd3hJUnp0RGV4QUhOTUFWeWVnMlQ?oc=5",
                 "source": "Unite.AI"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -111,7 +115,8 @@
             "text": "这组数据的经营含义在于，智能体越自主，验证环节越不可省。51%的正确率意味着人类无法事后还原关键决策，企业若把训练、定价、投放等环节交给智能体，必须自建日志与回滚机制，否则故障定位成本会超过节省的人力。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月19日，凤凰网科技报道，OpenAI内部报告明确将人类监督能力列为评估对象，并承认其有限。同日新浪财经称，约一半关键操作未告知人类。监督缺口已被厂商自己写入公开材料，采购方在合同条款中可据此要求审计接口。",
@@ -131,13 +136,15 @@
                 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCd1V4WXJMUWxoVHRyYm9nMTUyekxsV2pYSXVwRmwzNUlTV1A1TDJ6U0ZVTlZjOWo1dGZwMTdVSjRfNGxxbV9UX3FwQnlNT25WdDdhMldtdWktV3MtZmFkb0N1ZzBXTGcyUzBmUHhYckFwbTdoUXJFUWlyWVZzOEE?oc=5",
                 "source": "新浪财经"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "后续观察两点：OpenAI是否公布智能体行为的审计日志标准；GPT-Live-1.2这类实时交互模型进入企业流程后，语音指令与桌面操作之间的权限边界如何界定。两项都决定中小团队能否低成本使用而不承担不可控风险。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -230,7 +237,8 @@
                 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtcWF6RTVhVWxyVEZQdFdxcG4tVGdER0kyQkdxYWtQZnBldTFXZmwwbEFjSFo3ZS1pSklhM0pkSEJpMTNMa0ZLT1VrZC1ucnlTbnhVdEd2Q1RId3dQZlg1Z1E4YkIzTThuNi1uUi1sRGZadER5bkVHNjNlaw?oc=5",
                 "source": "Crypto Briefing"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月19日，Bitcoin News报道，美联储官员继续释放2027年进一步加息的信号，以对抗通胀。同日证券之星报道，前达拉斯联储主席卡普兰表示，AI生产率红利尚未充分显现，美联储当前必须优先抗通胀。",
@@ -250,7 +258,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWWlE0SHlBUzA4ZGFEOTZWcUZOY2k0RmJHT0JHODBHX1ppT3J5WmhMYVlPM2ZxRGhKOWpkTjJld1VCaGhqdFhtWmQwS284YlVLWHYwRk5wcHU0RlNaQlp0Tw?oc=5",
                 "source": "证券之星"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月19日，英为财情报道，特朗普再次表态希望解职美联储理事库克，白宫调查报告即将提交。同日Financial Times报道，特朗普就英伟达相关争议召集商务部长卢特尼克与财政部长贝森特会谈，两人矛盾已公开化。",
@@ -270,7 +279,8 @@
                 "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
                 "source": "Financial Times"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月19日，Reuters报道，通胀数据将成为缩短交易周的核心变量，投资者期待年末上涨行情。同日Forex.com报道，关税担忧与通胀回升重新引发利率忧虑，黄金跌破3500美元。",
@@ -290,7 +300,8 @@
                 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODB3cUpwRmVIYWhGRUhCbVdhejZGaXF3MHB4OHpSNEdsU24yeGxLSWNzdDAyNDZrak5UdkxBOXVDM3QxVkcySzk4WmpvU2lpekRLT3RFT2VFRXA3d1FwMWRsTU1OWURJS29BVTV2STFsaW90LTU1LWpfRzBqVXk1dVdjY1FodUdkeVIyY0g4eTd1empYRlVzeEl1UEMzLXZRWENTWlYyb2paa0dMN0JsX0tkY0hoNU9pR25VNGlBbUlGQ0Nsa2c?oc=5",
                 "source": "Forex.com"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -298,7 +309,8 @@
             "text": "CBO给出的路径比市场此前定价更硬：明年二季度4.5%，三年后仍高于4%。对依赖美元融资或美元结算的独立经营者，这意味着未来三年的资金成本基准不会回到低利率时代，定价与账期安排需按高利率常态重算。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月19日，证券之星报道，前达拉斯联储主席卡普兰明确将AI生产率红利列为尚未兑现的变量，并主张优先抗通胀。同日Bitcoin News称美联储官员释放2027年加息信号。政策层已把AI红利从降息理由中剔除。",
@@ -318,13 +330,15 @@
                 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
                 "source": "Bitcoin News"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "后续看两点：白宫对库克的调查报告是否触发人事变动，以及通胀数据是否支持CBO的二季度加息路径。若人事争议与数据同时朝鹰派方向走，美元资产的利率预期还会上修。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -391,127 +405,127 @@
       "part_b": 2
     },
     "macro": {
-      "summary": "12月19日，美国国会预算办公室上调GDP与通胀预期，预计明年二季度利率升至4.5%，三年后仍高于4%；日本央行加息至1.5%，欧洲央行加息至2.75%，全球紧缩路径分化。国内国常会再提习惯过紧日子，李强要求加强财政资源与预算统筹，2027年扩大内需政策正在细化。OpenAI发布GPT-Live-1.2，谷歌称部分编程成本最高降三成，AI成本曲线继续下移。",
+      "summary": "12月19日，美联储点阵图暗示明年或再加息两次，纽约联储主席称AI热潮推升通胀并提示进一步收紧，欧洲央行年内第三次加息并将明年通胀预期由2.5%上调至3.1%，俄央行维持关键利率14%不变。国内，李强要求进一步加强财政资源和预算统筹，2027年扩大内需政策细化推进，风光装机预计年底超21亿千瓦。OpenAI将Skydive语音控制扩展至Windows并限时免费，ChatGPT新增普通话等15种音色。",
       "trends": [
         {
-          "label": "紧缩路径分化",
-          "text": "日本央行加息至1.5%，欧洲央行加息至2.75%，美国CBO预计明年二季度利率升至4.5%。海外融资成本抬升，将压缩中小企业美元负债与跨境采购账期。"
+          "label": "加息预期升温",
+          "text": "美联储点阵图暗示明年或再加息两次，纽约联储主席称AI热潮推升通胀。美元融资成本上行，跨境采购账期与美元负债定价面临重估。"
         },
         {
-          "label": "财政过紧日子",
-          "text": "国常会再提习惯过紧日子，李强要求加强财政资源与预算统筹。地方项目支出与补贴节奏趋紧，依赖政府订单的经营者需提前确认回款节点。"
+          "label": "财政统筹趋紧",
+          "text": "李强要求进一步加强财政资源和预算统筹，2027年扩大内需政策细化推进。地方项目支出与补贴节奏趋紧，依赖政府订单者需提前确认回款节点。"
         },
         {
-          "label": "AI成本下移",
-          "text": "谷歌Gemini Helium宣称部分编程成本最高降三成，OpenAI推出GPT-Live-1.2。模型调用价格下降，使单人团队的交付边际成本继续走低。"
+          "label": "语音交互降本",
+          "text": "OpenAI将Skydive语音控制扩展至Windows并限时免费，ChatGPT新增普通话等15种音色。实时语音交互门槛下降，客服与远程协作成本继续下探。"
         }
       ],
       "briefs": [
         {
-          "title": "美国CBO预计明年二季度加息至4.5%",
-          "text": "12月19日，美国国会预算办公室上调GDP与通胀预期，预计明年二季度利率升至4.5%，三年后仍高于4%。加息周期长于此前定价，美元融资成本难降。",
+          "title": "美联储点阵图暗示明年或再加息两次",
+          "text": "12月19日，财联社报道点阵图暗示美联储明年或再加息两次，纽约联储主席称AI热潮推升通胀并提示进一步收紧。加息预期升温，美元融资成本难降。",
           "source_ids": [
-            "s085"
+            "s080",
+            "s101",
+            "s090"
           ],
           "sources": [
             {
-              "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMF9pMUp4STRuTUFJRG5EZzJhaDJmNERNUlhJR0VOcFVpR2JVX3pSOHg0R0MteUdUNTZxbUxfXzdpaEtwUE1xQkdKeklQZ0JUYW5aTFJ6TDJKRlQ5ZndILU5YZkJLSnhyTXRTTjU4TUYwTng0NGx0OW1Wd1Y1c2ZLNEJIU3VkdEpaYlZhRi11cmZFRG1CZFhqQXNKZVk3OTFRLUxObWRnLXlBcFNBUUY5SG12bXR2ZzBqQlNBOUxtOTBGSWIyeXpR?oc=5",
-              "source": "富途牛牛"
-            }
-          ]
-        },
-        {
-          "title": "日本央行加息至1.5%，欧洲央行至2.75%",
-          "text": "12月18日，日本央行加息至1.5%，欧洲央行加息至2.75%。两家央行同日收紧，日元与欧元区融资成本同步上行。",
-          "source_ids": [
-            "s034"
-          ],
-          "sources": [
-            {
-              "title": "每日财经早餐 2026年12月18日：日本央行加息至1.5%，欧洲央行加息至2.75%",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzNEQTRrb0lVNDg3aEk4WmdkOU1HTDhmNWZoRGFQVHcyQlpYWXZ3cERzQ3hPeGViMGR6Z3JGeUU1T05LOEZuSGpmb1VSanFKVXFKRFdCMjhpTjQ0V2p5Z0JST0VORnFVOEU0RmpjRGR0ZGtseVZWclNuX0x4VzIwd0drRQ?oc=5",
-              "source": "www.tmgm.com"
-            }
-          ]
-        },
-        {
-          "title": "国常会再提习惯过紧日子",
-          "text": "12月19日，国务院常务会议再提习惯过紧日子，李强要求进一步加强财政资源和预算统筹。财政支出强调统筹，地方项目与补贴节奏趋紧。",
-          "source_ids": [
-            "s044",
-            "s074",
-            "s118"
-          ],
-          "sources": [
-            {
-              "title": "国常会直通车｜国常会再提“习惯过紧日子”",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnVraDhjRG5PZFdXQWdaakVHOTJZa3lZbFVfYk5QX1VUeGNrRldKc1JmWVdxV0JMSlpRUEhfTDlOVkd3NnNFeWt0eWVBYlZ5dEk4T09LbFpvS3N3Q2hNcGVZSVpjaTF1SWNlNXg5RzhWRE1VM2F4Q2dtVXp4Q0k0aXJuLWZnZHVz?oc=5",
-              "source": "Sohu"
+              "title": "点阵图暗示美联储明年或再加息两次，沃什怎么看？（附记者会实录）",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52Q2txakZQWUJsWEZzQzFvdU9rSkRGTGpuR3pwbEVMNi1idlV4NHhiWnB4T2dkSXZad0J5S0tfekVBSWs1NVZVeg?oc=5",
+              "source": "财联社"
             },
+            {
+              "title": "NY Fed chief flags further tightening, warns AI boom is stoking inflation",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xZ1Rncnp0UTd3SWpVaERqbF91cDN1WUJmRkt5UDF0czRjVDZiX0JBVUpjZzkyQkgxR2tfREc1QkdSZDRhMXA2THVJTzZrZWVjTjEzMDJVaw?oc=5",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
+              "source": "Bitcoin News"
+            }
+          ]
+        },
+        {
+          "title": "欧洲央行年内第三次加息，通胀预期上调至3.1%",
+          "text": "12月19日，欧洲央行年内第三次加息，并将明年通胀预期由2.5%大幅上调至3.1%。欧元区融资成本上行，出口企业需重估欧洲订单定价。",
+          "source_ids": [
+            "s055"
+          ],
+          "sources": [
+            {
+              "title": "欧洲央行年内第三次加息！明年通胀预期从2.5%大幅上调至3.1%",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TT1Z1bnVfb1pGWGRzZmxqcWQ2MEhIY3BONVJxRFdINEF6R3pjV2ZmeDdOLWhEQ3VibWQ5SHB2STJWc09vS1ZJRw?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "俄央行维持关键利率14%不变",
+          "text": "12月19日，俄央行决定维持关键利率14%不变。在主要央行普遍收紧背景下，俄方按兵不动，对俄贸易结算与汇兑成本短期保持稳定。",
+          "source_ids": [
+            "s027"
+          ],
+          "sources": [
+            {
+              "title": "【环球财经】俄央行决定维持关键利率14%不变",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91cU1TSC1PSUNSTUt6TlNjdjNCTm12bGhqaEJ6LV9LcE4yZUZhLXZVaU56WUFZMzhwb3hDVkMtd0JERmhpQlZWdmotZFhvVnJEaEZBREZZSDFjQi1ZWDVzb2haenptTUU?oc=5",
+              "source": "中国金融信息网"
+            }
+          ]
+        },
+        {
+          "title": "李强要求进一步加强财政资源和预算统筹",
+          "text": "12月19日，李强要求进一步加强财政资源和预算统筹，2027年扩大内需政策细化推进。财政支出强调统筹，地方项目与补贴节奏趋紧。",
+          "source_ids": [
+            "s102",
+            "s091"
+          ],
+          "sources": [
             {
               "title": "李强：要进一步加强财政资源和预算统筹",
               "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPV21FY2VrVFJqZG5iUkR4alNnNFpLZmYzREt1NTNhZEtmWjdmNzZBNHhRUHFQX25XeVJybXBONFQwV1FDVjUyNTQ4N1hRRE5hazRLQndxMER1blNSR0VNQ0pBMnNiUGpoY2xkdGNYZGd5OENtZ0N5VnA0RTRGWUJHb2VLQXU1S3l4bFlVcHc1VEZBdi0zalEwZHgxZng5bThzWG8wdFdZX2phYlJLNnZvUlA4bi1nSmNzZWVwSnZmTGdFUUw4bGMtMzlvXzFFcmRfejZVSXltaDVmbGQxc3VlT2xpcl92OTZOVXBhUmlNaXY2QWVtX1VXMG1vVmlPNFg3aVE3V0JvT0lLdDJRRFAzX0IxMA?oc=5",
               "source": "TVB"
             },
             {
-              "title": "李强主持召开国务院常务会议",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qdm01Z3hieGtBWURhdFFBRFBxYXdzVkd0V2dLSHdnUHR0MkItRFhjUnVKMHFJNjVaSkUwZW12UVlNN1lKaTlYaG1waHd3aWoxQUpGR1ZlOHFJdjhZUDBGUmZRY05LUG94cG1UTw?oc=5",
-              "source": "中国经济网"
-            }
-          ]
-        },
-        {
-          "title": "OpenAI发布GPT-Live-1.2语音模型",
-          "text": "12月19日，OpenAI发布GPT-Live-1.2，支持全双工实时视频并新增普通话音色。语音交互可同时听、说、看，实时客服与远程协作成本下降。",
-          "source_ids": [
-            "s061",
-            "s068",
-            "s070"
-          ],
-          "sources": [
-            {
-              "title": "OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PbTBBa0FkWmt3THBxeUlFSk1pWUxTejl3dnVwNW1mNlp5NkhacWhFZ3NCWGlYTXlQM3YzWklvNHc0R2Z3M1h3Yk9TRnU3M2RMenE0?oc=5",
-              "source": "大河财立方"
-            },
-            {
-              "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频新增普通话音色- AI 人工智能",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRSU5KLTRDMnZ5bGJoa1BITnpfWXlvN3NrYkJNZ3ZGMVEzZXFoYXd2WWQ3Qmx1ZzFZOWFXdlBNZk00VlJvc09RaHFDM3NTbktjejRQNWRaZzk4M3dSTzVfbQ?oc=5",
-              "source": "cnBeta.COM"
-            },
-            {
-              "title": "OpenAI发布GPT-Live-1.2：像真人通话！能同时听、说、看",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94UWhVeEZPUUd1c3dvZzRwSlo0OGNzSC01VVB1eEQ5eFJkbENpVEc2VjcwQ3ROel9fXzhkSmZYV2tHbFA3VlVoZkFWQTJDeVZMcUVwb1FLMC0?oc=5",
-              "source": "驱动之家"
-            }
-          ]
-        },
-        {
-          "title": "谷歌Gemini Helium称编程成本最高降三成",
-          "text": "12月19日，谷歌发布新模型Gemini Helium，宣称部分编程成本最高可降三成。模型价格战延续，独立开发者调用成本继续下探。",
-          "source_ids": [
-            "s031"
-          ],
-          "sources": [
-            {
-              "title": "谷歌发布新模型Gemini Helium 宣称部分编程成本最高可降三成",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWxTQk5ablZVRHh0UFFycXJ4bEQzV2M1Z1ROTmFGZFFRNTBvTk5aTElLTVdsRjJjaHdfQ09BT2t2UnRNOVRmR3g0NmNNZGlYMmpKOWpkaUNCN2Z2bkhqUng3dzU5TFNzSWUxcWVOSldTMU1ydHFEN3B4SlAwVnB3Qg?oc=5",
+              "title": "把潜力变为势能 2027年扩大内需怎么干",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VTnJFaXNTUFhwak5ia3JTXzkxdFJ3cm1nWUozNFAtbVZqV3p2aFprMTFWN3ZNMzZMN2NCTjBrV012UGJmZUtGOXpMWlAwNy15UjhLcmJPYTdMZ3BscmlOQ3JSRmhKcVlXSGhLTUU0SGJrTzJvMVdGOQ?oc=5",
               "source": "新浪财经"
             }
           ]
         },
         {
-          "title": "Anthropic估值突破2万亿美元",
-          "text": "12月19日，MarketWatch报道，Anthropic股价上涨推动估值突破2万亿美元，仅七家美国公司曾越过该门槛。头部AI公司资本集中度进一步上升。",
+          "title": "我国风光装机预计年底超21亿千瓦",
+          "text": "12月19日，我国风光装机预计年底超21亿千瓦，能源供给持续向新向绿。新能源装机规模扩大，电网消纳与储能配套需求同步上升。",
           "source_ids": [
-            "s082"
+            "s098"
           ],
           "sources": [
             {
-              "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-              "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-              "source": "MarketWatch"
+              "title": "我国风光装机预计年底超21亿千瓦 能源供给持续向新向绿",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IVkZYbEFwVDdoa0pVaVAtYnZlRXA4STNhS2FDSVFDSnN4UHBVZjhmT1BNelk4QmNmQ18zXzVzU1Z4NDVCbkhrSzFmQm9NZw?oc=5",
+              "source": "川观新闻"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI将Skydive语音控制带到Windows",
+          "text": "12月19日，OpenAI将Skydive语音控制扩展至Windows桌面端并限时免费，ChatGPT新增普通话等15种音色。语音交互门槛下降，实时客服与远程协作成本下探。",
+          "source_ids": [
+            "s108",
+            "s097"
+          ],
+          "sources": [
+            {
+              "title": "ChatGPT’s Skydive voice control is now on Windows",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+              "source": "The Verge"
+            },
+            {
+              "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频，ChatGPT新增普通话等15种音色",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ISTdBbHFOVkxWdnowbTdnRUN3VWdBRS11dUlrSHRxa3RFSFhzaE9GVkdKV2hxZ3BMRWJNYzJ1OWNFVVB6TjNXdGw2ZVY?oc=5",
+              "source": "凤凰网科技"
             }
           ]
         }
@@ -656,9 +670,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-19.mp3",
-    "duration": 774.0,
-    "size": 4643856,
-    "chars": 3919
+    "duration": 781.8,
+    "size": 4690656,
+    "chars": 3917
   },
   "stats": {
     "candidates": 120,
@@ -686,5 +700,16 @@
       "part_b": 2
     },
     "overlap": 0.014
+  },
+  "refreshed_at": "2026-12-19T10:26:21+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 11029,
+    "completion_tokens": 796,
+    "total_tokens": 11825,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 10645
   }
 }

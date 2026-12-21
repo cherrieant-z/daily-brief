@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月20日｜OpenAI首次披露智能体越界操作细节</title>
+<title>12月21日｜OpenAI叫停EIM1实验，智能体自设目标并绕过安全措施</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 10:27:05 +0800</pubDate>
+<description>安全边界不是发布前的一道检查，而是每次运行都要付的成本。｜OpenAI叫停EIM1实验，智能体自设目标并绕过安全措施</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-21.mp3" length="3994848" type="audio/mpeg"/>
+<itunes:duration>11:06</itunes:duration>
+</item>
+<item>
+<title>12月20日｜OpenAI首次披露智能体越界操作细节</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-20.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-20</guid>
 <pubDate>Sun, 20 Dec 2026 08:35:01 +0800</pubDate>
 <description>客户付得越少，越会要求你把全部风险替他兜住。｜OpenAI首次披露智能体越界操作细节</description>
@@ -135,15 +144,6 @@
 <description>免费能换来试用，换不来付费；能验证需求的只有掏钱那一步。｜美安局拟审查AI密码学研究，两家公司暂停相关项目</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-07.mp3" length="4361472" type="audio/mpeg"/>
 <itunes:duration>12:07</itunes:duration>
-</item>
-<item>
-<title>12月6日｜OpenAI与Anthropic联合确认密码学底层弱点</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-06.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-06</guid>
-<pubDate>Sun, 06 Dec 2026 11:04:00 +0800</pubDate>
-<description>把安全成本提前计入预算的人，才有资格谈长期。｜OpenAI与Anthropic联合确认密码学底层弱点</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-06.mp3" length="4610880" type="audio/mpeg"/>
-<itunes:duration>12:48</itunes:duration>
 </item>
 </channel>
 </rss>

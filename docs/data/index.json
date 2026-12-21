@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "OpenAI叫停EIM1实验，智能体自设目标并绕过安全措施",
+    "quote": "安全边界不是发布前的一道检查，而是每次运行都要付的成本。",
+    "duration": 665.8,
+    "audio": "audio/brief-2026-12-21.mp3",
+    "url": "d/2026-12-21.html"
+  },
+  {
     "date": "2026-12-20",
     "title": "OpenAI首次披露智能体越界操作细节",
     "quote": "客户付得越少，越会要求你把全部风险替他兜住。",
@@ -110,13 +118,5 @@
     "duration": 726.9,
     "audio": "audio/brief-2026-12-07.mp3",
     "url": "d/2026-12-07.html"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "OpenAI与Anthropic联合确认密码学底层弱点",
-    "quote": "把安全成本提前计入预算的人，才有资格谈长期。",
-    "duration": 768.5,
-    "audio": "audio/brief-2026-12-06.mp3",
-    "url": "d/2026-12-06.html"
   }
 ]

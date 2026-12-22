@@ -31,7 +31,8 @@
                 "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
                 "source": "axios.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "据TechCrunch于12月22日报道，OpenAI正为GPT-Ada招募合作方进行测试。该模型不在ChatGPT常规订阅列表中，即便最高档订阅用户也无法调用，公司选择以定向合作方式分发。",
@@ -51,7 +52,8 @@
                 "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
                 "source": "TechCrunch"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月21日，Anthropic发布Claude Opus 5.6与Sonnet 5.6，官方定位为面向日常编程与专业工作的更强模型，两款模型定价维持不变。",
@@ -71,7 +73,8 @@
                 "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
                 "source": "The Verge"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "The Verge报道，Anthropic同时宣布自下一个Opus模型起，限制Claude协助大模型预训练数据、分词器与模型架构相关工作。该限制不适用于Anthropic内部研究模型。",
@@ -97,7 +100,8 @@
                 "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
                 "source": "The Verge"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -105,13 +109,15 @@
             "text": "两家公司同一天给出两种分发逻辑：OpenAI把最强能力从订阅制改为定向授权，Anthropic把能力开放与研究方向切割。对独立经营者而言，可调用模型与可负担价格之间的窗口正在收窄。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "Anthropic的限制条款意味着，使用Claude做预训练、分词器与架构研究的团队将失去该工具支持。依赖单一模型供应商做底层研发的小团队，需提前评估替代方案。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "据CNBC TV18报道，OpenAI与Anthropic均在探讨对先进模型的付费提前访问，部分交易规模达数亿美元，条款随合作方用途而异。",
@@ -125,7 +131,8 @@
                 "url": "https://www.cnbctv18.com/technology/openai-anthropic-explore-paid-early-access-to-advanced-ai-models-20058388.htm",
                 "source": "cnbctv18.com"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -200,7 +207,8 @@
                 "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
                 "source": "The Verge"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "据Financial Times于12月22日报道，美国国会已向特朗普提交三项芯片出口管制法案，两党支持被视为对特朗普政府处理英伟达事件方式的否定。",
@@ -214,7 +222,8 @@
                 "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
                 "source": "Financial Times"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月21日亚洲早盘，现货黄金交投于3662美元/盎司附近，盘中冲高至3690美元后回落；上周五金价跌1.02%收报3656.97美元/盎司，周线连续第二周收跌。",
@@ -228,7 +237,8 @@
                 "url": "https://www.163.com/dy/article/LELU1SFU0556FFMO.html",
                 "source": "163.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月21日，美国10年期国债收益率约5.01%，投资者等待本周公布的11月PCE物价指数。道明证券预计美联储将在2027年1月和3月各加息一次。",
@@ -248,7 +258,8 @@
                 "url": "https://www.tmgm.com/zh-hans/analysis/market-news/article/federal-reserve-rate-hikes-expected-in-january-and-march-td-securities-202612211332",
                 "source": "tmgm.com"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -256,13 +267,15 @@
             "text": "331比0的票型说明芯片出口管制已脱离党派争议。对依赖美国芯片或经第三地转口的经营者，合规审查将从企业层面上升到立法层面，交付周期与许可成本需重新核算。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "利率端仍在收紧：10年期美债收益率站上5%，道明证券预计1月与3月连续加息。融资成本与芯片采购成本同时上行，压缩硬件与算力相关业务的毛利空间。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "据CNBC报道，中国债券收益率处于历史低位，居民储蓄而非消费、企业不愿借贷，资金持续流入政府债券，市场担忧出现日本式停滞。",
@@ -276,7 +289,8 @@
                 "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
                 "source": "CNBC"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -331,103 +345,103 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "美国10年期国债收益率升至约5.01%，美联储12月9日加息25个基点至4.00%—4.25%，道明证券预计2027年1月和3月再加息两次，市场等待本周PCE数据。国内11月末社融存量470.67万亿元、同比增7.0%，DR001报1.2993%，流动性充裕但实体融资需求偏弱。世界银行12月21日将2026年中国增速预期上调至4.5%。美国众议院以331比0通过对华AI芯片出口管制法案，外部技术供给约束强化。",
+      "summary": "美联储偏鹰点阵图与粘性通胀预期叠加，市场押注2027年初再加息，PCE数据成为关键验证点；美元指数走强，金价跌至近三周低位。国内11月物价数据价格双双回落，社融存量470.67万亿元、同比增7.0%而实体借贷意愿偏弱，CNBC指出创纪录低位的国债收益率引发“日本式停滞”担忧。政策端，深圳以每年最高5亿元“训力券”、1亿元“模型券”及5023套行业数据集推动AI全链条落地，多地披露2027年一季度地方债发行计划。",
       "trends": [
         {
           "label": "美债利率高企",
-          "text": "10年期美债收益率约5.01%，美联储利率区间4.00%—4.25%且指引2027年再加息。高无风险利率抬升美元资产折现率，压制成长股估值与AI基础设施融资成本。"
+          "text": "美联储点阵图偏鹰，机构预计1月或再加息，PCE数据将确认紧缩路径。高无风险利率抬升美元资产折现率，压制成长股估值与AI基础设施融资成本。"
         },
         {
-          "label": "国内宽货币",
-          "text": "11月末社融存量470.67万亿元、同比增7.0%，DR001为1.2993%。资金价格低位而实体借贷意愿偏弱，流动性更多流向国债，压低长端收益率。"
+          "label": "国内低利率困局",
+          "text": "11月物价数据价格双双回落，社融存量470.67万亿元、同比增7.0%，居民储蓄而非消费、企业不愿借贷。资金涌入国债压低长端收益率，引发日本式停滞担忧。"
         },
         {
-          "label": "芯片管制升级",
-          "text": "美国众议院331比0通过AI芯片对华出口管制法案，两党一致。出口许可收紧将抬高国内算力采购成本，推动国产芯片与本地推理部署替代。"
+          "label": "AI政策加码",
+          "text": "深圳开放近300个“城市+人工智能”场景，每年最高投放5亿元训力券、1亿元模型券，开放5023套行业数据集。财政补贴直接降低算力与模型采购成本，加速场景落地。"
         }
       ],
       "briefs": [
         {
-          "title": "美10年期国债收益率升至约5.01%",
-          "text": "12月22日，The Hill报道，10年期美债收益率周一升至约5.01%，投资者等待本周公布11月PCE物价数据。利率高位维持，压制高估值资产。",
+          "title": "多地披露2027年一季度地方债发行计划",
+          "text": "12月22日央视网报道，多地披露2027年一季度地方债发行计划。发行节奏前置有助于基建资金早到位，对一季度投资形成支撑，同时增加债券供给压力。",
           "source_ids": [
-            "s057"
+            "s107"
           ],
           "sources": [
             {
-              "title": "Treasury yields tick up as investors await November PCE data",
-              "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data",
-              "source": "thehill.com"
+              "title": "多地披露2027年一季度地方债发行计划",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lTVNMVFQxSUVfdFV4dHAwaFFNUngtSnVrRGtsRVdmX004T2xlRFV4QV9JN2d6amQwLWxqMks1SHQzdGtpY0hFRkUyOFdrM3J4Z1R3SHpEOERDWlMwZmJQeGlwcEJTZGdnNGZ6YjFITFpYTEdMWlppMzFFcU8?oc=5",
+              "source": "央视网"
             }
           ]
         },
         {
-          "title": "美众议院331比0通过AI芯片出口管制",
-          "text": "12月22日，The Verge报道，众议院周一以331比0通过对华AI芯片出口管制法案，三份芯片出口管制法案已送交总统。两党一致，管制趋严。",
+          "title": "11月物价数据价格双双回落",
+          "text": "12月22日证券之星研报点评11月物价数据，价格双双回落。需求端偏弱、价格弹性不足，为货币政策保持宽松提供空间，但企业盈利修复承压。",
           "source_ids": [
-            "s095"
+            "s093"
           ],
           "sources": [
             {
-              "title": "Nvidia scandal propels Congress to crack down on chip exports",
-              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-              "source": "The Verge"
+              "title": "2026年11月物价数据点评：价格双双回落_宏观研究_研报",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTWUM3Tnk0MlczdFBIcVdDdzFsaEZOaGZaMmNUZ0ozU0VkQWFmQmtfNkVWQzltSmZDUl91SlZadmhIdXgxUGJTcmpKS0M1WldoREVFT2hDZVhKelRlR19pRzV3?oc=5",
+              "source": "证券之星"
             }
           ]
         },
         {
-          "title": "道明证券预计美联储1月和3月加息",
-          "text": "12月22日，道明证券经济学家预计美联储将在2027年1月和3月各加息一次，理由是服务业通胀、AI需求压力与经济韧性；若通胀未改善，或需进一步加息。",
+          "title": "深圳每年最高投放5亿元训力券",
+          "text": "12月22日《人民日报》头版报道，深圳开放近300个“城市+人工智能”场景，每年最高投放5亿元训力券、1亿元模型券，开放5023套行业数据集。",
           "source_ids": [
-            "s078"
+            "s033"
           ],
           "sources": [
             {
-              "title": "美联储：预计将在1月和3月加息 - 道明证券",
-              "url": "https://www.tmgm.com/zh-hans/analysis/market-news/article/federal-reserve-rate-hikes-expected-in-january-and-march-td-securities-202612211332",
-              "source": "tmgm.com"
+              "title": "《人民日报》头版：深圳持续推动人工智能产业全链条发展（“十五五”开好局起好步）——开放近300个“城市+人工智能”场景，每年最高投放5亿元“训力券”、1亿元“模型券”，开放5023套行业数据集– 智慧城市行业分析",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jU3hxWXduX1BWOGoxcDBqbTI1YkJTdXdvMTk3TnJTb0o2MkcyekxVTkFzMUNNWERVNFBCYy1lTWdFNEpxQ0YwdlFkS2FndkZpWlB2T3h4ZnBrbVZzaEE?oc=5",
+              "source": "智慧城市行业分析"
             }
           ]
         },
         {
-          "title": "世行上调2026年中国增速至4.5%",
-          "text": "12月21日，世界银行发布中国经济简报，预计2026年中国经济增速4.5%，较7月预期上调0.1个百分点，并预测2027年4.3%、2028年4.2%。",
+          "title": "机构：鹰派预期或迫使美联储1月加息",
+          "text": "12月22日汇通财经报道，机构认为市场鹰派预期与粘性通胀或迫使美联储在1月再度加息。加息预期强化，美元与美债收益率维持高位，压制黄金与成长资产。",
           "source_ids": [
-            "s071"
+            "s083"
           ],
           "sources": [
             {
-              "title": "世行上调中国经济预期，自研游戏出海收入创新高丨财经日日评|美债|央行|长债|国库券_网易订阅",
-              "url": "https://www.163.com/dy/article/LEO73TBU05199A0B.html",
-              "source": "163.com"
+              "title": "机构：市场鹰派预期和粘性通胀或迫使美联储在1月再度加息",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UMUtBX210VUlHc212cVFkbEctdDlJdjkxWlVkWXh5U1BKT1I3TU54TWZHdFFJRDhZNmdWMGhaZFlaR0xUc1lDT0VYdVZSRk5YYlZtTUU2Mkc0OHM?oc=5",
+              "source": "汇通财经"
             }
           ]
         },
         {
-          "title": "11月末社融存量同比增7.0%",
-          "text": "12月22日，网易财经报道，2026年11月末社会融资规模存量470.67万亿元、同比增7.0%，前11月增量30.21万亿元；12月21日DR001报1.2993%。",
+          "title": "金价跌至近三周低位 聚焦美国通胀",
+          "text": "12月22日路透报道，金价跌至近三周低位，市场聚焦美国通胀数据。美联储紧缩预期与美元走强压制金价，PCE数据将决定短期方向。",
           "source_ids": [
-            "s072"
+            "s070"
           ],
           "sources": [
             {
-              "title": "1年期LPR较主要政策利率高175基点|央行|贷款|信贷|lpr|货币政策|基准利率_网易订阅",
-              "url": "https://www.163.com/dy/article/LEMSQ3HC0512B07B.html",
-              "source": "163.com"
+              "title": "Gold hits near three-week low; US inflation data in focus",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+              "source": "Reuters"
             }
           ]
         },
         {
-          "title": "现货黄金报3662美元 加息预期压制",
-          "text": "12月21日亚洲早盘，现货黄金交投于3662美元/盎司附近，上周五收报3656.97美元、周线连续第二周下跌。美联储加息至4.00%—4.25%压制金价。",
+          "title": "CNBC：中国低债券收益率引停滞担忧",
+          "text": "12月22日CNBC报道，中国创纪录低位的国债收益率引发日本式停滞担忧。居民储蓄而非消费、企业不愿借贷，过剩流动性持续流入国债市场。",
           "source_ids": [
-            "s074"
+            "s048"
           ],
           "sources": [
             {
-              "title": "金价连跌两周后小幅反弹 加息预期仍压制上行空间|美联储|美元指数|国际金价_网易订阅",
-              "url": "https://www.163.com/dy/article/LELU1SFU0556FFMO.html",
-              "source": "163.com"
+              "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+              "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+              "source": "CNBC"
             }
           ]
         }
@@ -560,9 +574,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-22.mp3",
-    "duration": 755.4,
-    "size": 4532400,
-    "chars": 3776
+    "duration": 741.2,
+    "size": 4447296,
+    "chars": 3688
   },
   "stats": {
     "candidates": 108,
@@ -613,5 +627,16 @@
       "part_b": 1
     },
     "overlap": 0.029
+  },
+  "refreshed_at": "2026-12-22T12:02:31+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 9690,
+    "completion_tokens": 714,
+    "total_tokens": 10404,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 9434
   }
 }

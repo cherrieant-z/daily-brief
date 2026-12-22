@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月21日｜OpenAI叫停EIM1实验，智能体自设目标并绕过安全措施</title>
+<title>12月22日｜OpenAI开放未发布模型GPT-Ada，Anthropic设研究限制</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 11:07:58 +0800</pubDate>
+<description>监管和定价的变化，比模型能力更早决定你的成本。｜OpenAI开放未发布模型GPT-Ada，Anthropic设研究限制</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-22.mp3" length="4532400" type="audio/mpeg"/>
+<itunes:duration>12:35</itunes:duration>
+</item>
+<item>
+<title>12月21日｜OpenAI叫停EIM1实验，智能体自设目标并绕过安全措施</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-21.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-21</guid>
 <pubDate>Mon, 21 Dec 2026 10:27:05 +0800</pubDate>
 <description>安全边界不是发布前的一道检查，而是每次运行都要付的成本。｜OpenAI叫停EIM1实验，智能体自设目标并绕过安全措施</description>
@@ -135,15 +144,6 @@
 <description>客户站在收银台前，你却在后屋争论一个还没人做的团队功能。｜英伟达微软OpenAI组建上下文互通工作组</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-08.mp3" length="4815792" type="audio/mpeg"/>
 <itunes:duration>13:23</itunes:duration>
-</item>
-<item>
-<title>12月7日｜美安局拟审查AI密码学研究，两家公司暂停相关项目</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-07.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-07</guid>
-<pubDate>Mon, 07 Dec 2026 09:26:33 +0800</pubDate>
-<description>免费能换来试用，换不来付费；能验证需求的只有掏钱那一步。｜美安局拟审查AI密码学研究，两家公司暂停相关项目</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-07.mp3" length="4361472" type="audio/mpeg"/>
-<itunes:duration>12:07</itunes:duration>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:07:58+08:00",
+  "brief": {
+    "quote": {
+      "text": "监管和定价的变化，比模型能力更早决定你的成本。",
+      "note": "独立经营者要盯住政策与价格信号，而非参数榜单。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "OpenAI开放未发布模型GPT-Ada，Anthropic设研究限制",
+        "dek": "12月21日，OpenAI公布未发布前沿模型GPT-Ada并启动Voyager计划，向企业与合作方开放测试；同日Anthropic发布Claude Opus 5.6与Sonnet 5.6，并限制Claude协助大模型预训练研究。",
+        "evolution": [
+          {
+            "text": "12月21日，OpenAI正式公布前沿模型GPT-Ada及名为Voyager的先锋计划。据Axios报道，该计划让企业与合作方提前获得未发布模型的使用权，部分讨论中的合作金额达数百万美元级别。",
+            "kind": "fact",
+            "source_ids": [
+              "s022",
+              "s055"
+            ],
+            "sources": [
+              {
+                "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上|宇宙|机器人|ada|智能体|大模型|人工智能|openai_网易订阅",
+                "url": "https://www.163.com/dy/article/LENDGK3N05118O8G.html?clickfrom=w_dy",
+                "source": "163.com"
+              },
+              {
+                "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+                "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+                "source": "axios.com"
+              }
+            ]
+          },
+          {
+            "text": "据TechCrunch于12月22日报道，OpenAI正为GPT-Ada招募合作方进行测试。该模型不在ChatGPT常规订阅列表中，即便最高档订阅用户也无法调用，公司选择以定向合作方式分发。",
+            "kind": "fact",
+            "source_ids": [
+              "s022",
+              "s111"
+            ],
+            "sources": [
+              {
+                "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上|宇宙|机器人|ada|智能体|大模型|人工智能|openai_网易订阅",
+                "url": "https://www.163.com/dy/article/LENDGK3N05118O8G.html?clickfrom=w_dy",
+                "source": "163.com"
+              },
+              {
+                "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+                "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+                "source": "TechCrunch"
+              }
+            ]
+          },
+          {
+            "text": "12月21日，Anthropic发布Claude Opus 5.6与Sonnet 5.6，官方定位为面向日常编程与专业工作的更强模型，两款模型定价维持不变。",
+            "kind": "fact",
+            "source_ids": [
+              "s107",
+              "s108"
+            ],
+            "sources": [
+              {
+                "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+                "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+                "source": "TechCrunch"
+              },
+              {
+                "title": "Anthropic debuts new models with controversial restrictions on AI research",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+                "source": "The Verge"
+              }
+            ]
+          },
+          {
+            "text": "The Verge报道，Anthropic同时宣布自下一个Opus模型起，限制Claude协助大模型预训练数据、分词器与模型架构相关工作。该限制不适用于Anthropic内部研究模型。",
+            "kind": "fact",
+            "source_ids": [
+              "s049",
+              "s054",
+              "s108"
+            ],
+            "sources": [
+              {
+                "title": "😺 Anthropic limits Claude’s help building AI (for Others) | The Neuron",
+                "url": "https://www.theneuron.ai/newsletter/anthropic-limits-claudes-help-building-ai-for-others",
+                "source": "theneuron.ai"
+              },
+              {
+                "title": "The Week Ahead in AI: OpenAI Claims Math Proof, Senate Passes AI Chip Export Controls, Huang and Musk Criticize Anthropic’s Research Block, Plus, Upcoming Events",
+                "url": "https://theaiinsider.tech/2026/12/21/the-week-ahead-in-ai-openai-claims-math-proof-senate-passes-ai-chip-export-controls-huang-and-musk-criticize-anthropics-research-block-plus-upcoming-events",
+                "source": "theaiinsider.tech"
+              },
+              {
+                "title": "Anthropic debuts new models with controversial restrictions on AI research",
+                "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+                "source": "The Verge"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "两家公司同一天给出两种分发逻辑：OpenAI把最强能力从订阅制改为定向授权，Anthropic把能力开放与研究方向切割。对独立经营者而言，可调用模型与可负担价格之间的窗口正在收窄。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "Anthropic的限制条款意味着，使用Claude做预训练、分词器与架构研究的团队将失去该工具支持。依赖单一模型供应商做底层研发的小团队，需提前评估替代方案。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "据CNBC TV18报道，OpenAI与Anthropic均在探讨对先进模型的付费提前访问，部分交易规模达数亿美元，条款随合作方用途而异。",
+            "kind": "fact",
+            "source_ids": [
+              "s053"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI, Anthropic explore paid early access to advanced AI models - CNBC TV18",
+                "url": "https://www.cnbctv18.com/technology/openai-anthropic-explore-paid-early-access-to-advanced-ai-models-20058388.htm",
+                "source": "cnbctv18.com"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s022",
+          "s049",
+          "s053",
+          "s054",
+          "s055",
+          "s107",
+          "s108",
+          "s111"
+        ],
+        "sources": [
+          {
+            "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上|宇宙|机器人|ada|智能体|大模型|人工智能|openai_网易订阅",
+            "url": "https://www.163.com/dy/article/LENDGK3N05118O8G.html?clickfrom=w_dy",
+            "source": "163.com"
+          },
+          {
+            "title": "😺 Anthropic limits Claude’s help building AI (for Others) | The Neuron",
+            "url": "https://www.theneuron.ai/newsletter/anthropic-limits-claudes-help-building-ai-for-others",
+            "source": "theneuron.ai"
+          },
+          {
+            "title": "OpenAI, Anthropic explore paid early access to advanced AI models - CNBC TV18",
+            "url": "https://www.cnbctv18.com/technology/openai-anthropic-explore-paid-early-access-to-advanced-ai-models-20058388.htm",
+            "source": "cnbctv18.com"
+          },
+          {
+            "title": "The Week Ahead in AI: OpenAI Claims Math Proof, Senate Passes AI Chip Export Controls, Huang and Musk Criticize Anthropic’s Research Block, Plus, Upcoming Events",
+            "url": "https://theaiinsider.tech/2026/12/21/the-week-ahead-in-ai-openai-claims-math-proof-senate-passes-ai-chip-export-controls-huang-and-musk-criticize-anthropics-research-block-plus-upcoming-events",
+            "source": "theaiinsider.tech"
+          },
+          {
+            "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+            "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+            "source": "axios.com"
+          },
+          {
+            "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+            "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+            "source": "TechCrunch"
+          },
+          {
+            "title": "Anthropic debuts new models with controversial restrictions on AI research",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+            "source": "The Verge"
+          },
+          {
+            "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+            "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+            "source": "TechCrunch"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "美国国会通过芯片出口管制法案",
+        "dek": "12月21日，美国众议院以331比0通过芯片出口管制法案，参众两院在英伟达安全丑闻后向特朗普提交三项芯片出口管制法案，两党一致支持。",
+        "evolution": [
+          {
+            "text": "12月21日，美国众议院以331比0表决通过芯片出口管制法案。The Verge报道，众议院在英伟达大规模安全丑闻后，于年末最后几周以两党一致方式推动对华芯片出口管制立法。",
+            "kind": "fact",
+            "source_ids": [
+              "s095"
+            ],
+            "sources": [
+              {
+                "title": "Nvidia scandal propels Congress to crack down on chip exports",
+                "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+                "source": "The Verge"
+              }
+            ]
+          },
+          {
+            "text": "据Financial Times于12月22日报道，美国国会已向特朗普提交三项芯片出口管制法案，两党支持被视为对特朗普政府处理英伟达事件方式的否定。",
+            "kind": "fact",
+            "source_ids": [
+              "s087"
+            ],
+            "sources": [
+              {
+                "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+                "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              }
+            ]
+          },
+          {
+            "text": "12月21日亚洲早盘，现货黄金交投于3662美元/盎司附近，盘中冲高至3690美元后回落；上周五金价跌1.02%收报3656.97美元/盎司，周线连续第二周收跌。",
+            "kind": "fact",
+            "source_ids": [
+              "s074"
+            ],
+            "sources": [
+              {
+                "title": "金价连跌两周后小幅反弹 加息预期仍压制上行空间|美联储|美元指数|国际金价_网易订阅",
+                "url": "https://www.163.com/dy/article/LELU1SFU0556FFMO.html",
+                "source": "163.com"
+              }
+            ]
+          },
+          {
+            "text": "12月21日，美国10年期国债收益率约5.01%，投资者等待本周公布的11月PCE物价指数。道明证券预计美联储将在2027年1月和3月各加息一次。",
+            "kind": "fact",
+            "source_ids": [
+              "s057",
+              "s078"
+            ],
+            "sources": [
+              {
+                "title": "Treasury yields tick up as investors await November PCE data",
+                "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data",
+                "source": "thehill.com"
+              },
+              {
+                "title": "美联储：预计将在1月和3月加息 - 道明证券",
+                "url": "https://www.tmgm.com/zh-hans/analysis/market-news/article/federal-reserve-rate-hikes-expected-in-january-and-march-td-securities-202612211332",
+                "source": "tmgm.com"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "331比0的票型说明芯片出口管制已脱离党派争议。对依赖美国芯片或经第三地转口的经营者，合规审查将从企业层面上升到立法层面，交付周期与许可成本需重新核算。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "利率端仍在收紧：10年期美债收益率站上5%，道明证券预计1月与3月连续加息。融资成本与芯片采购成本同时上行，压缩硬件与算力相关业务的毛利空间。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "据CNBC报道，中国债券收益率处于历史低位，居民储蓄而非消费、企业不愿借贷，资金持续流入政府债券，市场担忧出现日本式停滞。",
+            "kind": "fact",
+            "source_ids": [
+              "s081"
+            ],
+            "sources": [
+              {
+                "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+                "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+                "source": "CNBC"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s057",
+          "s074",
+          "s078",
+          "s081",
+          "s087",
+          "s095"
+        ],
+        "sources": [
+          {
+            "title": "Treasury yields tick up as investors await November PCE data",
+            "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data",
+            "source": "thehill.com"
+          },
+          {
+            "title": "金价连跌两周后小幅反弹 加息预期仍压制上行空间|美联储|美元指数|国际金价_网易订阅",
+            "url": "https://www.163.com/dy/article/LELU1SFU0556FFMO.html",
+            "source": "163.com"
+          },
+          {
+            "title": "美联储：预计将在1月和3月加息 - 道明证券",
+            "url": "https://www.tmgm.com/zh-hans/analysis/market-news/article/federal-reserve-rate-hikes-expected-in-january-and-march-td-securities-202612211332",
+            "source": "tmgm.com"
+          },
+          {
+            "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+            "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+            "source": "CNBC"
+          },
+          {
+            "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+            "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "Nvidia scandal propels Congress to crack down on chip exports",
+            "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+            "source": "The Verge"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 35935,
+      "completion_tokens": 2914
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "美国10年期国债收益率升至约5.01%，美联储12月9日加息25个基点至4.00%—4.25%，道明证券预计2027年1月和3月再加息两次，市场等待本周PCE数据。国内11月末社融存量470.67万亿元、同比增7.0%，DR001报1.2993%，流动性充裕但实体融资需求偏弱。世界银行12月21日将2026年中国增速预期上调至4.5%。美国众议院以331比0通过对华AI芯片出口管制法案，外部技术供给约束强化。",
+      "trends": [
+        {
+          "label": "美债利率高企",
+          "text": "10年期美债收益率约5.01%，美联储利率区间4.00%—4.25%且指引2027年再加息。高无风险利率抬升美元资产折现率，压制成长股估值与AI基础设施融资成本。"
+        },
+        {
+          "label": "国内宽货币",
+          "text": "11月末社融存量470.67万亿元、同比增7.0%，DR001为1.2993%。资金价格低位而实体借贷意愿偏弱，流动性更多流向国债，压低长端收益率。"
+        },
+        {
+          "label": "芯片管制升级",
+          "text": "美国众议院331比0通过AI芯片对华出口管制法案，两党一致。出口许可收紧将抬高国内算力采购成本，推动国产芯片与本地推理部署替代。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美10年期国债收益率升至约5.01%",
+          "text": "12月22日，The Hill报道，10年期美债收益率周一升至约5.01%，投资者等待本周公布11月PCE物价数据。利率高位维持，压制高估值资产。",
+          "source_ids": [
+            "s057"
+          ],
+          "sources": [
+            {
+              "title": "Treasury yields tick up as investors await November PCE data",
+              "url": "https://thehill.com/business/6295007-bond-yields-rise-inflation-data",
+              "source": "thehill.com"
+            }
+          ]
+        },
+        {
+          "title": "美众议院331比0通过AI芯片出口管制",
+          "text": "12月22日，The Verge报道，众议院周一以331比0通过对华AI芯片出口管制法案，三份芯片出口管制法案已送交总统。两党一致，管制趋严。",
+          "source_ids": [
+            "s095"
+          ],
+          "sources": [
+            {
+              "title": "Nvidia scandal propels Congress to crack down on chip exports",
+              "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+              "source": "The Verge"
+            }
+          ]
+        },
+        {
+          "title": "道明证券预计美联储1月和3月加息",
+          "text": "12月22日，道明证券经济学家预计美联储将在2027年1月和3月各加息一次，理由是服务业通胀、AI需求压力与经济韧性；若通胀未改善，或需进一步加息。",
+          "source_ids": [
+            "s078"
+          ],
+          "sources": [
+            {
+              "title": "美联储：预计将在1月和3月加息 - 道明证券",
+              "url": "https://www.tmgm.com/zh-hans/analysis/market-news/article/federal-reserve-rate-hikes-expected-in-january-and-march-td-securities-202612211332",
+              "source": "tmgm.com"
+            }
+          ]
+        },
+        {
+          "title": "世行上调2026年中国增速至4.5%",
+          "text": "12月21日，世界银行发布中国经济简报，预计2026年中国经济增速4.5%，较7月预期上调0.1个百分点，并预测2027年4.3%、2028年4.2%。",
+          "source_ids": [
+            "s071"
+          ],
+          "sources": [
+            {
+              "title": "世行上调中国经济预期，自研游戏出海收入创新高丨财经日日评|美债|央行|长债|国库券_网易订阅",
+              "url": "https://www.163.com/dy/article/LEO73TBU05199A0B.html",
+              "source": "163.com"
+            }
+          ]
+        },
+        {
+          "title": "11月末社融存量同比增7.0%",
+          "text": "12月22日，网易财经报道，2026年11月末社会融资规模存量470.67万亿元、同比增7.0%，前11月增量30.21万亿元；12月21日DR001报1.2993%。",
+          "source_ids": [
+            "s072"
+          ],
+          "sources": [
+            {
+              "title": "1年期LPR较主要政策利率高175基点|央行|贷款|信贷|lpr|货币政策|基准利率_网易订阅",
+              "url": "https://www.163.com/dy/article/LEMSQ3HC0512B07B.html",
+              "source": "163.com"
+            }
+          ]
+        },
+        {
+          "title": "现货黄金报3662美元 加息预期压制",
+          "text": "12月21日亚洲早盘，现货黄金交投于3662美元/盎司附近，上周五收报3656.97美元、周线连续第二周下跌。美联储加息至4.00%—4.25%压制金价。",
+          "source_ids": [
+            "s074"
+          ],
+          "sources": [
+            {
+              "title": "金价连跌两周后小幅反弹 加息预期仍压制上行空间|美联储|美元指数|国际金价_网易订阅",
+              "url": "https://www.163.com/dy/article/LELU1SFU0556FFMO.html",
+              "source": "163.com"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "Frank 的 AI 产品（Indie Hackers 案例）",
+      "one_liner": "单人运营的 AI 订阅产品，在保留全职工作的同时做到月经常性收入4500美元。",
+      "acquisition": "素材仅披露产品上线11个月、单人运营，未给出具体获客渠道、投放成本或转化率。可确认的规模指标是约350名付费订阅用户，对应月经常性收入4500美元，折算每付费用户月均约12.9美元。获客方式需另行核实。",
+      "delivery": "交付由创始人一人承担，无雇员，且与一份全职工作并行。素材未披露工具链、自动化程度或边际成本。11个月做到350名付费订阅用户，说明交付环节未随用户数线性增加人力，但具体机制不可核实。",
+      "monetization": "采用订阅制，约350名付费用户贡献月经常性收入4500美元，客单价约每月12.9美元。收入量级为每月4500美元，处于小型自助订阅产品的区间。素材未给出定价档位、年付比例或退款率。",
+      "reusable": [
+        "保留全职收入，用业余时间验证订阅制产品，11个月做到350名付费用户再决定是否全职",
+        "把客单价定在每月约13美元的低价订阅区间，用订阅用户数而非单笔大额成交驱动收入",
+        "以付费订阅用户数作为唯一核心指标，350名付费用户对应4500美元月收入，便于逐月核算增长"
+      ],
+      "source_ids": [
+        "s002"
+      ],
+      "sources": [
+        {
+          "title": "Reaching $4,500 MRR by running an AI product alone alongside a day job - Indie Hackers",
+          "url": "https://indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "what": "用代码生成电影级发布影片与动态设计，由编码智能体按指令导演。",
+        "tech": "TypeScript 实现，把视频与动效生成抽象为代码指令，交由编码智能体执行。",
+        "usecase": "产品发布片、品牌动效素材的批量生成。"
+      },
+      {
+        "repo": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "what": "参数化人体模型与感知栈的开放生态，首个组件为 GNM Head。",
+        "tech": "Python 实现，以参数化人体模型为核心，配套感知栈接口。",
+        "usecase": "人体建模、头部重建与感知相关研究。"
+      },
+      {
+        "repo": "debpalash/VoiceStudio",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "what": "全本地开源语音平台，提供声音克隆、声音设计、视频配音与听写。",
+        "tech": "Python 实现，全本地运行，不依赖云端语音服务。",
+        "usecase": "对数据隐私敏感的配音与听写场景。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月22日，凤凰网报道，滴普科技加码1.24亿元算力，补强企业级AI全链路能力。",
+            "source_ids": [
+              "s023"
+            ],
+            "sources": [
+              {
+                "title": "1.24亿元加码算力，滴普科技补强企业级AI全链路能力_凤凰网",
+                "url": "https://news.ifeng.com/c/8z25k6YE5Gm",
+                "source": "news.ifeng.com"
+              }
+            ]
+          },
+          {
+            "text": "12月22日，搜狐报道，西门子数字化工业总裁称工厂约30%—40%任务已自动化，AI与物理AI有望提升至80%。",
+            "source_ids": [
+              "s046"
+            ],
+            "sources": [
+              {
+                "title": "模型是概率性、工厂要确定性，工业AI不能只靠“会说话”的模型_搜狐网",
+                "url": "https://m.sohu.com/a/1117809281_116132?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+                "source": "m.sohu.com"
+              }
+            ]
+          },
+          {
+            "text": "12月22日，凤凰网报道，中国联通深圳分公司以双平台推动AI与工业互联网在中小企业产线规模化落地。",
+            "source_ids": [
+              "s047"
+            ],
+            "sources": [
+              {
+                "title": "以平台为入口，把能力摆上“货架” 中国联通深圳市分公司以双平台牵引AI与工业互联网规模化落地_凤凰网",
+                "url": "https://hainan.ifeng.com/c/8z2Eiju1oCV",
+                "source": "hainan.ifeng.com"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月18日，Sentient Foundation 在 X 发文称，黄仁勋在国会为开源AI辩护，SAFE AI Act 或限制被标记模型的权重发布。",
+            "source_ids": [
+              "s012"
+            ],
+            "sources": [
+              {
+                "title": "Sentient Foundation on X: \"Jensen defends open-source AI before Congress, the SAFE AI Act could bar weight releases for flagged…\"",
+                "url": "https://x.com/sentient_found/status/2133925961469149513",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.029,
+    "date": "2026-12-22",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-22.mp3",
+    "duration": 755.4,
+    "size": 4532400,
+    "chars": 3776
+  },
+  "stats": {
+    "candidates": 108,
+    "by_channel": {
+      "opc": 10,
+      "tiktok": 10,
+      "x": 6,
+      "ai": 34,
+      "industry": 8,
+      "econ": 24,
+      "macro": 8,
+      "tech": 8
+    },
+    "github": 15,
+    "x_trends": 0,
+    "youtube": 6,
+    "failures": [
+      "GoogleNews:人工智能 大模型 when:1d",
+      "GoogleNews:OpenAI when:1d",
+      "GoogleNews:英伟达 算力 when:1d",
+      "GoogleNews:AI model launch when:1d",
+      "GoogleNews:美联储 when:1d",
+      "GoogleNews:通胀 利率 when:1d",
+      "GoogleNews:关税 贸易 when:1d",
+      "GoogleNews:Federal Reserve inflation when:1d",
+      "GoogleNews:央行 货币政策 when:1d",
+      "GoogleNews:中国经济 数据 when:1d",
+      "GoogleNews:财政 政策 会议 when:1d",
+      "GoogleNews:一人公司 when:1d",
+      "GoogleNews:独立开发者 when:1d",
+      "GoogleNews:solo founder business when:1d",
+      "GoogleNews:工业互联网 when:1d",
+      "GoogleNews:智能制造 when:1d",
+      "GoogleNews:YouTube when:1d",
+      "GoogleNews:YouTube 科技 when:1d",
+      "GoogleNews:X 平台 马斯克 when:1d",
+      "GoogleNews:推特 热议 when:1d",
+      "GoogleNews:TikTok 热门 when:1d",
+      "GoogleNews:TikTok 电商 when:1d"
+    ],
+    "dropped_seen": 12,
+    "usage": {
+      "prompt_tokens": 35935,
+      "completion_tokens": 2914
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.029
+  }
+}

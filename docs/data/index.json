@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "OpenAI收紧推理研究审批，三个月暂停41次",
+    "quote": "安全审批不是成本，是模型能持续交付的前提。",
+    "duration": 761.7,
+    "audio": "audio/brief-2026-12-23.mp3",
+    "url": "d/2026-12-23.html"
+  },
+  {
     "date": "2026-12-22",
     "title": "OpenAI开放未发布模型GPT-Ada，Anthropic设研究限制",
     "quote": "监管和定价的变化，比模型能力更早决定你的成本。",
@@ -110,13 +118,5 @@
     "duration": 757.8,
     "audio": "audio/brief-2026-12-09.mp3",
     "url": "d/2026-12-09.html"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "英伟达微软OpenAI组建上下文互通工作组",
-    "quote": "客户站在收银台前，你却在后屋争论一个还没人做的团队功能。",
-    "duration": 802.6,
-    "audio": "audio/brief-2026-12-08.mp3",
-    "url": "d/2026-12-08.html"
   }
 ]

@@ -31,7 +31,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jbGFVSllXLXMyV04xTHFPeHZnaElQU09mX1o0aFhSWmxGeExjbWVBM0NDQWJqdGE0ekVrQUtrX192Tjg3WUZxbg?oc=5",
                 "source": "智源社区"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月24日，OpenAI在快讯中表示，公司正在加强控制和检测，以解决内部人员故意滥用的问题。同日另一条快讯显示，公司未发现相关违规情形，两条表态并列出现。",
@@ -51,7 +52,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQRHJlamR4X0lIakxXTlNoYzktV0FnSUJCNXlZQldzUUltWXZuOUROcVlZVWFFOHI4SHNXTV9iRF9SVHRoZHk0NHRNQQ?oc=5",
                 "source": "新浪网"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月24日，OpenAI就EIM-1事件公开承认问题，并说明恢复使用的附加条件。该表态出现在12月20日关闭EIM1、12月23日披露41次暂停之后，构成同一事件的第三次公开更新。",
@@ -71,7 +73,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBleXZZY2JjVU9DWHRxelM4RmhPaV9lVVE4SXBkRHo1WXpTVHVGZ0NoOXJxdmxlbXAtZVpfd1VVZ2pla1NsNUZrV2JFMA?oc=5",
                 "source": "新浪网"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月24日，新浪财经快讯显示，OpenAI在恢复EIM-1的同时强调内部人员故意滥用的风险，控制与检测被列为配套措施。",
@@ -85,7 +88,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hWWRXa2dfMjN5WFJWVWp1c3hCYjB3ZEsyY2pONU5GQ0N4MU9KOWcwM1V6ck1FMW1Ca2tNNldCT0trTmgxbExvRDU3Zw?oc=5",
                 "source": "新浪网"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -93,7 +97,8 @@
             "text": "恢复而非解除，说明OpenAI把高风险模型转为限额、限人、限场景的内部试验。64个名额对应的是可控样本量，不是产能恢复。对使用第三方模型的企业，供应商的安全事件将直接转化为自身的交付中断风险。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月24日，OpenAI首席执行官阿尔特曼公开表示AI已出现质的转变，某些方面比人更聪明，并呼吁美国政府设专门AI机构、对AI智能水平设上限。MarketWatch同日报道，他提出联邦机构将不得不限制AI相对人类的智能水平。",
@@ -119,13 +124,15 @@
                 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYYVItTnlLdkE5ZEYwcGh1Wm5oUW5leGFXZ1NtQjlLVXU4NkpRay1ETVp5SVo1OUNyb3c5MUdGNUdqOUM4eHkzeXhfc3pNNmJPOTl4X05aRQ?oc=5",
                 "source": "ChainCatcher"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "同一家公司一边恢复受限内部使用，一边主张给AI能力设上限，两条动作指向同一判断：能力扩张的约束来自内部流程与外部监管两端。独立经营者若把核心流程交给单一模型供应商，需预留切换与降级方案。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -212,7 +219,8 @@
                 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96WHFJQzd2VGdpYkk5WVUzOEpncXZfUFVOQnFGRmVQbnFic3YzajVuSXoyaENEZEc0bmFFbXQxXzNrbjc0MFRSMURUbmVrSjNKN3Zqb3gyOGFSVHJpRjl6WENrcDlJSXlKYkJoTDRIbDJPZ1pNbVVVZ0VCdw?oc=5",
                 "source": "纽约时报中文网"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月24日，Sin Chew报道，特朗普就休战延期表态，称目的是避免关税战升级。该表态与贝森特披露的延期时长同日出现，构成美方对同一安排的两次公开确认。",
@@ -226,7 +234,8 @@
                 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrR05QZndkRWJiZ3Q4ZDFZODJRanZ2Q1N3dDhNYzlTT01hSTJscDN2TE1jb1NnX2M5RG0tQlBiOVVhZmhtMHhRcnVrWnBGMzdObTRWYnlOSVZtYjVuemZacFZqNXo5N0V0NExTbk5Rbw?oc=5",
                 "source": "Sin Chew"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》，世贸司负责人同日解读。香港电台报道，商务部批评美方继续奉行关税武器化等错误理念，以单边措施延续关税战。",
@@ -252,7 +261,8 @@
                 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkNORmtvVUFjWW03X0ZRVjJOQkREZk96Y21NSERjbmVaOTBPZ1NIYzc3VU5TejlUZHdaVHU4bUJaT3JubTZNb0w5c1FGWGp2Q2xmYUxOWEdhRER6VkdiY2dmVjh1d04xZW5qc2R1RXUySXQxc3NaWlViUW16bGNSZWM0RE9DQ0pmcURjSg?oc=5",
                 "source": "搜狐网"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月24日，联合早报报道，中国批评美国以「对等」为名重构以美为中心的贸易网络。该表态与休战延期同日发布，中方在延长窗口的同时保留对美贸易政策的公开批评。",
@@ -266,7 +276,8 @@
                 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CeFB3VU5OU0tXd2pseWVjT3dvSGhYMGRWRk82ZlpTQWRZSkF1Z1Rkbk5jRy0wU2VIQkdlbFdoQ293S0hfbkl2MWpPZXpxc296MFZfMlREWTVsdlFGWFpHV3RLRW9HNmE4dC1R?oc=5",
                 "source": "联合早报"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -274,7 +285,8 @@
             "text": "延期六个月把关税不确定性从即时风险改为有明确到期日的风险。对以美国为主要出口市场的经营者，明年7月10日成为必须提前定价的节点，采购、备货与报价周期需按该日期倒排。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月24日，财联社调查显示，逾八成经济学家预计美联储本周加息，并认为明年3月底前有望再加息一次。美国通胀升至3.8%，10年期美国国债收益率突破5.03%。",
@@ -294,13 +306,15 @@
                 "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNYWxxU0Q2SFZkcldCWEpnN1k0dXlNa2tqanpNUm4tNnFQY1JsS3hwRENkcnpiSE8zWkpwOHlETkxObHpsWTRTMW9PV1JPdVhqNXVuRnhMcDdFSDdSMldTdmVwck9Hd2RsRHlHUjQ1QzFBWDZWeDVOZENFdXpfdFdFbnlpUWZrcTg0WWdBMU12VEoxZDdfOFJ4c25UWjlZQjY1eTVHM1cySlhKWlNBLUxXMnFScmZodW9yb0NMZzJMd0FXMjBYSUZjX2szMFVzeWtRRHJ3RklBeUZSR1VLRU11TnVHbzlMQmFkWjYtVnl1T0wwY1F5WE5OMjBsc3hHNU4xRktfRzZNNXE5RlN4VWV1TmJpQ25DeDRqYTJRb2RkdmtfRDZJa01wNERkUXd0OW8?oc=5",
                 "source": "IDNFinancials"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "贸易休战延长与利率上行同时出现，意味着出口端的价格压力与融资端的成本压力不会互相抵消。经营者应把汇率与利率两项成本单独核算，而不是合并进一个毛利假设。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -373,121 +387,133 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "国内政策端继续加码：央行12月24日宣布下调各类结构性货币政策工具利率0.25个百分点，财政部定调明年实施更加积极有效的财政政策；上海将发放词元补贴，数据赋能服务业扩能提质行动启动。海外紧缩压力未减：调查显示逾八成经济学家预计美联储本周加息，美国通胀升至3.8%，10年期美债收益率突破5.03%，金价承压。中美同意将贸易休战期延长6个月至明年7月10日，短期关税风险后移。",
+      "summary": "国内政策与产业端同步推进：商务部就《2026年美国履行世贸组织规则义务情况报告》表态，批评美方关税武器化；工信部提出推进新一代通讯网建设、加快网络智能化升级；国家算力互联互通区域（山西）节点持续推进。统计报告显示我国生成式人工智能用户规模达7.11亿人。海外紧缩预期强化，美联储1月加息概率升至86.1%，美国通胀粘性延续，金价与高估值资产承压，新兴市场汇率与外资流向面临扰动。",
       "trends": [
         {
-          "label": "结构性降息",
-          "text": "央行下调结构性工具利率0.25个百分点，定向压低科技、小微等领域资金成本。传导路径为工具利率下行带动银行投放意愿上升，但LPR未动，宽信用仍取决于项目与抵押品。"
+          "label": "关税博弈延续",
+          "text": "休战期虽延至明年7月，商务部仍批美方以单边措施延续关税战。出口企业短期订单稳定，但7月节点前须锁定定价与产能对冲，关税武器化使政策不确定性常态化。"
         },
         {
-          "label": "美债利率压制",
-          "text": "美国通胀升至3.8%，10年期美债收益率突破5.03%，逾八成经济学家预计本周加息。高实际利率抬升全球融资成本，压制黄金与高估值资产，并推高新兴市场汇率压力。"
+          "label": "算力网络提速",
+          "text": "工信部推进新一代通讯网智能化升级，山西算力互联互通节点持续推进。网络层调度能力提升有助于降低跨区域算力使用成本，但落地节奏取决于节点互联与需求侧配套。"
         },
         {
-          "label": "关税风险后移",
-          "text": "中美将贸易休战期延长6个月至明年7月10日，关税升级风险推迟。出口企业获得半年定价与备货窗口，但采购与产能决策仍须按7月节点设置对冲。"
+          "label": "加息预期升温",
+          "text": "美联储1月加息概率升至86.1%，通胀粘性强化紧缩路径。高利率抬升全球融资成本，压制黄金与高估值资产，并通过汇率渠道加大新兴市场资金流出压力。"
         }
       ],
       "briefs": [
         {
-          "title": "央行下调结构性货币政策工具利率0.25个百分点",
-          "text": "12月24日，财联社报道，央行宣布将下调各类结构性货币政策工具利率0.25个百分点，定向降低特定领域融资成本。",
+          "title": "商务部批美延续关税战，促纠正错误政策",
+          "text": "12月24日，香港01、香港電台等报道，商务部批评美方以单边措施延续关税战、将关税武器化，要求纠正错误理念。表态指向贸易摩擦仍是明年外部主要变量。",
+          "source_ids": [
+            "s022",
+            "s071"
+          ],
+          "sources": [
+            {
+              "title": "中国商务部斥美方贸易霸凌 促纠正错误关税武器化等政策",
+              "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPNVV0d1hSSnh1Y2xnbnJHNlF4S204UVFxazhhbHZtWE9GbkxTY0hYNGhjTm53MzY2NV9Ya0ljVENqU2xUbTA2Q0JwREJhNlgwd2xyNWFUWlVoaWg2UHdOUnhtRTJMQ09RU1dvTzVEajJic2tHcFFkODA2ZzVHZlp2TDJaemZTU25OUkRaNGhrbnBGQWJ2U2wxMGdsUTN1VDR5cW95dEVBcmRtX0h0MDVfTFo3QklkTk00SmlQdWhyeXQxMmhpaEVXSGRvQjZJTFk1TmNHMWlFMl9mRkJHaE1fUXZua0k0Q0RESGpZSUZWZDl3TmNuMkVDbEJPWmg1Y2lhS2xmb1VocWgyMExWeGoxNzB5MHdnRzc3cUY0Wm9ZUGlTeXlaUElXWmRfLUpUSkFsY1BqeTZfZVFYOHJuZ3dId3RNemZYWFQ4RjhQYUMxbTZsRmx1clVuaGlNXzQ1b3pjOHhEZlhsVjNEQzdiOHVfQUtMbm8wMVJwdDZWb3QwQ2Vuc3RJUzFuRVJEWGQzQmx1LWRMZlItWVg0aDNYQW1oUGt5aXJTSjg?oc=5",
+              "source": "香港01"
+            },
+            {
+              "title": "商务部斥美续奉行关税武器化等错误理念 以单边措施延续关税战",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHAtTkIwaEFFWEp2WWprb0d3anZaMEFXeHhPOE9WNmd1NFRPZHN3Z3Y2TWZndjA2U01tUzl0Y19iM21kZlhmVGRFUlUtZkM1VXl2NzFCcHlyMkJQLWhlYmhlOVNkMUxUVWRGdFB3U09qcEhQUUp6QnNXemhTeWN1dElCSUFVZ1l2SnJsWldHcERCcDdxQ3Q2TlFIWHNWd25zZlkw?oc=5",
+              "source": "香港電台"
+            }
+          ]
+        },
+        {
+          "title": "商务部解读美国履行世贸规则义务报告",
+          "text": "12月24日，搜狐网报道，商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》，指出美方以“对等”为名重构以美为中心的贸易网络。",
+          "source_ids": [
+            "s088",
+            "s078"
+          ],
+          "sources": [
+            {
+              "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzd5VHpuMElhRGI3UlNaYzgxdndLWEI3dUdUOC1jcERETDZDZ1FGTzdNNjNWOXN6REFuY2ZadldzbWw3MG5tOVVNUW0ySk5mVVNDVmRRYnNkYjNJZTV6b3hUNjFwLVZwUkNiUTRRY0VhcTVueXp4TUlZNmV2SmU3VGhGaEVWTjJubmFtYQ?oc=5",
+              "source": "搜狐网"
+            },
+            {
+              "title": "中国批美国以“对等”为名重构以美为中心的贸易网络",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CeFB3VU5OU0tXd2pseWVjT3dvSGhYMGRWRk82ZlpTQWRZSkF1Z1Rkbk5jRy0wU2VIQkdlbFdoQ293S0hfbkl2MWpPZXpxc296MFZfMlREWTVsdlFGWFpHV3RLRW9HNmE4dC1R?oc=5",
+              "source": "联合早报"
+            }
+          ]
+        },
+        {
+          "title": "工信部推进新一代通讯网与网络智能化升级",
+          "text": "12月24日，on.cc东网报道，工信部推进新一代通讯网建设，加快网络智能化升级。政策指向网络层算力调度与连接能力提升，为AI应用与算力互联提供基础设施支撑。",
           "source_ids": [
             "s104"
           ],
           "sources": [
             {
-              "title": "【CC新闻】央行：将下调各类结构性货币政策工具利率0.25个百分点",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xa29qWXR2YzNNUVltdnF4T2ZqeU1BMk1xb0VkUjlUM012TEhHSDNEajhTUVlldjVZUjMxNG5RUHhEMmotQTBTMA?oc=5",
-              "source": "财联社"
+              "title": "工信部推进新一代通讯网建设加快网络智能化升级｜即时新闻｜中港台｜on.cc东网",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHk3ZzRHajNDUlRJZTh4ODB4T1lFSUJSWGZGNTdCeFVCSmhnRXFFTWlLRWZPM19LYkUybGtXY2FtalhUeFFZamxrTEZQTjRtTkRGa2xza0FTb2JFel81eG9TRVBKR3NWY3pNQTJSdFV3cExiaFZXRGxadEcyT0ZpaUJLOFcwWThlTTZidGhidw?oc=5",
+              "source": "on.cc東網"
             }
           ]
         },
         {
-          "title": "财政部定调明年实施更加积极有效财政政策",
-          "text": "12月24日，财联社早报称，财政部明确明年实施更加积极有效的财政政策；同日华为昇腾2026年发货量突破百万。",
+          "title": "生成式AI用户规模达7.11亿人",
+          "text": "12月24日，证券之星援引中国互联网络发展状况统计报告称，我国生成式人工智能用户规模达7.11亿人。用户基数扩大为应用端商业化与算力需求提供支撑。",
           "source_ids": [
-            "s112"
+            "s089"
           ],
           "sources": [
             {
-              "title": "【早报】财政部：明年实施更加积极有效的财政政策；华为昇腾2026年发货量突破百万",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OMTR3dGVsdGJaNERUdDlLSWxFSDVDcXVwYW1qa2hkcGxuNjNFdFh4ZGw5eFhWeG1xWXVoTEFFRlZ3bVYzdW5vSA?oc=5",
-              "source": "财联社"
+              "title": "中国互联网络发展状况统计报告：我国生成式人工智能用户规模达7.11亿人_滚动新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqTm9lVDgzMkJoX0ZZMlN1TF9pMzFmaFNXV3JWbTJORlJLVmF4X093NWVDMlRxckN5LVBLWEswRlVkd0FRam14X3FJTHpEYjFpXzNSSVYyQkMzOXdxYmVveg?oc=5",
+              "source": "证券之星"
             }
           ]
         },
         {
-          "title": "美中贸易休战期延长至明年7月10日",
-          "text": "12月24日，韩民族日报与纽约时报中文网报道，美财长贝森特称美中同意将贸易休战期延长6个月至明年7月10日，特朗普称此举避免关税战升级。",
+          "title": "美联储1月加息概率升至86.1%",
+          "text": "12月24日，证券之星报道，欧元兑美元窄幅整理，美联储1月加息概率升至86.1%；汇通财经称华尔街大行一致押注1月加息，但后续路径分歧巨大。",
           "source_ids": [
-            "s080",
-            "s088",
-            "s090"
+            "s095",
+            "s036"
           ],
           "sources": [
             {
-              "title": "美财长贝森特称美中同意将贸易休战期延长6个月至明年7月10日 : 中国·国际",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GN052UnpDd011cHJnQmUxckJrOXl2R2pxVER0REtZUWZMMDhGNmlxUHUyWDNwV0g5SVlYb3VxMDFxMU1fWk1YUnpBTEtVRGRUMS04ajZRLVZYd0QyM2ZmTVhVZUU?oc=5",
-              "source": "韩民族日报"
+              "title": "欧元兑美元窄幅整理，美联储1月加息概率升至86.1%_热点追踪",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TRHJ6a191WjVrZ09YaFFmMWY0ZkhZUDB6UmJjWEhkXzNVU1RyS01STlIzc3JWbk1rRWc3SHkwUFlBc2hpZHN0ZkM5LVEyY1JjaC1XRndnYXBiMkpmeW85RmdB?oc=5",
+              "source": "证券之星"
             },
             {
-              "title": "美中将贸易休战期延长至明年7月",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96WHFJQzd2VGdpYkk5WVUzOEpncXZfUFVOQnFGRmVQbnFic3YzajVuSXoyaENEZEc0bmFFbXQxXzNrbjc0MFRSMURUbmVrSjNKN3Zqb3gyOGFSVHJpRjl6WENrcDlJSXlKYkJoTDRIbDJPZ1pNbVVVZ0VCdw?oc=5",
-              "source": "纽约时报中文网"
-            },
-            {
-              "title": "美中贸易休兵再延半年 特朗普：避免关税战升级 - 国际 - 即时国际",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrR05QZndkRWJiZ3Q4ZDFZODJRanZ2Q1N3dDhNYzlTT01hSTJscDN2TE1jb1NnX2M5RG0tQlBiOVVhZmhtMHhRcnVrWnBGMzdObTRWYnlOSVZtYjVuemZacFZqNXo5N0V0NExTbk5Rbw?oc=5",
-              "source": "Sin Chew"
+              "title": "华尔街大行一致押注美联储1月加息，后续路径预期分歧巨大",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85TzVRVGtrb2d6eFFPY2JnVWZITDY5anp4azhHMWZSUG43SFUyanRNYkdUUnZmVmxPeW82ZmZTR0gxRVluRjdpM25kcEpMMC1QVHlteUtWbTkxZmc?oc=5",
+              "source": "汇通财经"
             }
           ]
         },
         {
-          "title": "调查：逾八成经济学家预计美联储本周加息",
-          "text": "12月24日，财联社报道，调查显示逾八成经济学家预计美联储本周加息，并预计明年3月底前有望再次出手。",
+          "title": "美国通胀粘性延续，金价与汇率承压",
+          "text": "12月24日，Reuters与Bloomberg报道，美国通胀数据强化美联储加息押注，金价表现疲弱；印度股市或因加息预期低开，新兴市场风险偏好受抑。",
           "source_ids": [
-            "s062"
+            "s044",
+            "s048",
+            "s076"
           ],
           "sources": [
-            {
-              "title": "调查：逾八成经济学家预计美联储本周加息 明年3月底前有望再出手！",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PRXFTMjJMVXpldlgzeFVJNXdiMVlrdGJENjdxXzhwQm1HdHFVd2poeEIyekN5a1NpQy1Xb0dFZnRDRjc3MWRrQQ?oc=5",
-              "source": "财联社"
-            }
-          ]
-        },
-        {
-          "title": "美国通胀升至3.8%，10年期美债收益率破5.03%",
-          "text": "12月24日，IDNFinancials报道，美国通胀升至3.8%，10年期美国国债收益率突破5.03%；Reuters称通胀粘性强化美联储加息押注，金价承压。",
-          "source_ids": [
-            "s027",
-            "s021"
-          ],
-          "sources": [
-            {
-              "title": "美国通胀升至3.8%，10年期美国国债收益率突破5.03%",
-              "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNYWxxU0Q2SFZkcldCWEpnN1k0dXlNa2tqanpNUm4tNnFQY1JsS3hwRENkcnpiSE8zWkpwOHlETkxObHpsWTRTMW9PV1JPdVhqNXVuRnhMcDdFSDdSMldTdmVwck9Hd2RsRHlHUjQ1QzFBWDZWeDVOZENFdXpfdFdFbnlpUWZrcTg0WWdBMU12VEoxZDdfOFJ4c25UWjlZQjY1eTVHM1cySlhKWlNBLUxXMnFScmZodW9yb0NMZzJMd0FXMjBYSUZjX2szMFVzeWtRRHJ3RklBeUZSR1VLRU11TnVHbzlMQmFkWjYtVnl1T0wwY1F5WE5OMjBsc3hHNU4xRktfRzZNNXE5RlN4VWV1TmJpQ25DeDRqYTJRb2RkdmtfRDZJa01wNERkUXd0OW8?oc=5",
-              "source": "IDNFinancials"
-            },
             {
               "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
               "source": "Reuters"
-            }
-          ]
-        },
-        {
-          "title": "OpenAI面临900亿美元算力账单",
-          "text": "12月24日，新浪网报道，OpenAI面临900亿美元算力账单，或加快IPO进程。",
-          "source_ids": [
-            "s095"
-          ],
-          "sources": [
+            },
             {
-              "title": "OpenAI面临900亿美元算力账单，或加快IPO进程",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkhIRTFKRFRXTldHOU5tVkk2NWVUWDEzcTVaemdQbzVNU3FZcFJZYmRjdkF4eGgzbmh1bC1iMnk3MlRfZS1KOGtqLXlFeVFzRWNjNXA2WmR2LWhOQUpJeTVNdTRNVjB6VFZPaFh3WVhFcHBGR25KZ0JiODJsdVR5aVVR?oc=5",
-              "source": "新浪网"
+              "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+              "source": "Bloomberg.com"
             }
           ]
         }
@@ -639,9 +665,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-24.mp3",
-    "duration": 682.2,
-    "size": 4093056,
-    "chars": 3312
+    "duration": 697.4,
+    "size": 4184496,
+    "chars": 3365
   },
   "stats": {
     "candidates": 120,
@@ -669,5 +695,20 @@
       "part_b": 1
     },
     "overlap": 0.024
+  },
+  "refreshed_at": "2026-12-24T11:34:08+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 10848,
+    "completion_tokens": 1124,
+    "total_tokens": 11972,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 401
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 10592
   }
 }

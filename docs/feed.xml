@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月23日｜OpenAI收紧推理研究审批，三个月暂停41次</title>
+<title>12月24日｜OpenAI恢复EIM-1内部使用，限64个名额</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 10:56:17 +0800</pubDate>
+<description>规则收紧时，先算清合规成本，再谈扩张速度。｜OpenAI恢复EIM-1内部使用，限64个名额</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-24.mp3" length="4093056" type="audio/mpeg"/>
+<itunes:duration>11:22</itunes:duration>
+</item>
+<item>
+<title>12月23日｜OpenAI收紧推理研究审批，三个月暂停41次</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-23.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-23</guid>
 <pubDate>Wed, 23 Dec 2026 10:54:22 +0800</pubDate>
 <description>安全审批不是成本，是模型能持续交付的前提。｜OpenAI收紧推理研究审批，三个月暂停41次</description>
@@ -135,15 +144,6 @@
 <description>价格能换来用户，换不来定价权；能换来订单，换不来护城河。｜OpenAI首晒能耗账本并解散数学团队</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-10.mp3" length="4671072" type="audio/mpeg"/>
 <itunes:duration>12:58</itunes:duration>
-</item>
-<item>
-<title>12月9日｜用户转向低价中国模型，OpenAI与Anthropic承压</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-09.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-09</guid>
-<pubDate>Wed, 09 Dec 2026 14:32:26 +0800</pubDate>
-<description>把定价权交给客户之前，先确认成本结构撑得住一次价格战。｜用户转向低价中国模型，OpenAI与Anthropic承压</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-09.mp3" length="4546944" type="audio/mpeg"/>
-<itunes:duration>12:38</itunes:duration>
 </item>
 </channel>
 </rss>

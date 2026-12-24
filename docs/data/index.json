@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "OpenAI恢复EIM-1内部使用，限64个名额",
+    "quote": "规则收紧时，先算清合规成本，再谈扩张速度。",
+    "duration": 682.2,
+    "audio": "audio/brief-2026-12-24.mp3",
+    "url": "d/2026-12-24.html"
+  },
+  {
     "date": "2026-12-23",
     "title": "OpenAI收紧推理研究审批，三个月暂停41次",
     "quote": "安全审批不是成本，是模型能持续交付的前提。",
@@ -110,13 +118,5 @@
     "duration": 778.5,
     "audio": "audio/brief-2026-12-10.mp3",
     "url": "d/2026-12-10.html"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "用户转向低价中国模型，OpenAI与Anthropic承压",
-    "quote": "把定价权交给客户之前，先确认成本结构撑得住一次价格战。",
-    "duration": 757.8,
-    "audio": "audio/brief-2026-12-09.mp3",
-    "url": "d/2026-12-09.html"
   }
 ]

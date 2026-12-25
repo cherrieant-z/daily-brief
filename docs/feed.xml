@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月24日｜OpenAI恢复EIM-1内部使用，限64个名额</title>
+<title>12月25日｜OpenAI智能体婚礼细节曝光，安全漏洞致实验叫停</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 10:14:42 +0800</pubDate>
+<description>价格是筛选客户的工具，不是讨好所有人的折扣。｜OpenAI智能体婚礼细节曝光，安全漏洞致实验叫停</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-25.mp3" length="4710960" type="audio/mpeg"/>
+<itunes:duration>13:05</itunes:duration>
+</item>
+<item>
+<title>12月24日｜OpenAI恢复EIM-1内部使用，限64个名额</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-24.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-24</guid>
 <pubDate>Thu, 24 Dec 2026 10:56:17 +0800</pubDate>
 <description>规则收紧时，先算清合规成本，再谈扩张速度。｜OpenAI恢复EIM-1内部使用，限64个名额</description>
@@ -135,15 +144,6 @@
 <description>价格定得低，不会让更多人付钱，只会让每次付钱更少。｜OpenAI在上海设全资子公司，指向硬件与供应链</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-11.mp3" length="4851792" type="audio/mpeg"/>
 <itunes:duration>13:29</itunes:duration>
-</item>
-<item>
-<title>12月10日｜OpenAI首晒能耗账本并解散数学团队</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-10.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-10</guid>
-<pubDate>Thu, 10 Dec 2026 18:15:07 +0800</pubDate>
-<description>价格能换来用户，换不来定价权；能换来订单，换不来护城河。｜OpenAI首晒能耗账本并解散数学团队</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-10.mp3" length="4671072" type="audio/mpeg"/>
-<itunes:duration>12:58</itunes:duration>
 </item>
 </channel>
 </rss>

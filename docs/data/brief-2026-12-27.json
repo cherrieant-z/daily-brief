@@ -31,7 +31,8 @@
                 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80YlJWVzc2VnZMNzk5d3ZXbmdvbWNMcDd2ZU1pUGdHQkg1dlFwUXJzLTZ3aEZhRHdsNDQyaGhSYXpybExucE1NUWxuQ2FDcFdGUFdocTFWaGMxUlFmM0oxUmMwbU5LUVJKN3hKRTR6aXk?oc=5",
                 "source": "theoptimist.news"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月27日，FUNDA转述黄仁勋在No Priors播客的表态：英伟达的Nemotron联盟包含Mistral、Perplexity等成员，目标是让美国在AI技术栈每一层取得80%至90%的份额，不止于芯片一层。",
@@ -45,7 +46,8 @@
                 "url": "https://x.com/FundaAI/status/2135639295096750527",
                 "source": "X"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月27日，X平台用户Nic称，英伟达深度学习研究副总裁确认公司有成为前沿AI实验室的野心，并正在扩大相关投入。该表态与260亿美元预算、Nemotron联盟构成同一条动作链。",
@@ -59,7 +61,8 @@
                 "url": "https://x.com/puckrin/status/2134928346366824564",
                 "source": "X"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月27日，万维读者网报道，黄仁勋对Anthropic发起反击，内容包括质疑TPU路线、以开源模型围剿，并提出芯片只租不卖。该报道将英伟达的模型投入与对竞争对手的渠道策略放在同一框架下。",
@@ -73,7 +76,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWeDM1SHFVeldjRVotVjlGVVk5M25ST1I1ZlI3MV9xZXRLTGozWUtsaVAxcjVPczFmUHRaUkZlOGN5UnVIS0FjZngweXVYZjBsUHk2VUIzX0RYMjVT?oc=5",
                 "source": "万维读者网"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -81,7 +85,8 @@
             "text": "芯片厂商自建前沿模型，改变的是议价结构：过去客户为算力付费，模型由第三方提供；现在同一家公司同时掌握算力、模型与分发，采购方在价格与路线上的选择空间收窄。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月27日，财联社报道，Grok Bot用户吐槽额度提前耗尽，马斯克称AI算力成本过高难以承受；同日报道称智能体词元消耗量接近人类的10倍，马斯克预计两三年内达到1000倍。",
@@ -101,13 +106,15 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SeUF1LW42R1dUNzV1RG1IVU93Qy0wb0dVdGtVd2FpeWMxSWc1aXo2V2xZdkVtejh1RmlLOXRDOXpxYm04eGVBRA?oc=5",
                 "source": "财联社"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "对独立经营者，开放权重模型是降低推理成本的现实选项，但供应方同时是算力卖方，模型授权与算力定价可能绑定。后续需观察Nemotron联盟的成员扩容与授权条款，而非只看模型榜单。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -176,7 +183,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
                 "source": "财联社"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月27日，BigGo Finance、news.sbs.co.kr与파이낸셜뉴스同日报道，美国企业涨价已成习惯，可能使3%的通胀水平固化，构成美联储抗通胀的新难题。",
@@ -202,7 +210,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fb2UwYlFxNTl6OUpCWmVRa2hlQzZMU2ZqNjdrMG8ybS1Kd0U2STJ1UWNGdkRVWERsazBxT3lZMmU5TUE1WmtoRDNWUjQzd3Utam1nTGRFOXE?oc=5",
                 "source": "파이낸셜뉴스"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月27日，财联社报道，华尔街对本周美联储加息已形成一致预期；同日Latin Times报道，美联储预测2027年利率维持更高水平，宽松要等到2028年。",
@@ -222,7 +231,8 @@
                 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
                 "source": "Latin Times"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月27日，The Shillong Times报道，受加息担忧影响，黄金与白银价格按周下跌；同日财联社报道，铜价跌至7月以来最低，民主党拿下国会引发市场两项担忧。",
@@ -242,7 +252,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2ekdOd0tGMkFkQ2ptcjN2TGRYaHhQeERnSzFhbjMzZHJfaUZHZWRCc2x5TGo0LXdOb1pGR1o0dm9xM3NVeFc0eA?oc=5",
                 "source": "财联社"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -250,7 +261,8 @@
             "text": "企业把涨价变成习惯，意味着通胀的来源从能源与供应链转向定价行为。对经营者，成本回落不再自动带来利润修复，定价能力比成本控制更能决定明年的现金流。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月27日，StoneX报道，欧元兑美元接近21个月低点，美联储仍可能再加息两次；同日Coinbase机构报告称，加息与量子安全担忧将压制2027年初加密市场。",
@@ -270,13 +282,15 @@
                 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0h5eElONU1yUXlGUWVTeXJGblFTbFJrRkRYdVJpX0V4eWFzckthaFhycWgxTzhGaWlmSlprbDg3T2lENllNaHp5UjBPUGU1QXdtbTF4Vndna3JkREc0T0hubExxd0IwZE4zQmdzSlF4a2ZiWktEUUN3MzZ0bmJ5b2JDdFB6eHFzYnFJdWpRbjR2RExibHZnREIzYUpLSmNOZ1NxbGNma2tZam9sdmxBYTRtZjFPUTk5UDJPZTd1WFpHSVNIUkZGUm5YSzdtRExQUmZV?oc=5",
                 "source": "OneBullEx"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "利率更高更久，直接抬升存货、设备与账期的资金成本。后续需跟踪褐皮书中的消费分化是否扩散到中小企业订单，以及企业涨价行为在下一份PCE数据中是否延续。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -355,103 +369,121 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "国内政策端以稳市与数据要素为抓手：央行提出完善资本市场稳市机制并提供充足流动性，证监会带队赴央行、国资委、金融监管总局协同稳市；国家数据局披露日均词元调用量超1200万亿，半年增长1倍多，2027年将建词元计量计费标准。海外紧缩未止：美联储褐皮书称通胀难降、消费分化、AI投资仍热，机构预计2027年利率仍高，铜价跌至7月以来最低。",
+      "summary": "国内稳市政策进入增量阶段：证监会与央行等将谋划出台更多增量政策，中证协建议完善央行工具配套、支持平准基金稳市能力；国家数据集团110亿元注册资本落地，五家二级公司同日成立。实体端快递年业务量首破2000亿件。海外紧缩重启：美联储加息25个基点，时隔三年多首次，内部预计年内再升息一次；标普500指数创9月以来最长连跌，金银周线走低。",
       "trends": [
         {
-          "label": "稳市协同",
-          "text": "证监会带队分赴央行、国资委、金融监管总局交流，央行同步提出完善资本市场稳市机制、提供充足流动性保障。政策部门联动使稳市从单一工具转为跨部门协同，流动性预期前置。"
+          "label": "增量稳市",
+          "text": "证监会与央行等将谋划出台更多增量政策，中证协建议完善央行工具配套、支持平准基金稳市能力。稳市由表态转向工具配套，平准基金与流动性安排成为增量政策落点。"
         },
         {
-          "label": "词元计价",
-          "text": "国家数据局称日均词元调用量超1200万亿、半年增长1倍多，2027年将建词元计量计费标准体系。计量标准落地后，AI服务定价从包月转向按量结算，成本可核算。"
+          "label": "数据实体化",
+          "text": "国家数据集团注册资本110亿元，五家二级公司同日落地，数据要素运营从平台转向实体产业。叠加日均词元调用量超1200万亿，数据资产计量与交易链条加快成型。"
         },
         {
-          "label": "紧缩延续",
-          "text": "美联储褐皮书称通胀难降、消费分化，机构预计2027年利率仍高、降息推迟至2028年。高利率压制估值与融资成本，企业定价与库存决策转向防御。"
+          "label": "加息重启",
+          "text": "美联储加息25个基点，为三年多来首次，内部预计年内再升息一次。标普500指数创9月以来最长连跌，金银周线走低，高利率重压估值与融资成本。"
         }
       ],
       "briefs": [
         {
-          "title": "央行：完善资本市场稳市机制",
-          "text": "12月26日，财联社报道，央行提出维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。",
+          "title": "证监会与央行等谋划更多增量政策",
+          "text": "12月27日，新浪网报道，中国证监会与央行等将谋划出台更多增量政策，稳市协同由部门交流转向政策落地。",
           "source_ids": [
-            "s124"
+            "s081"
           ],
           "sources": [
             {
-              "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmZGhTaTVaWnN5YVFIMzNHZG1Va0xPRkJsel9kcDJhTkI1OXdDN3hhY1AxUXJDTURteWZtZl9lSmlTa2ZpQTRySQ?oc=5",
-              "source": "财联社"
-            }
-          ]
-        },
-        {
-          "title": "证监会赴三部门协同稳市",
-          "text": "12月26日，新浪网报道，吴清带队分赴央行、国资委、金融监管总局交流，协同稳市并扩大合作范围。",
-          "source_ids": [
-            "s126"
-          ],
-          "sources": [
-            {
-              "title": "吴清带队分赴央行、国资委、金融监管总局交流，协同稳市持续扩大“朋友圈”",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEVvcDlnU2ltenhtbGtsOElkUXVZSUs2bk56RHZrLTN3Q2FuU2k1Q0dTNElYdlVlOXd0RFJVSi0wQmI3ZUpPeU9JZkxzTXh6M2NOSXZoZDdGOU83dm5JRUQ0RnNtT0RLVlN4RnIwbjNyLVFRQkFRc0pxUEszeS0wcDBB?oc=5",
+              "title": "中国证监会与央行等将谋划出台更多增量政策",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOVVJazA3QkdlOGZQclNwUV9ua205UUVzanZacnA5SVZidjExWnpiSm95LV9OSFV3Z0NZdkgwUm5Kc2phVzF6dGV2ZXdzYS1yVFZZUHU1aXYyNEIyWVY3NkxJQi1yeTBhRTBhRjkxX3NPWjFuamRiYWpaaHQtUjA4U2VB?oc=5",
               "source": "新浪网"
             }
           ]
         },
         {
-          "title": "日均词元调用量超1200万亿",
-          "text": "12月26日，凤凰网报道，国家数据局称我国日均词元调用量超1200万亿，半年增长1倍多。",
+          "title": "中证协建议支持平准基金稳市",
+          "text": "12月27日，大河财立方报道，中证协建议完善央行工具配套，支持平准基金稳市能力，并发布涉及国家队持仓的报告。",
           "source_ids": [
-            "s120"
+            "s025",
+            "s047"
           ],
           "sources": [
             {
-              "title": "国家数据局：我国日均词元（Token）调用量超1200万亿，半年增长1倍多",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kYjY0ZENJX2dlUmhNTklKSW90eFFpcGNpeHRQbndJb2V2Y19wTHZHT01pQ3lycmhxU0RsakVIbnBWUjR1dVo4ajZkWEs?oc=5",
-              "source": "凤凰网"
+              "title": "中证协建议：完善央行工具配套 支持平准基金稳市能力",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80M3ZMSC1wQ0VKUkk1a1YyQTdWemVQUGhwRG8ySEdRRjB6RGlHc1VBVjZ4cEoyU2Y3LVZXeGV4UGNuVGFmQld1NnhmaDZVMlFXeGxn?oc=5",
+              "source": "大河财立方"
+            },
+            {
+              "title": "中证协，最新报告！涉及“国家队”持仓",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEd0Z5WFRyRFFlRm5KUnJDbEdjSXV6RXpWZGJzNDg2eWJ4Z3FaZGhObkh4d2FIN0hOd0ZicFpxdFpRbGJacGItekhuUzNBSVI0X2JnT2JMVTItTUswazVHVw?oc=5",
+              "source": "证券之星"
             }
           ]
         },
         {
-          "title": "2027年建词元计量计费标准",
-          "text": "12月26日，中国科技网报道，国家数据局称2027年将加快构建词元计量计费标准体系，拓展词元服务消费。",
+          "title": "国家数据集团110亿元注册资本落地",
+          "text": "12月27日，腾讯新闻报道，国家数据集团注册资本110亿元，五家二级公司同日落地，数据要素运营转向实体产业。",
           "source_ids": [
-            "s128"
+            "s078"
           ],
           "sources": [
             {
-              "title": "国家数据局：2027年我国将加快构建词元计量计费标准体系，拓展词元服务消费",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaFZ4MEVPZXFVR0JNUi1Xdkx4bjJZbU1HZl85S0JXajEtdkNCUEM3TXAtSlc4ZDEwdHlyVkRkUzJMWW5Vcl91aEFVeFRNYWxDbjVEYnpwLUJ0cGZOY0doczVjZGFzMHdMX25PZjUwRks?oc=5",
-              "source": "中国科技网"
+              "title": "110亿元注册资本、五家二级公司同日落地：国家数据集团把数据要素运营做成了实体产业",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xclJfVTAtZU9ya3gwQzl0d0Z3cWRPcnluTFFIcTZpV212N0NNX0o3b19IdWxtREo2cXl6XzNNeFFQUWhmVi0xLV8yejRrcEF3NDBSMGVR?oc=5",
+              "source": "腾讯新闻"
             }
           ]
         },
         {
-          "title": "财政部研究新业态税收政策",
-          "text": "12月27日，财联社报道，财政部称将持续深化财税体制改革，研究完善新产业、新业态相关税收政策。",
+          "title": "快递年业务量首破2000亿件",
+          "text": "12月27日，华龙网报道，我国快递年业务量首次突破2000亿件，物流规模扩张支撑消费与制造业流通效率。",
           "source_ids": [
-            "s109"
+            "s067"
           ],
           "sources": [
             {
-              "title": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fRVpSanRuLXZaaVd4aG4zWXBhYno4em81cDlMd3h5ZUZZVFh2TlFMU0JVaVBfY0lJWWUwQ1pKR05VMGlmNks0VA?oc=5",
+              "title": "从“搬得动”到“运得精” 我国快递年业务量首次突破2000亿件",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVkZzdC1MZjEyVURkTHhBTXBVcldHMHR4TlFzSDhveHI0ZjR3V1dIdGJDUmwwcEQyZFlubW01X0J0aG1aalBDVmk2cXI1Y19hY3laUmtpM3EyYnI0dVVlWk5hSVZ0OVNHOC1FNVdteUtVVHA2YUxJUXA2aw?oc=5",
+              "source": "华龙网"
+            }
+          ]
+        },
+        {
+          "title": "美联储重启加息25个基点",
+          "text": "12月27日，财联社报道，美联储时隔三年多重启加息25个基点，内部预计年内还会升息一次，华尔街预期随之转向。",
+          "source_ids": [
+            "s080",
+            "s079"
+          ],
+          "sources": [
+            {
+              "title": "时隔三年多！美联储重启加息25个基点 内部预计年内还会升息一次",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpOHdXcnQ3VTNaOVJ1d21JeXNvdFpLeGhKalMwSjNkZEFCQkRyRXo5UkhhY3FhMm5lTGxVS2lCVzNqS0s0Q0YxVQ?oc=5",
+              "source": "财联社"
+            },
+            {
+              "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
               "source": "财联社"
             }
           ]
         },
         {
-          "title": "美联储褐皮书：通胀难降",
-          "text": "12月27日，财联社报道，美联储褐皮书显示通胀难降、消费分化，AI投资仍火热。",
+          "title": "标普500创9月以来最长连跌",
+          "text": "12月27日，财联社早报显示，标普500指数创9月以来最长连跌，英伟达业绩全线超预期，金银价格周线走低。",
           "source_ids": [
-            "s064"
+            "s063",
+            "s040"
           ],
           "sources": [
             {
-              "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+              "title": "【早报】英伟达业绩全线超预期，临时CEO最新发声；标普500指数，创9月以来最长连跌；荣盛发展、*ST华幸拉响退市警报",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95NEZzMDhKQnFaanoybjBtbXBiN1pqc1hkNkRkVmNXZHE2UldFSWFWY2o4Rl9BUHUwQk9aSGdCQl92SmljTjkzdg?oc=5",
               "source": "财联社"
+            },
+            {
+              "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
+              "source": "The Shillong Times"
             }
           ]
         }
@@ -536,9 +568,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-27.mp3",
-    "duration": 607.8,
-    "size": 3647088,
-    "chars": 2979
+    "duration": 611.2,
+    "size": 3666960,
+    "chars": 3025
   },
   "stats": {
     "candidates": 120,
@@ -566,5 +598,20 @@
       "part_b": 1
     },
     "overlap": 0.029
+  },
+  "refreshed_at": "2026-12-27T10:42:32+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 9854,
+    "completion_tokens": 1023,
+    "total_tokens": 10877,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 401
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 9470
   }
 }

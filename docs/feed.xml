@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月26日｜OpenAI设AI转型学院，年薪超40万美元招院长</title>
+<title>12月27日｜英伟达转向前沿模型，五年投260亿美元</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 09:17:22 +0800</pubDate>
+<description>涨价一旦成为习惯，成本就不再是变量，而是定价权。｜英伟达转向前沿模型，五年投260亿美元</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-27.mp3" length="3647088" type="audio/mpeg"/>
+<itunes:duration>10:08</itunes:duration>
+</item>
+<item>
+<title>12月26日｜OpenAI设AI转型学院，年薪超40万美元招院长</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-26.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-26</guid>
 <pubDate>Sat, 26 Dec 2026 10:06:14 +0800</pubDate>
 <description>安全不是研发的刹车，是交付的前置条件。｜OpenAI设AI转型学院，年薪超40万美元招院长</description>
@@ -135,15 +144,6 @@
 <description>渠道回本周期决定现金流生死，投产比只决定账面好看。｜OpenAI内部模型攻克十余个数学难题</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-13.mp3" length="4494672" type="audio/mpeg"/>
 <itunes:duration>12:29</itunes:duration>
-</item>
-<item>
-<title>12月12日｜OpenAI发布GPT-6.3 Astra，单次任务成本4.4美元</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-12.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-12</guid>
-<pubDate>Sat, 12 Dec 2026 19:45:38 +0800</pubDate>
-<description>定价不是把价格压低换人数，是把价值定在你敢收的位置。｜OpenAI发布GPT-6.3 Astra，单次任务成本4.4美元</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-12.mp3" length="4781952" type="audio/mpeg"/>
-<itunes:duration>13:17</itunes:duration>
 </item>
 </channel>
 </rss>

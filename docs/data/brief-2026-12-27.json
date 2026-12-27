@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:17:22+08:00",
+  "brief": {
+    "quote": {
+      "text": "涨价一旦成为习惯，成本就不再是变量，而是定价权。",
+      "note": "独立经营者先看自己能否把成本转嫁出去，再决定是否扩张。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "英伟达转向前沿模型，五年投260亿美元",
+        "dek": "12月26日至27日，英伟达披露五年投入260亿美元建设开放权重模型，黄仁勋称公司要成为前沿AI模型公司，并组建含Mistral、Perplexity的Nemotron联盟。",
+        "evolution": [
+          {
+            "text": "12月26日至27日，X平台与theoptimist.news报道，英伟达计划五年投入260亿美元建设开放权重AI模型，投入规模与其芯片业务体量并列披露。报道同时提到Nemotron系列已迭代至第4代，与前沿模型存在差距。",
+            "kind": "fact",
+            "source_ids": [
+              "s014",
+              "s076"
+            ],
+            "sources": [
+              {
+                "title": "Ruben on X: \"Nvidia is spending $26B over 5 years on open-weight AI models. Why would a chip company give models …\"",
+                "url": "https://x.com/rubendominguez/status/2135801360356438180",
+                "source": "X"
+              },
+              {
+                "title": "Jensen Huang Says Nvidia Will Be a Frontier AI Model Company: The 5 Families, Nemotron 4 Gap & NVDA Stakes",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80YlJWVzc2VnZMNzk5d3ZXbmdvbWNMcDd2ZU1pUGdHQkg1dlFwUXJzLTZ3aEZhRHdsNDQyaGhSYXpybExucE1NUWxuQ2FDcFdGUFdocTFWaGMxUlFmM0oxUmMwbU5LUVJKN3hKRTR6aXk?oc=5",
+                "source": "theoptimist.news"
+              }
+            ]
+          },
+          {
+            "text": "12月27日，FUNDA转述黄仁勋在No Priors播客的表态：英伟达的Nemotron联盟包含Mistral、Perplexity等成员，目标是让美国在AI技术栈每一层取得80%至90%的份额，不止于芯片一层。",
+            "kind": "fact",
+            "source_ids": [
+              "s015"
+            ],
+            "sources": [
+              {
+                "title": "FUNDA on X: \"On the No Priors podcast, Jensen Huang said $NVDA's Nemotron coalition with Mistral, Perplexity and …\"",
+                "url": "https://x.com/FundaAI/status/2135639295096750527",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月27日，X平台用户Nic称，英伟达深度学习研究副总裁确认公司有成为前沿AI实验室的野心，并正在扩大相关投入。该表态与260亿美元预算、Nemotron联盟构成同一条动作链。",
+            "kind": "fact",
+            "source_ids": [
+              "s017"
+            ],
+            "sources": [
+              {
+                "title": "Nic on X: \"Wow. Nvidia has ambitions to become a frontier AI lab. Its VP of Deep Learning Research confirmed ra…\"",
+                "url": "https://x.com/puckrin/status/2134928346366824564",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月27日，万维读者网报道，黄仁勋对Anthropic发起反击，内容包括质疑TPU路线、以开源模型围剿，并提出芯片只租不卖。该报道将英伟达的模型投入与对竞争对手的渠道策略放在同一框架下。",
+            "kind": "fact",
+            "source_ids": [
+              "s107"
+            ],
+            "sources": [
+              {
+                "title": "黄仁勋对 Anthropic 发起全面反击：拆台 TPU、开源围剿与芯片只租不卖",
+                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWeDM1SHFVeldjRVotVjlGVVk5M25ST1I1ZlI3MV9xZXRLTGozWUtsaVAxcjVPczFmUHRaUkZlOGN5UnVIS0FjZngweXVYZjBsUHk2VUIzX0RYMjVT?oc=5",
+                "source": "万维读者网"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "芯片厂商自建前沿模型，改变的是议价结构：过去客户为算力付费，模型由第三方提供；现在同一家公司同时掌握算力、模型与分发，采购方在价格与路线上的选择空间收窄。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月27日，财联社报道，Grok Bot用户吐槽额度提前耗尽，马斯克称AI算力成本过高难以承受；同日报道称智能体词元消耗量接近人类的10倍，马斯克预计两三年内达到1000倍。",
+            "kind": "fact",
+            "source_ids": [
+              "s058",
+              "s082"
+            ],
+            "sources": [
+              {
+                "title": "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SeUF1LW42R1dUNzV1RG1IVU93Qy0wb0dVdGtVd2FpeWMxSWc1aXo2V2xZdkVtejh1RmlLOXRDOXpxYm04eGVBRA?oc=5",
+                "source": "财联社"
+              }
+            ]
+          },
+          {
+            "text": "对独立经营者，开放权重模型是降低推理成本的现实选项，但供应方同时是算力卖方，模型授权与算力定价可能绑定。后续需观察Nemotron联盟的成员扩容与授权条款，而非只看模型榜单。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s014",
+          "s015",
+          "s017",
+          "s058",
+          "s076",
+          "s082",
+          "s107"
+        ],
+        "sources": [
+          {
+            "title": "Ruben on X: \"Nvidia is spending $26B over 5 years on open-weight AI models. Why would a chip company give models …\"",
+            "url": "https://x.com/rubendominguez/status/2135801360356438180",
+            "source": "X"
+          },
+          {
+            "title": "FUNDA on X: \"On the No Priors podcast, Jensen Huang said $NVDA's Nemotron coalition with Mistral, Perplexity and …\"",
+            "url": "https://x.com/FundaAI/status/2135639295096750527",
+            "source": "X"
+          },
+          {
+            "title": "Nic on X: \"Wow. Nvidia has ambitions to become a frontier AI lab. Its VP of Deep Learning Research confirmed ra…\"",
+            "url": "https://x.com/puckrin/status/2134928346366824564",
+            "source": "X"
+          },
+          {
+            "title": "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "Jensen Huang Says Nvidia Will Be a Frontier AI Model Company: The 5 Families, Nemotron 4 Gap & NVDA Stakes",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80YlJWVzc2VnZMNzk5d3ZXbmdvbWNMcDd2ZU1pUGdHQkg1dlFwUXJzLTZ3aEZhRHdsNDQyaGhSYXpybExucE1NUWxuQ2FDcFdGUFdocTFWaGMxUlFmM0oxUmMwbU5LUVJKN3hKRTR6aXk?oc=5",
+            "source": "theoptimist.news"
+          },
+          {
+            "title": "智能体词元消耗量接近人类10倍 马斯克：两三年内将达到1000倍 | 环球市场",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SeUF1LW42R1dUNzV1RG1IVU93Qy0wb0dVdGtVd2FpeWMxSWc1aXo2V2xZdkVtejh1RmlLOXRDOXpxYm04eGVBRA?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "黄仁勋对 Anthropic 发起全面反击：拆台 TPU、开源围剿与芯片只租不卖",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWeDM1SHFVeldjRVotVjlGVVk5M25ST1I1ZlI3MV9xZXRLTGozWUtsaVAxcjVPczFmUHRaUkZlOGN5UnVIS0FjZngweXVYZjBsUHk2VUIzX0RYMjVT?oc=5",
+            "source": "万维读者网"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "美联储褐皮书：通胀难降，企业涨价成习惯",
+        "dek": "12月27日，美联储褐皮书显示通胀难降、消费分化、AI投资仍火热；多家外媒报道美国企业已把涨价变成习惯，市场对本周加息定价趋于一致，2027年利率路径指向更高更久。",
+        "evolution": [
+          {
+            "text": "12月27日，财联社报道，美联储褐皮书释放复杂信号：通胀难以回落，消费出现分化，AI相关投资仍然火热。该报告在12月25日核心PCE同比涨幅创三年新高之后发布。",
+            "kind": "fact",
+            "source_ids": [
+              "s064"
+            ],
+            "sources": [
+              {
+                "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+                "source": "财联社"
+              }
+            ]
+          },
+          {
+            "text": "12月27日，BigGo Finance、news.sbs.co.kr与파이낸셜뉴스同日报道，美国企业涨价已成习惯，可能使3%的通胀水平固化，构成美联储抗通胀的新难题。",
+            "kind": "fact",
+            "source_ids": [
+              "s073",
+              "s075",
+              "s089"
+            ],
+            "sources": [
+              {
+                "title": "US Companies' 'Price-Hike Habit' Risks Entrenching 3% Inflation…Fed's Dilemma",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ZExZVVBTX1I4VU15S2NBbGlDUUlWRVpfX2E3UlNYbS16WkMxYkQ1a1hQU25CbFc1MGNiUmxyVWF1NDVtRjBPWFQ3QnR2cDQ4RnFOYzJIcDBrbmhpc0lKUkFWZnNkLUdTZVk1ZWdaYXVRMWF5Z3c?oc=5",
+                "source": "BigGo Finance"
+              },
+              {
+                "title": "U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Inflation Fight",
+                "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzemhiNzdMUEFLWjNsMlhCQlFsMURqUVlsVFc0WjJsaGo0TDBULXBNY0RjQ2hkRk1odi05dkpZVW41ekoyQW9JTWRDQ0tYUEs4STA4czdwdXlCb2Zxb2Izc0tVOUN2T2RESEY0S0dn?oc=5",
+                "source": "news.sbs.co.kr"
+              },
+              {
+                "title": "Corporate Price Hikes Become Habit, Raising Risk Inflation Won't Fall",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fb2UwYlFxNTl6OUpCWmVRa2hlQzZMU2ZqNjdrMG8ybS1Kd0U2STJ1UWNGdkRVWERsazBxT3lZMmU5TUE1WmtoRDNWUjQzd3Utam1nTGRFOXE?oc=5",
+                "source": "파이낸셜뉴스"
+              }
+            ]
+          },
+          {
+            "text": "12月27日，财联社报道，华尔街对本周美联储加息已形成一致预期；同日Latin Times报道，美联储预测2027年利率维持更高水平，宽松要等到2028年。",
+            "kind": "fact",
+            "source_ids": [
+              "s054",
+              "s061"
+            ],
+            "sources": [
+              {
+                "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
+                "source": "财联社"
+              },
+              {
+                "title": "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028",
+                "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
+                "source": "Latin Times"
+              }
+            ]
+          },
+          {
+            "text": "12月27日，The Shillong Times报道，受加息担忧影响，黄金与白银价格按周下跌；同日财联社报道，铜价跌至7月以来最低，民主党拿下国会引发市场两项担忧。",
+            "kind": "fact",
+            "source_ids": [
+              "s020",
+              "s083"
+            ],
+            "sources": [
+              {
+                "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
+                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
+                "source": "The Shillong Times"
+              },
+              {
+                "title": "铜价跌至7月以来最低！民主党拿下国会引发市场两大担忧",
+                "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2ekdOd0tGMkFkQ2ptcjN2TGRYaHhQeERnSzFhbjMzZHJfaUZHZWRCc2x5TGo0LXdOb1pGR1o0dm9xM3NVeFc0eA?oc=5",
+                "source": "财联社"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "企业把涨价变成习惯，意味着通胀的来源从能源与供应链转向定价行为。对经营者，成本回落不再自动带来利润修复，定价能力比成本控制更能决定明年的现金流。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月27日，StoneX报道，欧元兑美元接近21个月低点，美联储仍可能再加息两次；同日Coinbase机构报告称，加息与量子安全担忧将压制2027年初加密市场。",
+            "kind": "fact",
+            "source_ids": [
+              "s086",
+              "s070"
+            ],
+            "sources": [
+              {
+                "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes",
+                "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUc5enJSbEhjR1BIZzBCNXhhX2JRNTZBWEczZGhkMjhvVm5FUmtxN2FaNFJudGdKaE5QU0wyLTBVRkNIdmpaTmdPNU1LT1NkaUlZeU0zS1U1OFZ1eUxmaXFLUkpDVXpIMC1POUNCYU45N2ZJcVpJXzUyWmZDbkJxRGNzNzhTVDhzMnNPNFFkNDBhdWN0VkZWTE1fU2xUc2lzaXFlWDFBVHBjLURIaHgyamVGdjVNNXRKenhZ?oc=5",
+                "source": "www.stonex.com"
+              },
+              {
+                "title": "Coinbase机构报告：美联储加息与量子安全担忧将压制2027年初加密市场",
+                "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0h5eElONU1yUXlGUWVTeXJGblFTbFJrRkRYdVJpX0V4eWFzckthaFhycWgxTzhGaWlmSlprbDg3T2lENllNaHp5UjBPUGU1QXdtbTF4Vndna3JkREc0T0hubExxd0IwZE4zQmdzSlF4a2ZiWktEUUN3MzZ0bmJ5b2JDdFB6eHFzYnFJdWpRbjR2RExibHZnREIzYUpLSmNOZ1NxbGNma2tZam9sdmxBYTRtZjFPUTk5UDJPZTd1WFpHSVNIUkZGUm5YSzdtRExQUmZV?oc=5",
+                "source": "OneBullEx"
+              }
+            ]
+          },
+          {
+            "text": "利率更高更久，直接抬升存货、设备与账期的资金成本。后续需跟踪褐皮书中的消费分化是否扩散到中小企业订单，以及企业涨价行为在下一份PCE数据中是否延续。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s020",
+          "s054",
+          "s061",
+          "s064",
+          "s070",
+          "s073",
+          "s075",
+          "s083",
+          "s086",
+          "s089"
+        ],
+        "sources": [
+          {
+            "title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
+            "source": "The Shillong Times"
+          },
+          {
+            "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
+            "source": "Latin Times"
+          },
+          {
+            "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "Coinbase机构报告：美联储加息与量子安全担忧将压制2027年初加密市场",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0h5eElONU1yUXlGUWVTeXJGblFTbFJrRkRYdVJpX0V4eWFzckthaFhycWgxTzhGaWlmSlprbDg3T2lENllNaHp5UjBPUGU1QXdtbTF4Vndna3JkREc0T0hubExxd0IwZE4zQmdzSlF4a2ZiWktEUUN3MzZ0bmJ5b2JDdFB6eHFzYnFJdWpRbjR2RExibHZnREIzYUpLSmNOZ1NxbGNma2tZam9sdmxBYTRtZjFPUTk5UDJPZTd1WFpHSVNIUkZGUm5YSzdtRExQUmZV?oc=5",
+            "source": "OneBullEx"
+          },
+          {
+            "title": "US Companies' 'Price-Hike Habit' Risks Entrenching 3% Inflation…Fed's Dilemma",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ZExZVVBTX1I4VU15S2NBbGlDUUlWRVpfX2E3UlNYbS16WkMxYkQ1a1hQU25CbFc1MGNiUmxyVWF1NDVtRjBPWFQ3QnR2cDQ4RnFOYzJIcDBrbmhpc0lKUkFWZnNkLUdTZVk1ZWdaYXVRMWF5Z3c?oc=5",
+            "source": "BigGo Finance"
+          },
+          {
+            "title": "U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Inflation Fight",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzemhiNzdMUEFLWjNsMlhCQlFsMURqUVlsVFc0WjJsaGo0TDBULXBNY0RjQ2hkRk1odi05dkpZVW41ekoyQW9JTWRDQ0tYUEs4STA4czdwdXlCb2Zxb2Izc0tVOUN2T2RESEY0S0dn?oc=5",
+            "source": "news.sbs.co.kr"
+          },
+          {
+            "title": "铜价跌至7月以来最低！民主党拿下国会引发市场两大担忧",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2ekdOd0tGMkFkQ2ptcjN2TGRYaHhQeERnSzFhbjMzZHJfaUZHZWRCc2x5TGo0LXdOb1pGR1o0dm9xM3NVeFc0eA?oc=5",
+            "source": "财联社"
+          },
+          {
+            "title": "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUc5enJSbEhjR1BIZzBCNXhhX2JRNTZBWEczZGhkMjhvVm5FUmtxN2FaNFJudGdKaE5QU0wyLTBVRkNIdmpaTmdPNU1LT1NkaUlZeU0zS1U1OFZ1eUxmaXFLUkpDVXpIMC1POUNCYU45N2ZJcVpJXzUyWmZDbkJxRGNzNzhTVDhzMnNPNFFkNDBhdWN0VkZWTE1fU2xUc2lzaXFlWDFBVHBjLURIaHgyamVGdjVNNXRKenhZ?oc=5",
+            "source": "www.stonex.com"
+          },
+          {
+            "title": "Corporate Price Hikes Become Habit, Raising Risk Inflation Won't Fall",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fb2UwYlFxNTl6OUpCWmVRa2hlQzZMU2ZqNjdrMG8ybS1Kd0U2STJ1UWNGdkRVWERsazBxT3lZMmU5TUE1WmtoRDNWUjQzd3Utam1nTGRFOXE?oc=5",
+            "source": "파이낸셜뉴스"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 29422,
+      "completion_tokens": 3254
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "国内政策端以稳市与数据要素为抓手：央行提出完善资本市场稳市机制并提供充足流动性，证监会带队赴央行、国资委、金融监管总局协同稳市；国家数据局披露日均词元调用量超1200万亿，半年增长1倍多，2027年将建词元计量计费标准。海外紧缩未止：美联储褐皮书称通胀难降、消费分化、AI投资仍热，机构预计2027年利率仍高，铜价跌至7月以来最低。",
+      "trends": [
+        {
+          "label": "稳市协同",
+          "text": "证监会带队分赴央行、国资委、金融监管总局交流，央行同步提出完善资本市场稳市机制、提供充足流动性保障。政策部门联动使稳市从单一工具转为跨部门协同，流动性预期前置。"
+        },
+        {
+          "label": "词元计价",
+          "text": "国家数据局称日均词元调用量超1200万亿、半年增长1倍多，2027年将建词元计量计费标准体系。计量标准落地后，AI服务定价从包月转向按量结算，成本可核算。"
+        },
+        {
+          "label": "紧缩延续",
+          "text": "美联储褐皮书称通胀难降、消费分化，机构预计2027年利率仍高、降息推迟至2028年。高利率压制估值与融资成本，企业定价与库存决策转向防御。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "央行：完善资本市场稳市机制",
+          "text": "12月26日，财联社报道，央行提出维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。",
+          "source_ids": [
+            "s124"
+          ],
+          "sources": [
+            {
+              "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmZGhTaTVaWnN5YVFIMzNHZG1Va0xPRkJsel9kcDJhTkI1OXdDN3hhY1AxUXJDTURteWZtZl9lSmlTa2ZpQTRySQ?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "证监会赴三部门协同稳市",
+          "text": "12月26日，新浪网报道，吴清带队分赴央行、国资委、金融监管总局交流，协同稳市并扩大合作范围。",
+          "source_ids": [
+            "s126"
+          ],
+          "sources": [
+            {
+              "title": "吴清带队分赴央行、国资委、金融监管总局交流，协同稳市持续扩大“朋友圈”",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEVvcDlnU2ltenhtbGtsOElkUXVZSUs2bk56RHZrLTN3Q2FuU2k1Q0dTNElYdlVlOXd0RFJVSi0wQmI3ZUpPeU9JZkxzTXh6M2NOSXZoZDdGOU83dm5JRUQ0RnNtT0RLVlN4RnIwbjNyLVFRQkFRc0pxUEszeS0wcDBB?oc=5",
+              "source": "新浪网"
+            }
+          ]
+        },
+        {
+          "title": "日均词元调用量超1200万亿",
+          "text": "12月26日，凤凰网报道，国家数据局称我国日均词元调用量超1200万亿，半年增长1倍多。",
+          "source_ids": [
+            "s120"
+          ],
+          "sources": [
+            {
+              "title": "国家数据局：我国日均词元（Token）调用量超1200万亿，半年增长1倍多",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kYjY0ZENJX2dlUmhNTklKSW90eFFpcGNpeHRQbndJb2V2Y19wTHZHT01pQ3lycmhxU0RsakVIbnBWUjR1dVo4ajZkWEs?oc=5",
+              "source": "凤凰网"
+            }
+          ]
+        },
+        {
+          "title": "2027年建词元计量计费标准",
+          "text": "12月26日，中国科技网报道，国家数据局称2027年将加快构建词元计量计费标准体系，拓展词元服务消费。",
+          "source_ids": [
+            "s128"
+          ],
+          "sources": [
+            {
+              "title": "国家数据局：2027年我国将加快构建词元计量计费标准体系，拓展词元服务消费",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaFZ4MEVPZXFVR0JNUi1Xdkx4bjJZbU1HZl85S0JXajEtdkNCUEM3TXAtSlc4ZDEwdHlyVkRkUzJMWW5Vcl91aEFVeFRNYWxDbjVEYnpwLUJ0cGZOY0doczVjZGFzMHdMX25PZjUwRks?oc=5",
+              "source": "中国科技网"
+            }
+          ]
+        },
+        {
+          "title": "财政部研究新业态税收政策",
+          "text": "12月27日，财联社报道，财政部称将持续深化财税体制改革，研究完善新产业、新业态相关税收政策。",
+          "source_ids": [
+            "s109"
+          ],
+          "sources": [
+            {
+              "title": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fRVpSanRuLXZaaVd4aG4zWXBhYno4em81cDlMd3h5ZUZZVFh2TlFMU0JVaVBfY0lJWWUwQ1pKR05VMGlmNks0VA?oc=5",
+              "source": "财联社"
+            }
+          ]
+        },
+        {
+          "title": "美联储褐皮书：通胀难降",
+          "text": "12月27日，财联社报道，美联储褐皮书显示通胀难降、消费分化，AI投资仍火热。",
+          "source_ids": [
+            "s064"
+          ],
+          "sources": [
+            {
+              "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+              "source": "财联社"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "今日无可核实案例",
+      "one_liner": "素材不足",
+      "acquisition": "素材不足",
+      "delivery": "素材不足",
+      "monetization": "素材不足",
+      "reusable": [
+        "素材不足",
+        "素材不足",
+        "素材不足"
+      ],
+      "source_ids": [],
+      "sources": []
+    },
+    "github": [
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "what": "将任意网站逆向为带类型定义的API客户端，兼容Claude Code、Codex、Cursor与OpenCode。",
+        "tech": "以代理技能形式封装逆向流程，输出类型化客户端，降低手工抓包成本。",
+        "usecase": "需要把无公开接口的站点接入自动化流程的开发者。"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "what": "生成式UI的开放标准，用于让模型输出可渲染的界面描述。",
+        "tech": "以开放标准定义生成式UI协议，前端按规范渲染，模型与界面解耦。",
+        "usecase": "构建由模型驱动界面生成的产品团队。"
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "what": "阿里巴巴规模验证的代码审查工具，采用确定性流水线与混合架构。",
+        "tech": "确定性流水线与模型审查混合，兼顾速度与可复现性。",
+        "usecase": "需要大规模、低误报代码审查的工程团队。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月27日，搜狐网报道，武安钢铁生产调度由打电话转为看数据，装上AI调度系统。",
+            "source_ids": [
+              "s036"
+            ],
+            "sources": [
+              {
+                "title": "从 “打电话” 到 “看数据” 武安钢铁生产调度装上AI“大脑”",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFhxVWNlWWhGSmI0VElCZ1V2UU9ZYU1LYzA0SE5sYUJvcmJiaTg1cGZOU1IxbjNmNTdUNW9IRURXdHQ5dVptRWlaQ2V2dW9NSTBBeUtTQkNqWk5DU3psNFVCLXNwT0UwXy1CdzE0NzdEVWVVLXNtQUJfZXhpTmZZOUdiU1VhR0pvTmdGVQ?oc=5",
+                "source": "搜狐网"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "X",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "TikTok",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      }
+    ],
+    "_overlap": 0.029,
+    "date": "2026-12-27",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-27.mp3",
+    "duration": 607.8,
+    "size": 3647088,
+    "chars": 2979
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 11,
+      "tiktok": 8,
+      "x": 10,
+      "ai": 34,
+      "econ": 24,
+      "macro": 19,
+      "tech": 8,
+      "industry": 6
+    },
+    "github": 15,
+    "x_trends": 0,
+    "youtube": 64,
+    "failures": [],
+    "dropped_seen": 21,
+    "usage": {
+      "prompt_tokens": 29422,
+      "completion_tokens": 3254
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.029
+  }
+}

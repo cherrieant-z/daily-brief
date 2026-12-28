@@ -31,7 +31,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OTDlxRUpTSWU0R2FTeGhFa2lDY1Y2R09iN2NVOUR0REkzdm12SmgzMEVDeTZUcjZhR2ZEcVd5T1FuM1lkTy1JTXdpZ2FxOVNvVXV1b3JzWnhIdlhtYkdj?oc=5",
                 "source": "Longbridge"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月28日，TechCrunch报道，以特朗普名义发给国会共和党人的信息警告，新的芯片出口管制「可能最终字面意义上导致第三次世界大战」，并称该法案会让对台攻击变得不可避免。该信息与特朗普拒签的公开表态同日出现。",
@@ -45,7 +46,8 @@
                 "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
                 "source": "TechCrunch"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月28日，纽约时报中文网以「美国加强芯片管制预计将扩大对华AI领先优势」为题报道，评估该法案生效后对中美AI算力差距的影响。同日e南洋报道，中国AI业者正逐步降低对英伟达依赖，扩大采用华为芯片。",
@@ -65,7 +67,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55cDA3c2o2SHY2MFNJLTV5cVRLR3V1UW50SFBPNnhZbXd4dFBSU0VnVzhHTkVlcjAtNE1uM0Z3bGZna0JlSkdZcnFPNEFDVmU1ZF9waDBLT3ZSaWJGUzFzaVFvaw?oc=5",
                 "source": "e南洋"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月28日，华盛通早报同时记录，SK海力士提前量产HBM4E。该动作与芯片管制立法同日披露，指向存储环节的产能节奏变化。",
@@ -79,7 +82,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1STjVSaVZZcGs0ME03cllpbzQtMlVaUXV5S2cwVXJGZC1uRkd4eElqYjJmRVQ3dTBtWGg2WkxCb1ZwUHlBRG5JM0xQeVAxdGlyU3drYXNrMjNkdmQxOFlLalB3?oc=5",
                 "source": "华盛通"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -87,7 +91,8 @@
             "text": "法案放行与总统公开警告并存，说明管制方向已定、执行尺度仍可谈判。对依赖进口算力的经营者，采购窗口与合规成本的不确定性没有消失，只是从立法环节转移到执行环节。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月28日，日韩股市双双低开，韩国芯片股走低，日产汽车跌超6%。同日A股三大指数集体低开，光刻机板块领跌，沪指开盘跌幅0.26%。",
@@ -113,13 +118,15 @@
                 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dHJUcXNCVElvTEVUR0pqbnBBTEtRemtidU13Y0ZPNEc3eHJteVBES3RtQkx2WG1FUllYYmp4SXBNbVNULXluNVNmNDU2cEdYLThxM3luZjZVSjdtYmVWTFB3?oc=5",
                 "source": "财新"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "后续观察执行细则与许可清单，而非立法文本。若管制按最严口径落地，国产替代与HBM供应节奏将成为2027年一季度算力成本的两个主要变量。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -206,7 +213,8 @@
                 "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNdmdibmtoUDhtb1lGOEtnTVNIRUZvYklsdEZpZjNpMFJJT3RPZ2ZEclNNbmxwdG45QVJ0NjVWa0tyTlhNYUJXcjFMTmhfRWZZbXdGYmhmcVhLdklkUnFzeE1NTE50TnhwOTk2dlRsQUdBOGJuNW5NU01YWElUd1FVcWVJNU1MdTZHYWhFMDhicU5yLXlYZ3pySUdIOU9WZXlXTWh6TTJGVkxGcGpiWnhBdmJkY3ZkdXNBTzcyZTd5b1NHNkpMeGNCSzN3VkRsTFFUenptUEU0WFBKdFdyT0J6SWVXSmVNdC0xYVNPd2tvSGxsU0pNSkR6cWNxRXNkTGt0eXZVWkUxUjAybkZ5MW9WUVhzRGxFMkdwZ182VHZ3ejJKc19hVlNnUUZNT19CWUlod0U0c2RETnVrWUxoTHpuTkMyYXNkR24xSWRfenVNVDlQTklFYzByMkpHWURScERfOThLTlU4Y0EzbEJIN2lLbFdSQklpQ0ZFdXUxME43QUlHTUZ6LWRFMHdEOWJZeUZx?oc=5",
                 "source": "香港01"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月28日，Sahi报道，金价下跌0.5%至每盎司3619.62美元，原因是美元走强与加息预期升温。英为财情同日以「美联储加息预期升温叠加美元走强，金价承压下滑」为题报道同一走势。",
@@ -226,7 +234,8 @@
                 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fbWVld2VEUm1pRVRUR09lc3dNdEsyZTFjMkoyTG9LLVdpS1h6WlVpQUZjWWV5ei1jZE1nMGZTMXZ2NEc0Qkh0ME5NWUowTG0xaVZNU0x3T24tQXYtT091a2ZONEhfVDhTR1lNVTZmTQ?oc=5",
                 "source": "英为财情 Investing.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月28日，Reuters报道，投资者本周关注美联储会议纪要，以结束美股波动的一年。同日Action Forex将美联储的新年课题概括为「驯服通胀」，英为财情称跨年周宏观博弈围绕纪要分歧与全球休市展开。",
@@ -252,7 +261,8 @@
                 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3aFBfQWxTZURIZjdFamdZczhTUHZYOFJRS0I5QW5lYTE1Y2NXRWViaGNNR2E2UjNPSHhxSTg3NURNNmRjSmw4eWpuazZ5QWpIZ3BvZU4yRlh3Vm5OQW92WExQOFI4MjJ0MmNEZEZLeEQ?oc=5",
                 "source": "英为财情 Investing.com"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月28日，香港电台与AASTOCKS报道，日本央行12月会议纪录显示，有委员认为日元汇率波动影响物价。该纪录与美联储纪要同周披露，构成主要央行政策口径的对照。",
@@ -272,7 +282,8 @@
                 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fNkxFdkZ2NzFpblpSX0RKQ2RmZXFmNjMtUU1sMEN4ZUpJM2E1a2dFRzRQcWNmS1JwemFwRnRLd0Z2aFBTSEprVl9FUTdnSGFHOGxxb2g3MW1PMXdWRVphaVRUYXJ0S2R6OVV2VG5lTQ?oc=5",
                 "source": "AASTOCKS.com"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -280,7 +291,8 @@
             "text": "总统公开攻击央行，与市场加息定价同向出现，意味着政策路径的噪音上升。对持有美元负债或以美元计价的经营者，汇率与融资成本的波动区间会先于利率决议扩大。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月28日，KLSE Screener报道，中东战火再起，黄金走低跌破3620美元。同一交易日金价在加息预期与地缘风险两个方向上被同时定价。",
@@ -294,13 +306,15 @@
                 "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQN2JJWUU3ZDdaeFhjQ245ckFxT3dSME5lSnhXOVJEUDlsbUpvQTBMMXc4c0sxMzZWRE5kRFBraVNRLTZGeFc3cU9SSHVuMXljOUNUbVF1Zk5zN0g5eTB0SUtGWWpZTmFUY0JYX0JJZHpLMldST21aTVl1bmVXOEJzTHlDYUc4RlFCZVAwWHdsYk1rOUJYZS1sSEN2QkFNdEVpN1B5bElGMHQ3SzlqdG9Fa2RvdUIzbUZfSFR2ZXBsZjRfZ0lSQm9mQV9sWjBoN2plYThUT1dCSVBDaDMybml4ZXZUVFYxb2VaMU5IekR5aWpxS2ctOHJGMElXY1dmSHdjSGNYWm9ZSmt3MkZlWGc?oc=5",
                 "source": "KLSE Screener"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "本周可核实的观察点是美联储会议纪要中的分歧表述，以及纪要后美元与金价的反应。若纪要确认鹰派占优，2027年一季度再融资窗口的定价将提前收紧。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -385,139 +399,145 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "国内政策端加码稳市与稳增长：证监会等多部门提出加力发挥“国家队”稳市作用，央行明确继续实施适度宽松货币政策，前11月规上工业企业利润同比增长14.8%。海外紧缩预期未退：特朗普称美联储是美国“最大、最危险敌人”，加息预期升温叠加美元走强，金价跌破3620美元。国内AI供给端出现替代动作，中国AI业者扩大采用华为芯片，降低对英伟达依赖。",
+      "summary": "国内政策与数据端出现新增信息：国家统计局最终核实2025年GDP现价总量为1400573亿元，比初步核算减少1306亿元，总量微调不改增长趋势；全国工业和信息化工作会议部署2027年十项重点任务，工信部提出建立保持制造业合理比重投入机制。金融法草案三审稿进一步规范金融产品营销。开盘前三大指数集体低开，沪指跌0.26%，科创50独自留在开盘价下方。海外方面，日本央行委员警告日元贬值可能使物价进一步偏离预期，暂缓加息风险巨大。",
       "trends": [
         {
-          "label": "稳市机制加码",
-          "text": "证监会走访多部委共商稳市并谋划增量政策，多部门提出加力发挥“国家队”稳市作用。政策工具前置，将压低权益市场尾部波动，降低中小经营者股权与融资抵押品的估值波动。"
+          "label": "制造业保比重",
+          "text": "工信部提出建立保持制造业合理比重投入机制，全国工信工作会议部署2027年十项重点任务。政策意在稳住制造业投资与产能利用率，传导至设备更新与工业互联网采购，但需观察地方配套资金落地节奏。"
         },
         {
-          "label": "宽松取向延续",
-          "text": "央行明确继续实施适度宽松货币政策，前11月规上工业企业利润同比增长14.8%。利润修复与流动性宽松并行，传导至企业设备更新与AI相关资本开支，但需求端仍取决于订单。"
+          "label": "金融营销收紧",
+          "text": "金融法草案三审稿进一步规范金融产品营销行为，叠加稳市政策密集释放。营销合规成本上升将压缩中小机构渠道费用，权益市场短期波动受政策托底，但增量资金入场仍取决于盈利预期修复。"
         },
         {
-          "label": "算力替代加速",
-          "text": "中国AI业者扩大采用华为芯片，逐步降低对英伟达依赖；同期美国加强芯片管制被判断将扩大对华AI领先优势。供给约束推动国产算力采购与后训练服务需求上行。"
+          "label": "日元通胀风险",
+          "text": "日本央行委员警告日元贬值可能使物价进一步偏离预期，暂缓加息风险巨大。汇率贬值通过进口成本推升通胀，若日央行被迫收紧，将抬升全球融资成本并压制套息交易与风险资产估值。"
         }
       ],
       "briefs": [
         {
-          "title": "证监会走访多部委谋划稳市增量政策",
-          "text": "12月28日，财新报道，证监会走访多部委共商稳市并谋划增量政策；ThePaper同日报道，证监会等多部门提出加力发挥“国家队”稳市作用。",
+          "title": "2025年GDP最终核实为1400573亿元",
+          "text": "国家统计局公告，经最终核实，2025年GDP现价总量为1400573亿元，比初步核算减少1306亿元。总量微调不改增长趋势，为2027年政策目标设定提供基数。",
           "source_ids": [
-            "s112",
-            "s093"
+            "s036",
+            "s035",
+            "s022"
           ],
           "sources": [
             {
-              "title": "财经早知道｜证监会走访多部委共商稳市，谋划增量政策",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84ZU9lZXJPU2NaRTVOUjRmQ2wxdjl2RjV0WVFpM2UyZGFLU19sSkRHbWo0b3N0Y2gxWUUxV21tbE9Gc0pYVWJWOU5Rc3cyeXN6Z0NNUXlzVHg2R2c2SlFTLVVR?oc=5",
-              "source": "财新"
+              "title": "国家统计局：经最终核实 2025年我国GDP现价总量为1400573亿元",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiVHg4VjNiQ3ZoZVBxay1sckVoTGthUDAyZHllWnY5bWFXQzU1bmRiZkhZUWpWd1doVlYtdGE0ZzlIMThhb0U4Vk11VXI1ai1VOURNdkVMRF9pMlZLMU9wNzBWNFM1enFsV0RfRnRYdDVZdTVsTzNTZy0xYw?oc=5",
+              "source": "央视网"
             },
             {
-              "title": "牛市早报｜证监会等多部门：加力发挥“国家队”稳市作用",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94OGp0aTk5aGNIa3hwbGVITWFpTnhBanF5alRHcmNDdGsxbzVWdnFMdUM2YnNoVVNCQmU4MHUwVGtXbXFJRGZldDIxZFA1QzJfanNXUzlGR3lONjRRVGgxSw?oc=5",
-              "source": "ThePaper.cn"
+              "title": "比初步核算减少1306亿元，2025年中国GDP最终核实数公布",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BRFdLeFdaejd6RU9mYmNtNXJyejg5SWVwS0JrTlVSUFZLMDFHb3RQRHNWSnZuZ3J2X3dqTmp2Ri1iVTU0UTFjOEhtQnVaQk5RZW9xdzgwUng?oc=5",
+              "source": "Jiemian.com"
+            },
+            {
+              "title": "国家统计局关于2025年国内生产总值最终核实的公告",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6dVJSVE16bTg3Y3d6Y2s2VnUyVlBUblZrTDZPLTNiM0dXLXJKdnZUVmZWSXA5NmRfd2ZsN2xBVHVlaFVseEZtQ0pDWTZqTU1xZ1dNQXlXTU92cmJFdldFQ1JlLUI5ZlNRREc0ZQ?oc=5",
+              "source": "中金在线"
             }
           ]
         },
         {
-          "title": "央行：继续实施适度宽松货币政策",
-          "text": "12月28日，证券之星盘前情报称，央行表示要继续实施适度宽松的货币政策；同日披露前11月规上工业企业利润同比增长14.8%。",
+          "title": "工信部将建立制造业合理比重投入机制",
+          "text": "工信部表示将建立保持制造业合理比重投入机制；全国工业和信息化工作会议在京召开，部署2027年十项重点任务。政策指向稳制造业投资与产能调控。",
           "source_ids": [
-            "s097"
+            "s095",
+            "s079"
           ],
           "sources": [
             {
-              "title": "央行：要继续实施适度宽松的货币政策；前11月规上工业企业利润同比增长14.8%丨盘前情报-证券之星",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NZmp5U3NQQ0gtUVhoRmJyLVl1amZKWjF0Z0tRakg4a1dHQ2Y1V1pHYThZNTNTcThyOXM1MEJVZUFCYzA3M0RQNENnaHlTTnpKMXhSTUdvLVNiQkUtOHc?oc=5",
+              "title": "工信部：将建立保持制造业合理比重投入机制",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBcVR1aWpTM1l0ZU5SWFhLSUlybGN5bmFaNFQxT1VoSnV1NmwySTYxR1lmWnNhYlprd1pCcjQ0dkJOWWxqRm5WNWVVX1pGV0F0RnVBS3lidTI3MTBqbG9FQg?oc=5",
+              "source": "信息化观察网"
+            },
+            {
+              "title": "全国工业和信息化工作会议在京召开:部署 2027十项重点任务",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WM3djWUl6endnZGJWa1F4R1NIVFh1WVRVMlJOdU5GZkJVcWdKWEhaem12WDdyRy1FLVhVcms0eFZ6a2dULVIzRmtpS0JhYlhTZXdVNXpsQjNyU09PbWpZSHZQelkyMm1Ra19V?oc=5",
+              "source": "流媒体网"
+            }
+          ]
+        },
+        {
+          "title": "金融法草案三审稿规范金融产品营销",
+          "text": "金融法草案三审稿进一步规范金融产品营销行为。合规要求提高将增加机构渠道与披露成本，中小机构营销费用受压缩，投资者适当性管理趋严。",
+          "source_ids": [
+            "s029"
+          ],
+          "sources": [
+            {
+              "title": "金融法草案三审稿进一步规范金融产品营销行为",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KSFpLLXZ5ZzRPNlFIc0YzXzhaOU1KX0NQdkZnS3pZNWh6TlIycmoteHI3SEl1RzVnVjFQRGhINkNyRVlfeEFybG1FaVR5dVBmWExIS1gxMnMwY1F2dzhRdzZpcWJlRGN1anFrTEpJRTRvSzJV?oc=5",
+              "source": "大河财立方"
+            }
+          ]
+        },
+        {
+          "title": "A股开盘三大指数集体低开",
+          "text": "开盘三大指数集体低开，沪指跌0.26%，光刻机板块领跌；稳市政策密集释放下科创50独自留在开盘价下方。开盘情绪偏弱，政策托底与板块分化并存。",
+          "source_ids": [
+            "s085",
+            "s083",
+            "s073"
+          ],
+          "sources": [
+            {
+              "title": "今日开盘：两市双双低开 沪指跌幅0.26%",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dHJUcXNCVElvTEVUR0pqbnBBTEtRemtidU13Y0ZPNEc3eHJteVBES3RtQkx2WG1FUllYYmp4SXBNbVNULXluNVNmNDU2cEdYLThxM3luZjZVSjdtYmVWTFB3?oc=5",
+              "source": "财新"
+            },
+            {
+              "title": "开盘：三大指数集体低开 光刻机板块领跌",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUJtdmpEdTNaWVZiVnRQbUJLTEFIMHRMTkV0QWFXMUkwcFNLQ2NtZFkyWlJJaVBYLVBfMGxrcTFqd3ltY2pNeGltLTgyNEprSWtsM3FqUE1iQ2FHbFRvV1BVdTlyYUdWbW80LVpfVG9fRmhfbVFLbE0xeGpMd29oYQ?oc=5",
+              "source": "新浪财经"
+            },
+            {
+              "title": "A股开盘速递| 稳市政策密集释放科创50独自留在开盘价下方_短线策略",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aZXZUcDNKVkhRX3V3enlyNTRuQ2k4QmNHendiWE4zb016OGJWRVFKZ2YyNWlBUC11RGI0alBfRjVyYmpnclJwWWxHeFJCT0UyWDBnYks3dm4xdUhlQWVUQw?oc=5",
               "source": "证券之星"
             }
           ]
         },
         {
-          "title": "特朗普称美联储是美国最大敌人",
-          "text": "12月28日，联合早报与Newsmax报道，特朗普称美联储是美国“最大敌人”，危险程度高于中俄；香港01同日引述其称利息支出是头号成本。",
+          "title": "日央行委员警告日元贬值推升通胀",
+          "text": "日本央行会议纪录显示，有委员认为日元汇率波动影响物价，警告物价恐进一步偏离预期，暂缓加息风险巨大。日元贬值通过进口成本传导至通胀。",
           "source_ids": [
-            "s082",
-            "s067",
+            "s078",
+            "s026",
             "s041"
           ],
           "sources": [
             {
-              "title": "特朗普：美联储是美国“最大敌人” 比中俄更危险",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWjBubUxQM0R6eDlYSV9ZNXA3YjItcno1anVUYTdmcXRFTTZXMzFwb0czV1pINENUWmxlRkNPNjBKMU9PTko5UTN0bWxWTDZuSHFzd2dzX0Rsdk1sRTVuM0pQM2l5dkdiR1JZ?oc=5",
-              "source": "联合早报"
+              "title": "日央行会议纪录：有委员认为日圆汇率波动影响物价",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYk5HV1E3eW5RbTFya2dfWWU0S0dqaUE0YVJrYnRYa2lGSjNBUVp3alNSZ1dzQkdtU1lYR1VlbWRJQ2ZyUGk4Qm90bGhnMVI4YVhBLUxKN0ZuYTJ4M3BESTNtUm9fNkF6bzZCeU9EZFMxb29GVTlvdnBXNlpPNlBPLUF0bVRaTTVuQzhmRWs3NWc0TnBDQWpNNTVqZkktMHlTQkVR?oc=5",
+              "source": "香港電台"
             },
             {
-              "title": "Trump: Fed Is America's 'Most Dangerous Enemy'",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRU1ubWcyc081Tzc1VTBUdVVwbFM2RGhjOXlnQ2VKcmcwb3I1dEtXQ0Y1Y1ZYd3hlZFExMUJYWW83eHdtQ1ZkWUFUX0xreGpQUWN6SXJjbFlVNml2THlkRk0zZTBxZU9tZGl2a0dGUzR6X2R3b1ViMF83N0dLTXBQVDdMajNBYlRHc3RGa1lZOA?oc=5",
-              "source": "Newsmax"
+              "title": "日元贬值敲响通胀警钟！日本央行委员警告物价恐进一步偏离预期直言暂缓加息风险巨大_滚动新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QR09iNkJ2RlFGVjFmWDdJeGowa2FUUnlDYmhBdnhrc1B1NnZUUDhkbnYzWTBrbHVIM0k3WVpSUld1Tm14akNTbFQtdmZaaXk2VGdnYVRjZks0WTJxOU9idA?oc=5",
+              "source": "证券之星"
             },
             {
-              "title": "特朗普：美联储是美国的头号敌人 利息支出是头号成本",
-              "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNdmdibmtoUDhtb1lGOEtnTVNIRUZvYklsdEZpZjNpMFJJT3RPZ2ZEclNNbmxwdG45QVJ0NjVWa0tyTlhNYUJXcjFMTmhfRWZZbXdGYmhmcVhLdklkUnFzeE1NTE50TnhwOTk2dlRsQUdBOGJuNW5NU01YWElUd1FVcWVJNU1MdTZHYWhFMDhicU5yLXlYZ3pySUdIOU9WZXlXTWh6TTJGVkxGcGpiWnhBdmJkY3ZkdXNBTzcyZTd5b1NHNkpMeGNCSzN3VkRsTFFUenptUEU0WFBKdFdyT0J6SWVXSmVNdC0xYVNPd2tvSGxsU0pNSkR6cWNxRXNkTGt0eXZVWkUxUjAybkZ5MW9WUVhzRGxFMkdwZ182VHZ3ejJKc19hVlNnUUZNT19CWUlod0U0c2RETnVrWUxoTHpuTkMyYXNkR24xSWRfenVNVDlQTklFYzByMkpHWURScERfOThLTlU4Y0EzbEJIN2lLbFdSQklpQ0ZFdXUxME43QUlHTUZ6LWRFMHdEOWJZeUZx?oc=5",
-              "source": "香港01"
+              "title": "日本央行《审议委员意见摘要》重点提及了围绕日元疲软对通胀影响的讨论",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT3Vaemc4R3VYVDBHcWZseEcyOTJnYnhpTUhvZXhIaGtNU2FCcVB5M2llSDJaWEtfamFBbHN2eW40dzlxcE1teU1KQTNIS2xCbnQzZmhsbzJoVDI0dEtpRk1fX0hNQTlmSnFVTE1GNVVIRkhnOUE0c2dJWF9JV05YNzRUQU43Z0xxY2lhb2w3OVVjVTJOVnVrXy10UnM3SHlQWHgzZjdyV2xNT0hhUnhkZ1l0RnJFVDRvaXAyOUl1YU93aHdSbHZLVktEVThDM0pHN1Q4ak1jUEh5cVZBTDFzVlNNVFZPNVJnbGVHTTZBSEF5WS0tVmc?oc=5",
+              "source": "www.tmgm.com"
             }
           ]
         },
         {
-          "title": "加息预期升温，金价跌破3620美元",
-          "text": "12月28日，Sahi报道金价跌0.5%至每盎司3619.62美元；KLSE Screener同日报道黄金跌破3620美元，英为财情称加息预期升温叠加美元走强。",
+          "title": "央企资产总额迈上百万亿元新台阶",
+          "text": "人民日报海外版报道，央企资产总额迈上百万亿元新台阶，被定位为经济稳定器与压舱石。资产规模扩张强化国有资本在稳增长与产业投资中的托底作用。",
           "source_ids": [
-            "s088",
-            "s069",
-            "s031"
+            "s105"
           ],
           "sources": [
             {
-              "title": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNvVXVCOGFxbWZCVVI4QnpGZE1pdUlxeDVYSmlyNU04ZFJXNWNPZjZjMFBFYzFWaXp1NnBOQXpoNTJQQzJnOXNNSDJzcWhoOEJpbDNhLTZITGFfcHVtd1htMkFrTHduMHMtd3JieXo2aURGbUo2OWZCbDRLcU1hMlE5R1JQYTNTd0lLZF81OWxZcG40ZzdjYnNUcU1FY3ZsOTN4V19tbVRWQQ?oc=5",
-              "source": "Sahi"
-            },
-            {
-              "title": "中东战火再起 黄金走低跌破3620美元",
-              "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQN2JJWUU3ZDdaeFhjQ245ckFxT3dSME5lSnhXOVJEUDlsbUpvQTBMMXc4c0sxMzZWRE5kRFBraVNRLTZGeFc3cU9SSHVuMXljOUNUbVF1Zk5zN0g5eTB0SUtGWWpZTmFUY0JYX0JJZHpLMldST21aTVl1bmVXOEJzTHlDYUc4RlFCZVAwWHdsYk1rOUJYZS1sSEN2QkFNdEVpN1B5bElGMHQ3SzlqdG9Fa2RvdUIzbUZfSFR2ZXBsZjRfZ0lSQm9mQV9sWjBoN2plYThUT1dCSVBDaDMybml4ZXZUVFYxb2VaMU5IekR5aWpxS2ctOHJGMElXY1dmSHdjSGNYWm9ZSmt3MkZlWGc?oc=5",
-              "source": "KLSE Screener"
-            },
-            {
-              "title": "美联储加息预期升温叠加美元走强，金价承压下滑 提供者 Investing.com",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fbWVld2VEUm1pRVRUR09lc3dNdEsyZTFjMkoyTG9LLVdpS1h6WlVpQUZjWWV5ei1jZE1nMGZTMXZ2NEc0Qkh0ME5NWUowTG0xaVZNU0x3T24tQXYtT091a2ZONEhfVDhTR1lNVTZmTQ?oc=5",
-              "source": "英为财情 Investing.com"
-            }
-          ]
-        },
-        {
-          "title": "国家数据集团同日成立5家公司",
-          "text": "12月28日，新浪网报道，国家数据集团同日成立5家公司，注册资本合计110亿元。",
-          "source_ids": [
-            "s068"
-          ],
-          "sources": [
-            {
-              "title": "国家数据集团同日成立5家公司，注册资本合计110亿",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VM3p1QmdPNVBaRVZ1S2JKbkwyckN5c2w4amRUYURfZFN5Q2RVWkprRlN4TS1kbHcyeGV5UUFjZVZjdWhVRVZvb0Vzdw?oc=5",
-              "source": "新浪网"
-            }
-          ]
-        },
-        {
-          "title": "中国AI业者扩大采用华为芯片",
-          "text": "12月28日，e南洋报道，中国AI业者正扩大采用华为芯片，逐步降低对英伟达的依赖；纽约时报中文网同日称美国加强芯片管制预计将扩大对华AI领先优势。",
-          "source_ids": [
-            "s106",
-            "s066"
-          ],
-          "sources": [
-            {
-              "title": "逐步降低对英伟达依赖 中国AI业者扩大采用华为芯片",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55cDA3c2o2SHY2MFNJLTV5cVRLR3V1UW50SFBPNnhZbXd4dFBSU0VnVzhHTkVlcjAtNE1uM0Z3bGZna0JlSkdZcnFPNEFDVmU1ZF9waDBLT3ZSaWJGUzFzaVFvaw?oc=5",
-              "source": "e南洋"
-            },
-            {
-              "title": "美国加强芯片管制预计将扩大对华AI领先优势",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QOU5hcWpFNXcwZVJSLXJsM3YzQV8wTVBaa1NvRlh5ell0TDI0bmNsc21rY21BMk4zZVZydnZxdkVpWFFlNDZvZDdmRG01anIyQkt2Y3V2OXNabE1xR2k0WHRJY0FxVm10SFpFeEhkOEdBaUtX?oc=5",
-              "source": "纽约时报中文网"
+              "title": "人民日报海外版：央企资产总额迈上百万亿元新台阶——经济“稳定器”更稳、“压舱石”更硬",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Kd2d3R1hfRmtPeUlNZGJMRTUyOVJjVVdDOWFCc25CM2c4eHRFZU55MjhjZkEtdjdkQjlsak5RNzRuX1JnOGtrNG50VXdmWXdnMlVxal96RE1pckpGb2F4YzlIMER5a0JPR2dnQ2dCYXVaUQ?oc=5",
+              "source": "国务院国有资产监督管理委员会"
             }
           ]
         }
@@ -676,9 +696,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-28.mp3",
-    "duration": 793.0,
-    "size": 4757760,
-    "chars": 3908
+    "duration": 822.0,
+    "size": 4932144,
+    "chars": 4012
   },
   "stats": {
     "candidates": 120,
@@ -706,5 +726,20 @@
       "part_b": 1
     },
     "overlap": 0.038
+  },
+  "refreshed_at": "2026-12-28T11:03:26+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 11372,
+    "completion_tokens": 726,
+    "total_tokens": 12098,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 10988
   }
 }

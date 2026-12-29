@@ -37,7 +37,8 @@
                 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTRXc05SN0pNLUdHRUhEOXNwc1FfQ2dSMTNTU2F6OUZ5d2NnTVRUT1BWa1dBUzBhaTV3UzlpdS1vaHM0OEpPSkFRZkhPQl9raGF4MVB6RWFBM2lTQmJGbVRMclUyTGlOcmpTblVuWmhaaTdPQzZYZzQta245T0tGSHMxalpXZjBGbzVsa3JkRGpuVy1xTVQxQ01vMTAzRXJQNHN2aXFKa05mRDltajBWb210RnU2Zw?oc=5",
                 "source": "联合早报"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月29日，cnBeta报道，OpenAI与Anthropic前员工公开指责公司下调安全标准，美国四州据此寻求叫停新模型发布。香港01同日以「美国AI巨头惹众怒」为题报道相关争议，称反对声音已从内部扩散到州级监管层面。",
@@ -57,7 +58,8 @@
                 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xWklNaTRGa3Jua1diY18tbmtOSzV2U0xUY0VZMEFSdVpISmM0MlJiQzRJVVp3RkFEWFJ2RWZvQmd1X0lkRGZGWWF0SVJJM2FRY0F1R0tiZW5jZ3hOcG9lUHhsczQ4Sm1iSWFUV2ZhSQ?oc=5",
                 "source": "www.hkcna.hk"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月29日，凤凰网科技与DoNews报道，苹果诉OpenAI窃取商业秘密案获新进展：法院责令OpenAI等被告提交相关文件，同时要求苹果缩小取证范围。该案与安全标准争议同日推进，OpenAI同时面对产品合规与商业秘密两条法律线。",
@@ -77,7 +79,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DS0dXUC1RUktKZkRoYkMxVVF5N1RpYVR5ZkNvLXhVVFlzUmpwWHhjdkxmWWNQQ1pYOExQMUFpNUFxOHF0enBMRTN4NWlWR1Z2dnA5U0xCbFg4Mnc3MHc?oc=5",
                 "source": "DoNews"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月29日，新浪网报道，OpenAI拟明年出售自研芯片Jalapeño，并预计广告收入覆盖全球免费用户成本。长桥证券同日以「OpenAI收入停滞，900亿算力账单谁买单」为题报道其成本结构，显示公司在监管压力上升的同时仍需解决算力支出。",
@@ -103,7 +106,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMzl0b3BXMHd6b2xMUTdCSVJNNXFnSFpnX2xCN1ZpVTRKeVUtSWxQQjJienB6bWVtQ2pxd29aX20zcmZsZDN1Y3prZXZqek5IbUpYOFRmelJvR3pYckpr?oc=5",
                 "source": "Longbridge"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -111,13 +115,15 @@
             "text": "前员工证词把安全投入从技术议题变成组织激励问题：当晋升与发布速度挂钩，安全审查就会被系统性压缩。对采购方而言，供应商的发布节奏不再等于可靠性，合同中的测试记录与责任条款价值上升。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "四州寻求叫停新模型发布，意味着监管手段从立法转向诉讼与禁令。企业客户在选型时需评估供应商的合规风险敞口，单一模型依赖的迁移成本会被重新计价，多供应商备份从成本项变为风险对冲。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月29日，Anthropic测试收集Claude Desktop用户数据以识别转售，同期OpenAI在苹果案中被要求提交文件。两家头部公司在同一天分别面对数据使用与商业秘密审查，说明合规审查已覆盖模型、数据与商业行为三个层面。",
@@ -137,7 +143,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sbzVsdUxCcG81Rkk4UE5EcHJMUTZhZ2Jhd2pITWQ1VWFhNEhTczhzMHRpTlg0SEo1TnRRQlBOWE9nX084TWFGV1RLdG4?oc=5",
                 "source": "凤凰网科技"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -230,7 +237,8 @@
                 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQUQxbzVGQ2Vmb01hR0pENWthYWo2ZW9VUUEydlJaSXRkU1hIOXF2MGxRaXJVeDUzWlBNMlNqcUhsN1puVjhJam1aQTRnSkR2dTdac2F3bHlmV1NqNzhNQ2FmdVd6aTRDajl4SC1YVQ?oc=5",
                 "source": "联合早报"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月29日，证券之星报道，摩根士丹利预警美联储在春季前或连续加息三次，并称AI巨头现金流将成为2027年美股最大考验。汇通财经同日报道，高盛判断2027年美联储只会再加息一次，并预计11月降息，两家机构对同一政策路径给出相反结论。",
@@ -250,7 +258,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJLUZnRFg3blA5dm9FRXFHTl9hVU5vdlhLQzU5Uk9vYXlwRG9NR1ZhY1ZtTV9hT252UEFiczRUenNnbjFZM1JEUGNpT29aS1g0b212em42N1V0TVE?oc=5",
                 "source": "汇通财经"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月29日，VT Markets与新唐人电视台报道，欧元创2015年以来最大年度跌幅，欧元兑美元创新低，原因是美欧货币政策方向分化。Moomoo同日报道，美联储加息预期支撑美债收益率破5%，黄金价格在3600美元附近高位震荡。",
@@ -276,7 +285,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83UE1GX2NBQ0xSbjRfa0tfMXZRb0sxeDVqdmN3MFFIY1Z4TU8zQzl0Vk1HQUVvQXh6RGR0RVBIbEN1WUdGOGdDQmU2Qzl5cEhLWHMzOXc0TVJzQ3Zm?oc=5",
                 "source": "Moomoo"
               }
-            ]
+            ],
+            "refs": []
           },
           {
             "text": "12月29日，汇通财经报道，现货黄金再测3600美元关口，特朗普周日再次批评美联储。BigGo Finance同日报道，达拉斯联储价格信号与1月加息概率上升，使可负担性成为2027年展望的核心变量，市场等待美联储会议纪要提供利率线索。",
@@ -302,7 +312,8 @@
                 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDhIdncxYXN4X1NBcnluWEhLVFM5VVAwTl8yUHVrUkxIZXhsd3pjamN6MXlCa2FBSThLOUVyOEo0cG1VREhnZXRSbktlbkc2VG91bl9uRU53R2pQTUZRZnRucDhGcXNTOGdsYktzbXJkTlpzWWE0T25TMW4yMmdOZW9FdmlJWEpMbk0wYi11aXJwcXJnNUNjM0RuRzNhNW96RXNId3k0TlRjT2tmNFRKb1RHS0NxQmhtQkhHc2F4aU5JeE1TTHJJb0ZRSTlyQW1SV1R1T3VJTUxQMzTSAeABQVVfeXFMT3dMRVZtNnhfVEhFZzFzMVhJUldURlJWLWsyc3dUWWRpRGNldXd4RVplZzFkaF9YNFlCWFEwanRwUkZuM2lFeFdkMFBsalpOVzAyZU1TM2ttYzdLU3otSFVxVlljVEhobDZGWFlvTm9sU2dXUmZjMk9henlqMy1xLVY4b1RGLU5Pcmt6TmZzb0lhSVJRbi03d0kxa3hhcThtOU5wamxsbzJMdTZ5T3BTc05SaXJzdXc3dl9kSGpPbDZSZk5rSm9DX1BMTm0tT3lySVVUMk0wV3F4ckRGa3lsa1I?oc=5",
                 "source": "The Economic Times"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "context": [
@@ -310,13 +321,15 @@
             "text": "贸易逆差创新高与加息预期并存，意味着美元走强同时削弱出口竞争力。对以美元结算的进口型经营者，汇率与融资成本将同步上行；对出口型经营者，价格优势被汇率抵消，报价周期需要缩短。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "两家机构对2027年路径给出相反判断，说明市场对政策拐点的定价尚未收敛。依赖利率假设做预算的经营者应准备两套现金流情景，而不是押注单一方向，尤其在高债务叠加高利率的环境下。",
             "kind": "judgment",
             "source_ids": [],
-            "sources": []
+            "sources": [],
+            "refs": []
           },
           {
             "text": "12月29日，汇通财经报道加拿大央行加息或近尾声，通胀回落削弱紧缩预期；同日大纪元报道澳大利亚对中国钢材祭出最高45%关税。主要经济体政策方向分化，跨境采购与定价需按区域分别建模。",
@@ -336,7 +349,8 @@
                 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SMTJxazZNZ1ZoR2s0UEJhOWxTOThDOC01dE43YTZiNjlUR1pkVzR3ZU1DY2NSTjliRFJNLTlSSkFYV0gyY1A5ck15T3l5RTVfSWVjUGRQQVc4T3pqeWJsdlRB0gFnQVVfeXFMT3FVRDdybGtNbGo4VVhDNzVjUno5a1k5ZWFJUTB0eEFPZU1PZ2NQNm1CUnNub19XT0ZpazFIRFJiVE1pdUNra2pBZjVueVFzTmxnSTR2cmpzZjRhYzRVUTRob3VlQXh2RQ?oc=5",
                 "source": "大紀元"
               }
-            ]
+            ],
+            "refs": []
           }
         ],
         "downgrade_note": "",
@@ -421,109 +435,103 @@
       "part_b": 1
     },
     "macro": {
-      "summary": "12月29日，美国商品贸易逆差11月升至1627亿美元创历史新高，欧元创2015年以来最大年度跌幅，美债收益率破5%，金价在3600美元附近盘整。大摩预计美联储春季前或连续加息三次，高盛则预计2027年只再加息一次并在11月降息，机构对加息路径分歧扩大。国内方面，机构预计2027年GDP增长5%，内需仍是主力；财政部部长蓝佛安就财政科学管理提出重点任务，上海推动人工智能与网络安全产业融合。",
+      "summary": "12月29日，特朗普拟于1月1日将加拿大汽车及零组件关税上调至50%，较现行25%翻倍，北美汽车供应链成本面临跳升。美国11月商品贸易逆差1627亿美元创历史新高，AI投资热潮推高进口，美债收益率破5%，金价在3600美元附近盘整。国内方面，平安证券判断货币政策保持适度宽松，银行体系功能定位明确；前11个月物流供给规模平稳增长，机构预计2027年GDP增长5%。",
       "trends": [
         {
-          "label": "加息路径分歧",
-          "text": "大摩预计美联储春季前连续加息三次，高盛预计2027年仅再加息一次并在11月降息。美债收益率破5%，金价在3600美元附近盘整，融资成本与资产定价的分歧将传导至企业估值。"
+          "label": "关税再度加码",
+          "text": "加拿大汽车及零组件关税拟自1月1日起由25%升至50%，北美整车与零部件采购成本同步抬升。关税落地节奏与豁免范围，将决定出口型车企的订单转移与库存前置安排。"
         },
         {
-          "label": "贸易逆差扩大",
-          "text": "美国11月商品贸易逆差升至1627亿美元创历史新高，欧元创2015年以来最大年度跌幅。美元强势与关税壁垒并行，出口型经营者的汇率与订单成本同步承压。"
+          "label": "宽松取向延续",
+          "text": "平安证券判断货币政策保持适度宽松，银行体系功能定位明确。流动性维持充裕，信贷投放向实体倾斜，融资成本下行预期支撑基建与制造业的中长期投资安排。"
         },
         {
-          "label": "AI安全收紧",
-          "text": "OpenAI与Anthropic前员工指两家公司为赶发新品降低安全标准，美国四州寻求叫停新模型发布。合规审查成本上升，模型发布节奏与采购决策将因此延后。"
+          "label": "算力硬件突围",
+          "text": "摩尔线程发布MTT S6000旗舰GPU，AI算力提升至前代3倍，国产GPU开始向大模型训练环节渗透。算力供给多元化推进，训练集群采购的议价空间与交付周期有望改善。"
         }
       ],
       "briefs": [
         {
-          "title": "美国11月商品贸易逆差创历史新高",
-          "text": "12月29日，联合早报报道，美国11月商品贸易逆差达到1627亿美元，再创历史新高，进口与出口缺口同步扩大。",
+          "title": "特朗普拟元旦将加拿大汽车关税提至50%",
+          "text": "12月29日，FX168财经报道，特朗普或于1月1日将加拿大汽车及零组件关税由25%提高至50%。北美整车与零部件成本将同步抬升，出口型车企需重排订单与库存。",
           "source_ids": [
-            "s029"
+            "s026"
           ],
           "sources": [
             {
-              "title": "美国商品贸易逆差11月再创新高 达到1627亿美元",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQUQxbzVGQ2Vmb01hR0pENWthYWo2ZW9VUUEydlJaSXRkU1hIOXF2MGxRaXJVeDUzWlBNMlNqcUhsN1puVjhJam1aQTRnSkR2dTdac2F3bHlmV1NqNzhNQ2FmdVd6aTRDajl4SC1YVQ?oc=5",
-              "source": "联合早报"
+              "title": "小心美加贸易战再升温！特朗普或于1月1日将加拿大汽车及零部件关税提高至50%",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HQ1cwMEJGMWJfbDd3RHY3OThtb1FUckRjSThWTjFQTVZlRnUtSVhqOFM3Nl9URmFJQlMwenlpdjFSTUVnVEZYdjhsYlFDNnZjdVNLYkpPZFk1OTJkdmtXUEd0N09HUUcxbzBiNlhpM3dILWRCWEVTdw?oc=5",
+              "source": "FX168财经"
             }
           ]
         },
         {
-          "title": "大摩预计美联储春季前或连续加息三次",
-          "text": "12月29日，证券之星报道，大摩预警美联储在春季前或连续加息三次，并称AI巨头现金流将成为2027年美股最大考验。",
+          "title": "平安证券：货币政策保持适度宽松",
+          "text": "12月29日，财中社报道，平安证券认为货币政策保持适度宽松，银行体系功能定位明确。流动性环境延续充裕，实体融资成本下行预期得到强化。",
           "source_ids": [
-            "s027"
-          ],
-          "sources": [
-            {
-              "title": "大摩预警：美联储春季前或连续加息三次！AI巨头现金流将成为2027年美股最大考验_滚动新闻_财经",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pVjRVTS0xYkhZbFJINTVjcnh0Y29RenVva3NKSC1fSTVMMHloSUo3RTFMeUUtcmZ3N3k3bEtSTTBYTzByM3ZNSHFyV2pUTHNqT19sRGthcEEycnVIay1MVQ?oc=5",
-              "source": "证券之星"
-            }
-          ]
-        },
-        {
-          "title": "高盛预计2027年美联储仅再加息一次",
-          "text": "12月29日，汇通财经报道，高盛预计2027年美联储只会再加息一次，并可能在11月降息，与债市定价形成对立。",
-          "source_ids": [
-            "s033"
-          ],
-          "sources": [
-            {
-              "title": "高盛公然叫板债市：2027年美联储只会再加息一次，11月就降息？",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJLUZnRFg3blA5dm9FRXFHTl9hVU5vdlhLQzU5Uk9vYXlwRG9NR1ZhY1ZtTV9hT252UEFiczRUenNnbjFZM1JEUGNpT29aS1g0b212em42N1V0TVE?oc=5",
-              "source": "汇通财经"
-            }
-          ]
-        },
-        {
-          "title": "欧元创2015年以来最大年度跌幅",
-          "text": "12月29日，VT Markets报道，欧元创2015年以来最大年度跌幅；新唐人同日报道，美欧货币政策分化，欧元兑美元创新低。",
-          "source_ids": [
-            "s026",
             "s059"
           ],
           "sources": [
             {
-              "title": "欧元创2015年以来最大年度跌幅",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2FnbEw0Q2YwM2FTNXNMUXQ1V0xsbUsydlNhUFU4Uy02UDdKRU9MN1hzX1pKWkJxWVJ2Z2RrNzNyRXUzaWFPeTFzUGhhOGh2cFdIcFpTR0JMcURyYzl0M2lLd255Zlp2SHZoMFBPcHVZUkFPNGN2S1NQVGJCXzJOdEhlOUU?oc=5",
-              "source": "VT Markets"
-            },
-            {
-              "title": "【財經簡訊】美歐貨幣政策不同 歐元兌美元創新低",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15a25aSTFWYjBobW5Nb2dzTUh4b2NpbTJKRVlheWxGcVFGeXd6SXZfSk14cUFRV296X2R6eXpHdlMwcURNdWRkYWg1S3h5Q3l5eEI4S2V4WkI5VG1sM0NBT9IBZkFVX3lxTE52N2M0NElEaW15eVk3bHdDU3hvcnhOa0NqeE5IQnFweXhQLUxOYXlyaHg3dlpLbDVmYjdZN0RfYzNib3VzUHNNU095dnlLdWhYYUtRUHFWSnh3QXVMVHNqdGh4RGhyZw?oc=5",
-              "source": "新唐人電視台"
+              "title": "平安证券：货币政策保持适度宽松 银行体系功能定位明确",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1McTdlY3lMMTdoR1g4QjRQRjJDc0FUQms3WDdaUEhocjBmR3d1aHNJaU1UVUROWXpnMFpmNzk0amxSR0NrdURkQVZ1NW9aMFp1X0x2eUJfS3g3T3o2YUxTRmV5MFU?oc=5",
+              "source": "财中社"
             }
           ]
         },
         {
-          "title": "机构预计我国明年GDP增长5%",
-          "text": "12月29日，KLSE Screener报道，机构预计内需仍是增长主力，我国2027年GDP料增5%。",
+          "title": "前11个月我国物流供给规模平稳增长",
+          "text": "12月29日，21财经报道，前11个月我国物流供给规模保持平稳增长。物流运行平稳为年末生产与消费循环提供支撑，运价与仓储利用率是后续观察点。",
           "source_ids": [
-            "s023"
+            "s110"
           ],
           "sources": [
             {
-              "title": "内需仍增长主力 我国明年GDP料增5%",
-              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd2J6VXlZcnZPTUN3US1nejFKS0pxRDZQZTlLNFRYN0laczJGaGZsSlJKTjVKd1pBdEJSSmhNZHhCOFFUSXZ4Z2RDbWstaDhZeEZHd1VBMGZmRHBpLXdmdnFuWm5sUHNGYXdUOUx3UVJPczU5dEx5em5CUDNZdVc3OWo5eGtncGtTc2NDTVJmZkxwd3UyRmVyaEx4NXEyOTF1TWZTU0ZoTG14R0thYjJneWI3X1hvaTVJNFJLdzlPNzNFLXk0YURseVgwNUNGS1lSVW90bFpRbWlfVGI4TmNIbnNzUG9EQ3RSYnpneHFTSWRpS3NqVl9qbDlNbVBXcGY4Mnc?oc=5",
-              "source": "KLSE Screener"
+              "title": "前11个月我国物流供给规模平稳增长",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVdoYk1GVXdOQVNqcXpScktaNVpBMmZ4bTJKQk5Pc0xISHU5WThRdFdCcFVfdzg0cmtuZklLWlQzVDc4MFlvdWRsb0pLZGZIeUN0dWluNlZtekRnSllHNkJRRUtJOHlfT203cFNvSVVlWE12eURnT1ZmT2Z0d1R6bDN0MnNNVjZuUGN5bw?oc=5",
+              "source": "21财经"
             }
           ]
         },
         {
-          "title": "财政部部长蓝佛安提财政科学管理重点任务",
-          "text": "12月29日，Jiemian.com报道，财政部部长蓝佛安就财政科学管理发声，提出多项重点任务。",
+          "title": "摩尔线程发布MTT S6000旗舰GPU",
+          "text": "12月29日，国产GPU厂商摩尔线程发布MTT S6000旗舰GPU，AI算力提升至前代3倍。国产算力供给扩容，训练环节的采购选择与成本结构随之变化。",
           "source_ids": [
-            "s079"
+            "s052"
           ],
           "sources": [
             {
-              "title": "事关财政科学管理！财政部部长蓝佛安发声，提到这些重点任务",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lc3o2dVVfemJYNVd5aW40OXVFcTVnanhCRUozVHVvc29sWThWQS1TRXdRZkFKblJSQXJaOC11aGRPbGo3aXNNd1JFT1c5NTlHanFPVUdHcXU?oc=5",
-              "source": "Jiemian.com"
+              "title": "摩尔线程MTT S6000旗舰GPU发布 AI算力提升至前代3倍",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JbnRzZFJrRklvdHRremlGak5xTl9uOUhUWXdDY0FEa2Z5R1h0R3NfVVBJMzRBR2RRQ0tNTnllOGtFQ2NXTmRZaHNBSkE?oc=5",
+              "source": "www.itsdw.cn"
+            }
+          ]
+        },
+        {
+          "title": "美国11月商品贸易逆差1627亿美元",
+          "text": "12月29日，21财经报道，AI投资热潮推高进口，美国11月商品贸易逆差升至1627亿美元，创历史新高。进口扩张与出口缺口并存，美元与关税压力延续。",
+          "source_ids": [
+            "s040"
+          ],
+          "sources": [
+            {
+              "title": "AI投资热潮推高进口 美国11月商品贸易逆差创历史新高",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV0ZWZkk3MUd2NmlyZ0gwMFZYUnFVRXFpRHl2SEhSNEhLRDFtLXQyVHRqNWFYSUpaVWJmUDdidEdDc1F3dW1KYnhuWi03WHZhYUU0TGxZZ1hVV1JzYzc2TzFjR0hRUHRSV0pETWlsQjNjczRrYkx3X0IzMF9IdHlQTW5Yd0poOTlOVC1ydg?oc=5",
+              "source": "21财经"
+            }
+          ]
+        },
+        {
+          "title": "金价在3600美元附近盘整",
+          "text": "12月29日，证券之星报道，金价在3600美元附近盘整，分析师称美联储加息空间有限。加息预期与避险需求相互对冲，贵金属定价进入高位震荡区间。",
+          "source_ids": [
+            "s058"
+          ],
+          "sources": [
+            {
+              "title": "金价3600美元附近盘整分析师称美联储加息空间有限_公司新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQ25paWVaTExCX0dEWDJZLUFrVUZlM1VPNEl5NndXRF9wdlh2NUxGZHZ1YlMtQ3hWMi12RHo1MU5IV3dRamNkMmlxQ19qa0Z6WUFJcjlYNDRWdTZTTFliVw?oc=5",
+              "source": "证券之星"
             }
           ]
         }
@@ -723,9 +731,9 @@
   },
   "audio": {
     "url": "audio/brief-2026-12-29.mp3",
-    "duration": 815.5,
-    "size": 4892832,
-    "chars": 4165
+    "duration": 847.7,
+    "size": 5086080,
+    "chars": 4271
   },
   "stats": {
     "candidates": 120,
@@ -753,5 +761,20 @@
       "part_b": 1
     },
     "overlap": 0.026
+  },
+  "refreshed_at": "2026-12-29T12:47:29+08:00",
+  "refresh_usage": {
+    "prompt_tokens": 10344,
+    "completion_tokens": 694,
+    "total_tokens": 11038,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 10088
   }
 }

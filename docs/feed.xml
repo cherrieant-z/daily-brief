@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月28日｜特朗普拒签芯片管制法案，称将损害中美关系</title>
+<title>12月29日｜前研究员指OpenAI与Anthropic为抢发降安全标准</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 12:10:26 +0800</pubDate>
+<description>安全标准不是成本项，是交付能力的定价权。｜前研究员指OpenAI与Anthropic为抢发降安全标准</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-29.mp3" length="4892832" type="audio/mpeg"/>
+<itunes:duration>13:36</itunes:duration>
+</item>
+<item>
+<title>12月28日｜特朗普拒签芯片管制法案，称将损害中美关系</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-28.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-28</guid>
 <pubDate>Mon, 28 Dec 2026 09:59:53 +0800</pubDate>
 <description>能长期活下来的生意，靠的是把不确定变成可定价的条款。｜特朗普拒签芯片管制法案，称将损害中美关系</description>
@@ -135,15 +144,6 @@
 <description>客户第二次付款的难易，比订阅制更能说明产品是否成立。｜OpenAI提议设联邦AI监管机构，最强系统须过安全检查点</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-15.mp3" length="4702608" type="audio/mpeg"/>
 <itunes:duration>13:04</itunes:duration>
-</item>
-<item>
-<title>12月14日｜韩国推出免费本土AI服务，覆盖手机与电视</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-14.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-14</guid>
-<pubDate>Mon, 14 Dec 2026 17:54:47 +0800</pubDate>
-<description>免费的是入口，收费的是信任；入口可以换，信任只能自己建。｜韩国推出免费本土AI服务，覆盖手机与电视</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-14.mp3" length="4417632" type="audio/mpeg"/>
-<itunes:duration>12:16</itunes:duration>
 </item>
 </channel>
 </rss>

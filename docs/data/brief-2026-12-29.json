@@ -1,0 +1,757 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:10:26+08:00",
+  "brief": {
+    "quote": {
+      "text": "安全标准不是成本项，是交付能力的定价权。",
+      "note": "客户会为可验证的可靠性付溢价，为赶工省下的测试费最终由创始人自己承担。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "前研究员指OpenAI与Anthropic为抢发降安全标准",
+        "dek": "12月29日，OpenAI与Anthropic前研究员证词曝光，指两家公司为赶推新模型压缩安全测试，质疑安全影响晋升；美国四州据此寻求叫停新模型发布，法院同日要求OpenAI在苹果商业秘密案中提交文件。",
+        "evolution": [
+          {
+            "text": "12月29日，ChainCatcher与TradingView报道，OpenAI、Anthropic前研究员证词曝光，指两家公司为抢发新模型降低安全标准，并称内部质疑模型安全会影响晋升。联合早报同日以英文报道同一指控，称研究员认为AI巨头在赶推新品中下调了安全标准。",
+            "kind": "fact",
+            "source_ids": [
+              "s124",
+              "s103",
+              "s119"
+            ],
+            "sources": [
+              {
+                "title": "Anthropic、OpenAI 前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升",
+                "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16a19USlpPVW9laU9sR0N4ZzRSbWZxYy1iVTY3aEpRWUpfVmpiOVp6eFFFMVEzMEt2VnhSLV9oOXBOQ2hzSHE1aDZvOFNqNVVFUGtOUjVfcw?oc=5",
+                "source": "ChainCatcher"
+              },
+              {
+                "title": "AI巨头被曝压缩安全测试，前员工指OpenAI、Anthropic为赶进度放宽标准",
+                "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUmRwWTRVcEF5aDdUS25BYjdxUGIxM0RMTm9XY0xSNmdoMlVTWjFCeWczVU5BNWt5Nm9UM08wYXdwLXJZQ0tqeVhNWGs0VHpXQ2VTS2RvSjdpZ3dwRENFRlRoWkZtemM?oc=5",
+                "source": "TradingView"
+              },
+              {
+                "title": "AI giants lowered safety standards in rush to launch new products, researchers say",
+                "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTRXc05SN0pNLUdHRUhEOXNwc1FfQ2dSMTNTU2F6OUZ5d2NnTVRUT1BWa1dBUzBhaTV3UzlpdS1vaHM0OEpPSkFRZkhPQl9raGF4MVB6RWFBM2lTQmJGbVRMclUyTGlOcmpTblVuWmhaaTdPQzZYZzQta245T0tGSHMxalpXZjBGbzVsa3JkRGpuVy1xTVQxQ01vMTAzRXJQNHN2aXFKa05mRDltajBWb210RnU2Zw?oc=5",
+                "source": "联合早报"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，cnBeta报道，OpenAI与Anthropic前员工公开指责公司下调安全标准，美国四州据此寻求叫停新模型发布。香港01同日以「美国AI巨头惹众怒」为题报道相关争议，称反对声音已从内部扩散到州级监管层面。",
+            "kind": "fact",
+            "source_ids": [
+              "s084",
+              "s118"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI与Anthropic前员工指责公司下调安全标准美国四州寻求叫停新模型发布- AI 人工智能",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNEk4cmd1cnZlSEs0NGVMdEVmMTRCMUNsT0FvZnNmWk92bGFid1BmQno4bmlTMzBoNkMxQXNmY2NoQnhyMG1tMkdTT0ZHR2dYWnJTUkVOcHV1VkJPWlQwQQ?oc=5",
+                "source": "cnBeta.COM"
+              },
+              {
+                "title": "美国AI巨头惹众怒，一场反对“赛博独裁”的战争打响",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xWklNaTRGa3Jua1diY18tbmtOSzV2U0xUY0VZMEFSdVpISmM0MlJiQzRJVVp3RkFEWFJ2RWZvQmd1X0lkRGZGWWF0SVJJM2FRY0F1R0tiZW5jZ3hOcG9lUHhsczQ4Sm1iSWFUV2ZhSQ?oc=5",
+                "source": "www.hkcna.hk"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，凤凰网科技与DoNews报道，苹果诉OpenAI窃取商业秘密案获新进展：法院责令OpenAI等被告提交相关文件，同时要求苹果缩小取证范围。该案与安全标准争议同日推进，OpenAI同时面对产品合规与商业秘密两条法律线。",
+            "kind": "fact",
+            "source_ids": [
+              "s089",
+              "s092"
+            ],
+            "sources": [
+              {
+                "title": "苹果诉OpenAI窃取商业秘密案新进展：法院要求OpenAI提交相关文件，苹果需缩小取证范围",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sbzVsdUxCcG81Rkk4UE5EcHJMUTZhZ2Jhd2pITWQ1VWFhNEhTczhzMHRpTlg0SEo1TnRRQlBOWE9nX084TWFGV1RLdG4?oc=5",
+                "source": "凤凰网科技"
+              },
+              {
+                "title": "苹果诉OpenAI商业秘密案获法院部分支持",
+                "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DS0dXUC1RUktKZkRoYkMxVVF5N1RpYVR5ZkNvLXhVVFlzUmpwWHhjdkxmWWNQQ1pYOExQMUFpNUFxOHF0enBMRTN4NWlWR1Z2dnA5U0xCbFg4Mnc3MHc?oc=5",
+                "source": "DoNews"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，新浪网报道，OpenAI拟明年出售自研芯片Jalapeño，并预计广告收入覆盖全球免费用户成本。长桥证券同日以「OpenAI收入停滞，900亿算力账单谁买单」为题报道其成本结构，显示公司在监管压力上升的同时仍需解决算力支出。",
+            "kind": "fact",
+            "source_ids": [
+              "s022",
+              "s105",
+              "s122"
+            ],
+            "sources": [
+              {
+                "title": "OpenAI拟明年售自研芯片Jalapeño，广告收入覆盖免费用户成本",
+                "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zLUMyWC16dFgtUkJDNURpQ21Od1VKLVI5NVlDMktxcnd3Q0FpcFhWZ05rNVVIWUhFdmVCb2VINTVlTEJFTjRRVVcxQldBbERnMk9GZy05LWxCRDNON2d3LXN4TXBPd1Nxcm1YSkFocnFjV2ZNdmY3Wkppc1VLdw?oc=5",
+                "source": "新浪网"
+              },
+              {
+                "title": "预计 OpenAI 明年广告收入将覆盖全球免费用户成本",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHY19jVUFELXZab294YkdiR1JsbUtJMXF6aDR0OHBIbmNoeUhEWDlXOWoxYWhiSE4tTEJXU1h2WDUxMFJkekdQSTBVYjlSR1ZEekR3bWoydHE?oc=5",
+                "source": "白鲸出海"
+              },
+              {
+                "title": "海豚日报| OpenAI 收入停滞，900 亿算力账单谁买单？｜长桥证券",
+                "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMzl0b3BXMHd6b2xMUTdCSVJNNXFnSFpnX2xCN1ZpVTRKeVUtSWxQQjJienB6bWVtQ2pxd29aX20zcmZsZDN1Y3prZXZqek5IbUpYOFRmelJvR3pYckpr?oc=5",
+                "source": "Longbridge"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "前员工证词把安全投入从技术议题变成组织激励问题：当晋升与发布速度挂钩，安全审查就会被系统性压缩。对采购方而言，供应商的发布节奏不再等于可靠性，合同中的测试记录与责任条款价值上升。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "四州寻求叫停新模型发布，意味着监管手段从立法转向诉讼与禁令。企业客户在选型时需评估供应商的合规风险敞口，单一模型依赖的迁移成本会被重新计价，多供应商备份从成本项变为风险对冲。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月29日，Anthropic测试收集Claude Desktop用户数据以识别转售，同期OpenAI在苹果案中被要求提交文件。两家头部公司在同一天分别面对数据使用与商业秘密审查，说明合规审查已覆盖模型、数据与商业行为三个层面。",
+            "kind": "fact",
+            "source_ids": [
+              "s049",
+              "s089"
+            ],
+            "sources": [
+              {
+                "title": "Anthropic 测试收集 Claude Desktop 用户数据以识别转售",
+                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HYndibE5RLUxRTHQtZWxmLWVDTEViQmZfU2p5U1JkcXF3UjJ1dFp1aWZtdVZVVFk0Y0JHMU9vRkhBTEpwTllLYU4yS0w3QXYzR0VyQlZOVFpVMDdI?oc=5",
+                "source": "CryptoRank"
+              },
+              {
+                "title": "苹果诉OpenAI窃取商业秘密案新进展：法院要求OpenAI提交相关文件，苹果需缩小取证范围",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sbzVsdUxCcG81Rkk4UE5EcHJMUTZhZ2Jhd2pITWQ1VWFhNEhTczhzMHRpTlg0SEo1TnRRQlBOWE9nX084TWFGV1RLdG4?oc=5",
+                "source": "凤凰网科技"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s022",
+          "s049",
+          "s084",
+          "s089",
+          "s092",
+          "s103",
+          "s105",
+          "s118",
+          "s119",
+          "s122",
+          "s124"
+        ],
+        "sources": [
+          {
+            "title": "OpenAI拟明年售自研芯片Jalapeño，广告收入覆盖免费用户成本",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zLUMyWC16dFgtUkJDNURpQ21Od1VKLVI5NVlDMktxcnd3Q0FpcFhWZ05rNVVIWUhFdmVCb2VINTVlTEJFTjRRVVcxQldBbERnMk9GZy05LWxCRDNON2d3LXN4TXBPd1Nxcm1YSkFocnFjV2ZNdmY3Wkppc1VLdw?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "Anthropic 测试收集 Claude Desktop 用户数据以识别转售",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HYndibE5RLUxRTHQtZWxmLWVDTEViQmZfU2p5U1JkcXF3UjJ1dFp1aWZtdVZVVFk0Y0JHMU9vRkhBTEpwTllLYU4yS0w3QXYzR0VyQlZOVFpVMDdI?oc=5",
+            "source": "CryptoRank"
+          },
+          {
+            "title": "OpenAI与Anthropic前员工指责公司下调安全标准美国四州寻求叫停新模型发布- AI 人工智能",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNEk4cmd1cnZlSEs0NGVMdEVmMTRCMUNsT0FvZnNmWk92bGFid1BmQno4bmlTMzBoNkMxQXNmY2NoQnhyMG1tMkdTT0ZHR2dYWnJTUkVOcHV1VkJPWlQwQQ?oc=5",
+            "source": "cnBeta.COM"
+          },
+          {
+            "title": "苹果诉OpenAI窃取商业秘密案新进展：法院要求OpenAI提交相关文件，苹果需缩小取证范围",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sbzVsdUxCcG81Rkk4UE5EcHJMUTZhZ2Jhd2pITWQ1VWFhNEhTczhzMHRpTlg0SEo1TnRRQlBOWE9nX084TWFGV1RLdG4?oc=5",
+            "source": "凤凰网科技"
+          },
+          {
+            "title": "苹果诉OpenAI商业秘密案获法院部分支持",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DS0dXUC1RUktKZkRoYkMxVVF5N1RpYVR5ZkNvLXhVVFlzUmpwWHhjdkxmWWNQQ1pYOExQMUFpNUFxOHF0enBMRTN4NWlWR1Z2dnA5U0xCbFg4Mnc3MHc?oc=5",
+            "source": "DoNews"
+          },
+          {
+            "title": "AI巨头被曝压缩安全测试，前员工指OpenAI、Anthropic为赶进度放宽标准",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUmRwWTRVcEF5aDdUS25BYjdxUGIxM0RMTm9XY0xSNmdoMlVTWjFCeWczVU5BNWt5Nm9UM08wYXdwLXJZQ0tqeVhNWGs0VHpXQ2VTS2RvSjdpZ3dwRENFRlRoWkZtemM?oc=5",
+            "source": "TradingView"
+          },
+          {
+            "title": "预计 OpenAI 明年广告收入将覆盖全球免费用户成本",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHY19jVUFELXZab294YkdiR1JsbUtJMXF6aDR0OHBIbmNoeUhEWDlXOWoxYWhiSE4tTEJXU1h2WDUxMFJkekdQSTBVYjlSR1ZEekR3bWoydHE?oc=5",
+            "source": "白鲸出海"
+          },
+          {
+            "title": "美国AI巨头惹众怒，一场反对“赛博独裁”的战争打响",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xWklNaTRGa3Jua1diY18tbmtOSzV2U0xUY0VZMEFSdVpISmM0MlJiQzRJVVp3RkFEWFJ2RWZvQmd1X0lkRGZGWWF0SVJJM2FRY0F1R0tiZW5jZ3hOcG9lUHhsczQ4Sm1iSWFUV2ZhSQ?oc=5",
+            "source": "www.hkcna.hk"
+          },
+          {
+            "title": "AI giants lowered safety standards in rush to launch new products, researchers say",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTRXc05SN0pNLUdHRUhEOXNwc1FfQ2dSMTNTU2F6OUZ5d2NnTVRUT1BWa1dBUzBhaTV3UzlpdS1vaHM0OEpPSkFRZkhPQl9raGF4MVB6RWFBM2lTQmJGbVRMclUyTGlOcmpTblVuWmhaaTdPQzZYZzQta245T0tGSHMxalpXZjBGbzVsa3JkRGpuVy1xTVQxQ01vMTAzRXJQNHN2aXFKa05mRDltajBWb210RnU2Zw?oc=5",
+            "source": "联合早报"
+          },
+          {
+            "title": "海豚日报| OpenAI 收入停滞，900 亿算力账单谁买单？｜长桥证券",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RMzl0b3BXMHd6b2xMUTdCSVJNNXFnSFpnX2xCN1ZpVTRKeVUtSWxQQjJienB6bWVtQ2pxd29aX20zcmZsZDN1Y3prZXZqek5IbUpYOFRmelJvR3pYckpr?oc=5",
+            "source": "Longbridge"
+          },
+          {
+            "title": "Anthropic、OpenAI 前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16a19USlpPVW9laU9sR0N4ZzRSbWZxYy1iVTY3aEpRWUpfVmpiOVp6eFFFMVEzMEt2VnhSLV9oOXBOQ2hzSHE1aDZvOFNqNVVFUGtOUjVfcw?oc=5",
+            "source": "ChainCatcher"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "美国11月商品贸易逆差升至1627亿美元",
+        "dek": "12月29日，联合早报报道美国11月商品贸易逆差再创新高，达1627亿美元；同日高盛与摩根士丹利对2027年美联储路径给出相反判断，欧元创2015年以来最大年度跌幅，美债收益率破5%。",
+        "evolution": [
+          {
+            "text": "12月29日，联合早报报道，美国11月商品贸易逆差再创新高，达到1627亿美元。该数据在12月25日核心PCE同比涨幅创三年新高之后公布，进口与出口差额扩大，使四季度净出口对增长的拖累进一步明确。",
+            "kind": "fact",
+            "source_ids": [
+              "s029"
+            ],
+            "sources": [
+              {
+                "title": "美国商品贸易逆差11月再创新高 达到1627亿美元",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQUQxbzVGQ2Vmb01hR0pENWthYWo2ZW9VUUEydlJaSXRkU1hIOXF2MGxRaXJVeDUzWlBNMlNqcUhsN1puVjhJam1aQTRnSkR2dTdac2F3bHlmV1NqNzhNQ2FmdVd6aTRDajl4SC1YVQ?oc=5",
+                "source": "联合早报"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，证券之星报道，摩根士丹利预警美联储在春季前或连续加息三次，并称AI巨头现金流将成为2027年美股最大考验。汇通财经同日报道，高盛判断2027年美联储只会再加息一次，并预计11月降息，两家机构对同一政策路径给出相反结论。",
+            "kind": "fact",
+            "source_ids": [
+              "s027",
+              "s033"
+            ],
+            "sources": [
+              {
+                "title": "大摩预警：美联储春季前或连续加息三次！AI巨头现金流将成为2027年美股最大考验_滚动新闻_财经",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pVjRVTS0xYkhZbFJINTVjcnh0Y29RenVva3NKSC1fSTVMMHloSUo3RTFMeUUtcmZ3N3k3bEtSTTBYTzByM3ZNSHFyV2pUTHNqT19sRGthcEEycnVIay1MVQ?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "高盛公然叫板债市：2027年美联储只会再加息一次，11月就降息？",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJLUZnRFg3blA5dm9FRXFHTl9hVU5vdlhLQzU5Uk9vYXlwRG9NR1ZhY1ZtTV9hT252UEFiczRUenNnbjFZM1JEUGNpT29aS1g0b212em42N1V0TVE?oc=5",
+                "source": "汇通财经"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，VT Markets与新唐人电视台报道，欧元创2015年以来最大年度跌幅，欧元兑美元创新低，原因是美欧货币政策方向分化。Moomoo同日报道，美联储加息预期支撑美债收益率破5%，黄金价格在3600美元附近高位震荡。",
+            "kind": "fact",
+            "source_ids": [
+              "s026",
+              "s059",
+              "s050"
+            ],
+            "sources": [
+              {
+                "title": "欧元创2015年以来最大年度跌幅",
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2FnbEw0Q2YwM2FTNXNMUXQ1V0xsbUsydlNhUFU4Uy02UDdKRU9MN1hzX1pKWkJxWVJ2Z2RrNzNyRXUzaWFPeTFzUGhhOGh2cFdIcFpTR0JMcURyYzl0M2lLd255Zlp2SHZoMFBPcHVZUkFPNGN2S1NQVGJCXzJOdEhlOUU?oc=5",
+                "source": "VT Markets"
+              },
+              {
+                "title": "【財經簡訊】美歐貨幣政策不同 歐元兌美元創新低",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15a25aSTFWYjBobW5Nb2dzTUh4b2NpbTJKRVlheWxGcVFGeXd6SXZfSk14cUFRV296X2R6eXpHdlMwcURNdWRkYWg1S3h5Q3l5eEI4S2V4WkI5VG1sM0NBT9IBZkFVX3lxTE52N2M0NElEaW15eVk3bHdDU3hvcnhOa0NqeE5IQnFweXhQLUxOYXlyaHg3dlpLbDVmYjdZN0RfYzNib3VzUHNNU095dnlLdWhYYUtRUHFWSnh3QXVMVHNqdGh4RGhyZw?oc=5",
+                "source": "新唐人電視台"
+              },
+              {
+                "title": "美联储加息预期支撑美债收益率破5%，黄金价格高位震荡",
+                "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83UE1GX2NBQ0xSbjRfa0tfMXZRb0sxeDVqdmN3MFFIY1Z4TU8zQzl0Vk1HQUVvQXh6RGR0RVBIbEN1WUdGOGdDQmU2Qzl5cEhLWHMzOXc0TVJzQ3Zm?oc=5",
+                "source": "Moomoo"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，汇通财经报道，现货黄金再测3600美元关口，特朗普周日再次批评美联储。BigGo Finance同日报道，达拉斯联储价格信号与1月加息概率上升，使可负担性成为2027年展望的核心变量，市场等待美联储会议纪要提供利率线索。",
+            "kind": "fact",
+            "source_ids": [
+              "s099",
+              "s064",
+              "s090"
+            ],
+            "sources": [
+              {
+                "title": "现货黄金再测3600关口，特朗普周日再次批评美联储",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GODZ6U2FmMWMxY2hfc3lZREtTem1LQmJnQzJreEFtcEttZFBDSHVEdmQxN3kwT1p1bVpnVWpEMkp4bEdxMEI0cS1RTUhqODdoOERhcXBDVVdiblk?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "Dallas Fed Price Signal, January Hike Odds Put Affordability at Center of 2027 Outlook",
+                "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DcHNtQmJlQWtMZUxwbUtoajNGX0drQ1lqc1RpVkJzMmVHV1RQSkJTbTJJVmN6SW1pNVd2VjhobTMzWS05aUhFeFlRQVItazE5YnJhZ0locGF5X1kxTHJxU3UyLXhIM18ydE4xS1hVdFMycjhSZ2c?oc=5",
+                "source": "BigGo Finance"
+              },
+              {
+                "title": "Gold inches higher as investors await Fed minutes for rate clues",
+                "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDhIdncxYXN4X1NBcnluWEhLVFM5VVAwTl8yUHVrUkxIZXhsd3pjamN6MXlCa2FBSThLOUVyOEo0cG1VREhnZXRSbktlbkc2VG91bl9uRU53R2pQTUZRZnRucDhGcXNTOGdsYktzbXJkTlpzWWE0T25TMW4yMmdOZW9FdmlJWEpMbk0wYi11aXJwcXJnNUNjM0RuRzNhNW96RXNId3k0TlRjT2tmNFRKb1RHS0NxQmhtQkhHc2F4aU5JeE1TTHJJb0ZRSTlyQW1SV1R1T3VJTUxQMzTSAeABQVVfeXFMT3dMRVZtNnhfVEhFZzFzMVhJUldURlJWLWsyc3dUWWRpRGNldXd4RVplZzFkaF9YNFlCWFEwanRwUkZuM2lFeFdkMFBsalpOVzAyZU1TM2ttYzdLU3otSFVxVlljVEhobDZGWFlvTm9sU2dXUmZjMk9henlqMy1xLVY4b1RGLU5Pcmt6TmZzb0lhSVJRbi03d0kxa3hhcThtOU5wamxsbzJMdTZ5T3BTc05SaXJzdXc3dl9kSGpPbDZSZk5rSm9DX1BMTm0tT3lySVVUMk0wV3F4ckRGa3lsa1I?oc=5",
+                "source": "The Economic Times"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "贸易逆差创新高与加息预期并存，意味着美元走强同时削弱出口竞争力。对以美元结算的进口型经营者，汇率与融资成本将同步上行；对出口型经营者，价格优势被汇率抵消，报价周期需要缩短。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "两家机构对2027年路径给出相反判断，说明市场对政策拐点的定价尚未收敛。依赖利率假设做预算的经营者应准备两套现金流情景，而不是押注单一方向，尤其在高债务叠加高利率的环境下。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月29日，汇通财经报道加拿大央行加息或近尾声，通胀回落削弱紧缩预期；同日大纪元报道澳大利亚对中国钢材祭出最高45%关税。主要经济体政策方向分化，跨境采购与定价需按区域分别建模。",
+            "kind": "fact",
+            "source_ids": [
+              "s035",
+              "s094"
+            ],
+            "sources": [
+              {
+                "title": "加拿大央行加息或近尾声，通胀回落削弱紧缩预期",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRVE5Zmd6aUNnMnV0WlpscnVTY19mMDRYQWtSb3M3LVc3N0E0d1Z3OVpPZzBNMkZIcXQ1cGtsSjZsX1NKMC1QRjlSeUVHcWRSZFl4VXZHRV9qV0U?oc=5",
+                "source": "汇通财经"
+              },
+              {
+                "title": "防堵廉價中國鋼材 澳祭出最高45%關稅",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SMTJxazZNZ1ZoR2s0UEJhOWxTOThDOC01dE43YTZiNjlUR1pkVzR3ZU1DY2NSTjliRFJNLTlSSkFYV0gyY1A5ck15T3l5RTVfSWVjUGRQQVc4T3pqeWJsdlRB0gFnQVVfeXFMT3FVRDdybGtNbGo4VVhDNzVjUno5a1k5ZWFJUTB0eEFPZU1PZ2NQNm1CUnNub19XT0ZpazFIRFJiVE1pdUNra2pBZjVueVFzTmxnSTR2cmpzZjRhYzRVUTRob3VlQXh2RQ?oc=5",
+                "source": "大紀元"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s026",
+          "s027",
+          "s029",
+          "s033",
+          "s035",
+          "s050",
+          "s059",
+          "s064",
+          "s090",
+          "s094",
+          "s099"
+        ],
+        "sources": [
+          {
+            "title": "欧元创2015年以来最大年度跌幅",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2FnbEw0Q2YwM2FTNXNMUXQ1V0xsbUsydlNhUFU4Uy02UDdKRU9MN1hzX1pKWkJxWVJ2Z2RrNzNyRXUzaWFPeTFzUGhhOGh2cFdIcFpTR0JMcURyYzl0M2lLd255Zlp2SHZoMFBPcHVZUkFPNGN2S1NQVGJCXzJOdEhlOUU?oc=5",
+            "source": "VT Markets"
+          },
+          {
+            "title": "大摩预警：美联储春季前或连续加息三次！AI巨头现金流将成为2027年美股最大考验_滚动新闻_财经",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pVjRVTS0xYkhZbFJINTVjcnh0Y29RenVva3NKSC1fSTVMMHloSUo3RTFMeUUtcmZ3N3k3bEtSTTBYTzByM3ZNSHFyV2pUTHNqT19sRGthcEEycnVIay1MVQ?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "美国商品贸易逆差11月再创新高 达到1627亿美元",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQUQxbzVGQ2Vmb01hR0pENWthYWo2ZW9VUUEydlJaSXRkU1hIOXF2MGxRaXJVeDUzWlBNMlNqcUhsN1puVjhJam1aQTRnSkR2dTdac2F3bHlmV1NqNzhNQ2FmdVd6aTRDajl4SC1YVQ?oc=5",
+            "source": "联合早报"
+          },
+          {
+            "title": "高盛公然叫板债市：2027年美联储只会再加息一次，11月就降息？",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJLUZnRFg3blA5dm9FRXFHTl9hVU5vdlhLQzU5Uk9vYXlwRG9NR1ZhY1ZtTV9hT252UEFiczRUenNnbjFZM1JEUGNpT29aS1g0b212em42N1V0TVE?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "加拿大央行加息或近尾声，通胀回落削弱紧缩预期",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRVE5Zmd6aUNnMnV0WlpscnVTY19mMDRYQWtSb3M3LVc3N0E0d1Z3OVpPZzBNMkZIcXQ1cGtsSjZsX1NKMC1QRjlSeUVHcWRSZFl4VXZHRV9qV0U?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "美联储加息预期支撑美债收益率破5%，黄金价格高位震荡",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83UE1GX2NBQ0xSbjRfa0tfMXZRb0sxeDVqdmN3MFFIY1Z4TU8zQzl0Vk1HQUVvQXh6RGR0RVBIbEN1WUdGOGdDQmU2Qzl5cEhLWHMzOXc0TVJzQ3Zm?oc=5",
+            "source": "Moomoo"
+          },
+          {
+            "title": "【財經簡訊】美歐貨幣政策不同 歐元兌美元創新低",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15a25aSTFWYjBobW5Nb2dzTUh4b2NpbTJKRVlheWxGcVFGeXd6SXZfSk14cUFRV296X2R6eXpHdlMwcURNdWRkYWg1S3h5Q3l5eEI4S2V4WkI5VG1sM0NBT9IBZkFVX3lxTE52N2M0NElEaW15eVk3bHdDU3hvcnhOa0NqeE5IQnFweXhQLUxOYXlyaHg3dlpLbDVmYjdZN0RfYzNib3VzUHNNU095dnlLdWhYYUtRUHFWSnh3QXVMVHNqdGh4RGhyZw?oc=5",
+            "source": "新唐人電視台"
+          },
+          {
+            "title": "Dallas Fed Price Signal, January Hike Odds Put Affordability at Center of 2027 Outlook",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DcHNtQmJlQWtMZUxwbUtoajNGX0drQ1lqc1RpVkJzMmVHV1RQSkJTbTJJVmN6SW1pNVd2VjhobTMzWS05aUhFeFlRQVItazE5YnJhZ0locGF5X1kxTHJxU3UyLXhIM18ydE4xS1hVdFMycjhSZ2c?oc=5",
+            "source": "BigGo Finance"
+          },
+          {
+            "title": "Gold inches higher as investors await Fed minutes for rate clues",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDhIdncxYXN4X1NBcnluWEhLVFM5VVAwTl8yUHVrUkxIZXhsd3pjamN6MXlCa2FBSThLOUVyOEo0cG1VREhnZXRSbktlbkc2VG91bl9uRU53R2pQTUZRZnRucDhGcXNTOGdsYktzbXJkTlpzWWE0T25TMW4yMmdOZW9FdmlJWEpMbk0wYi11aXJwcXJnNUNjM0RuRzNhNW96RXNId3k0TlRjT2tmNFRKb1RHS0NxQmhtQkhHc2F4aU5JeE1TTHJJb0ZRSTlyQW1SV1R1T3VJTUxQMzTSAeABQVVfeXFMT3dMRVZtNnhfVEhFZzFzMVhJUldURlJWLWsyc3dUWWRpRGNldXd4RVplZzFkaF9YNFlCWFEwanRwUkZuM2lFeFdkMFBsalpOVzAyZU1TM2ttYzdLU3otSFVxVlljVEhobDZGWFlvTm9sU2dXUmZjMk9henlqMy1xLVY4b1RGLU5Pcmt6TmZzb0lhSVJRbi03d0kxa3hhcThtOU5wamxsbzJMdTZ5T3BTc05SaXJzdXc3dl9kSGpPbDZSZk5rSm9DX1BMTm0tT3lySVVUMk0wV3F4ckRGa3lsa1I?oc=5",
+            "source": "The Economic Times"
+          },
+          {
+            "title": "防堵廉價中國鋼材 澳祭出最高45%關稅",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SMTJxazZNZ1ZoR2s0UEJhOWxTOThDOC01dE43YTZiNjlUR1pkVzR3ZU1DY2NSTjliRFJNLTlSSkFYV0gyY1A5ck15T3l5RTVfSWVjUGRQQVc4T3pqeWJsdlRB0gFnQVVfeXFMT3FVRDdybGtNbGo4VVhDNzVjUno5a1k5ZWFJUTB0eEFPZU1PZ2NQNm1CUnNub19XT0ZpazFIRFJiVE1pdUNra2pBZjVueVFzTmxnSTR2cmpzZjRhYzRVUTRob3VlQXh2RQ?oc=5",
+            "source": "大紀元"
+          },
+          {
+            "title": "现货黄金再测3600关口，特朗普周日再次批评美联储",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GODZ6U2FmMWMxY2hfc3lZREtTem1LQmJnQzJreEFtcEttZFBDSHVEdmQxN3kwT1p1bVpnVWpEMkp4bEdxMEI0cS1RTUhqODdoOERhcXBDVVdiblk?oc=5",
+            "source": "汇通财经"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 29469,
+      "completion_tokens": 3039
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "12月29日，美国商品贸易逆差11月升至1627亿美元创历史新高，欧元创2015年以来最大年度跌幅，美债收益率破5%，金价在3600美元附近盘整。大摩预计美联储春季前或连续加息三次，高盛则预计2027年只再加息一次并在11月降息，机构对加息路径分歧扩大。国内方面，机构预计2027年GDP增长5%，内需仍是主力；财政部部长蓝佛安就财政科学管理提出重点任务，上海推动人工智能与网络安全产业融合。",
+      "trends": [
+        {
+          "label": "加息路径分歧",
+          "text": "大摩预计美联储春季前连续加息三次，高盛预计2027年仅再加息一次并在11月降息。美债收益率破5%，金价在3600美元附近盘整，融资成本与资产定价的分歧将传导至企业估值。"
+        },
+        {
+          "label": "贸易逆差扩大",
+          "text": "美国11月商品贸易逆差升至1627亿美元创历史新高，欧元创2015年以来最大年度跌幅。美元强势与关税壁垒并行，出口型经营者的汇率与订单成本同步承压。"
+        },
+        {
+          "label": "AI安全收紧",
+          "text": "OpenAI与Anthropic前员工指两家公司为赶发新品降低安全标准，美国四州寻求叫停新模型发布。合规审查成本上升，模型发布节奏与采购决策将因此延后。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美国11月商品贸易逆差创历史新高",
+          "text": "12月29日，联合早报报道，美国11月商品贸易逆差达到1627亿美元，再创历史新高，进口与出口缺口同步扩大。",
+          "source_ids": [
+            "s029"
+          ],
+          "sources": [
+            {
+              "title": "美国商品贸易逆差11月再创新高 达到1627亿美元",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQUQxbzVGQ2Vmb01hR0pENWthYWo2ZW9VUUEydlJaSXRkU1hIOXF2MGxRaXJVeDUzWlBNMlNqcUhsN1puVjhJam1aQTRnSkR2dTdac2F3bHlmV1NqNzhNQ2FmdVd6aTRDajl4SC1YVQ?oc=5",
+              "source": "联合早报"
+            }
+          ]
+        },
+        {
+          "title": "大摩预计美联储春季前或连续加息三次",
+          "text": "12月29日，证券之星报道，大摩预警美联储在春季前或连续加息三次，并称AI巨头现金流将成为2027年美股最大考验。",
+          "source_ids": [
+            "s027"
+          ],
+          "sources": [
+            {
+              "title": "大摩预警：美联储春季前或连续加息三次！AI巨头现金流将成为2027年美股最大考验_滚动新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pVjRVTS0xYkhZbFJINTVjcnh0Y29RenVva3NKSC1fSTVMMHloSUo3RTFMeUUtcmZ3N3k3bEtSTTBYTzByM3ZNSHFyV2pUTHNqT19sRGthcEEycnVIay1MVQ?oc=5",
+              "source": "证券之星"
+            }
+          ]
+        },
+        {
+          "title": "高盛预计2027年美联储仅再加息一次",
+          "text": "12月29日，汇通财经报道，高盛预计2027年美联储只会再加息一次，并可能在11月降息，与债市定价形成对立。",
+          "source_ids": [
+            "s033"
+          ],
+          "sources": [
+            {
+              "title": "高盛公然叫板债市：2027年美联储只会再加息一次，11月就降息？",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJLUZnRFg3blA5dm9FRXFHTl9hVU5vdlhLQzU5Uk9vYXlwRG9NR1ZhY1ZtTV9hT252UEFiczRUenNnbjFZM1JEUGNpT29aS1g0b212em42N1V0TVE?oc=5",
+              "source": "汇通财经"
+            }
+          ]
+        },
+        {
+          "title": "欧元创2015年以来最大年度跌幅",
+          "text": "12月29日，VT Markets报道，欧元创2015年以来最大年度跌幅；新唐人同日报道，美欧货币政策分化，欧元兑美元创新低。",
+          "source_ids": [
+            "s026",
+            "s059"
+          ],
+          "sources": [
+            {
+              "title": "欧元创2015年以来最大年度跌幅",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2FnbEw0Q2YwM2FTNXNMUXQ1V0xsbUsydlNhUFU4Uy02UDdKRU9MN1hzX1pKWkJxWVJ2Z2RrNzNyRXUzaWFPeTFzUGhhOGh2cFdIcFpTR0JMcURyYzl0M2lLd255Zlp2SHZoMFBPcHVZUkFPNGN2S1NQVGJCXzJOdEhlOUU?oc=5",
+              "source": "VT Markets"
+            },
+            {
+              "title": "【財經簡訊】美歐貨幣政策不同 歐元兌美元創新低",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15a25aSTFWYjBobW5Nb2dzTUh4b2NpbTJKRVlheWxGcVFGeXd6SXZfSk14cUFRV296X2R6eXpHdlMwcURNdWRkYWg1S3h5Q3l5eEI4S2V4WkI5VG1sM0NBT9IBZkFVX3lxTE52N2M0NElEaW15eVk3bHdDU3hvcnhOa0NqeE5IQnFweXhQLUxOYXlyaHg3dlpLbDVmYjdZN0RfYzNib3VzUHNNU095dnlLdWhYYUtRUHFWSnh3QXVMVHNqdGh4RGhyZw?oc=5",
+              "source": "新唐人電視台"
+            }
+          ]
+        },
+        {
+          "title": "机构预计我国明年GDP增长5%",
+          "text": "12月29日，KLSE Screener报道，机构预计内需仍是增长主力，我国2027年GDP料增5%。",
+          "source_ids": [
+            "s023"
+          ],
+          "sources": [
+            {
+              "title": "内需仍增长主力 我国明年GDP料增5%",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd2J6VXlZcnZPTUN3US1nejFKS0pxRDZQZTlLNFRYN0laczJGaGZsSlJKTjVKd1pBdEJSSmhNZHhCOFFUSXZ4Z2RDbWstaDhZeEZHd1VBMGZmRHBpLXdmdnFuWm5sUHNGYXdUOUx3UVJPczU5dEx5em5CUDNZdVc3OWo5eGtncGtTc2NDTVJmZkxwd3UyRmVyaEx4NXEyOTF1TWZTU0ZoTG14R0thYjJneWI3X1hvaTVJNFJLdzlPNzNFLXk0YURseVgwNUNGS1lSVW90bFpRbWlfVGI4TmNIbnNzUG9EQ3RSYnpneHFTSWRpS3NqVl9qbDlNbVBXcGY4Mnc?oc=5",
+              "source": "KLSE Screener"
+            }
+          ]
+        },
+        {
+          "title": "财政部部长蓝佛安提财政科学管理重点任务",
+          "text": "12月29日，Jiemian.com报道，财政部部长蓝佛安就财政科学管理发声，提出多项重点任务。",
+          "source_ids": [
+            "s079"
+          ],
+          "sources": [
+            {
+              "title": "事关财政科学管理！财政部部长蓝佛安发声，提到这些重点任务",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lc3o2dVVfemJYNVd5aW40OXVFcTVnanhCRUozVHVvc29sWThWQS1TRXdRZkFKblJSQXJaOC11aGRPbGo3aXNNd1JFT1c5NTlHanFPVUdHcXU?oc=5",
+              "source": "Jiemian.com"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "Frank 的 AI 产品",
+      "one_liner": "单人运营的 AI 订阅产品，在保留全职工作的同时做到月经常性收入4500美元。",
+      "acquisition": "素材未披露具体获客渠道与获客成本。可核实的是：运营11个月、约350名付费订阅者、月经常性收入4500美元，折算月均新增约32名付费用户，单人即可承接，未披露广告投放或内容渠道数据。",
+      "delivery": "创始人一人运营，同时在外部保留全职工作，未披露雇员、外包或工具链细节。约350名付费订阅者对应4500美元月收入，单人即可承担全部交付，边际成本结构未披露。",
+      "monetization": "订阅制，月经常性收入4500美元，付费订阅者约350名，折合客单价约13美元/月。收入规模处于早期阶段，未披露定价档位与年付比例。",
+      "reusable": [
+        "先以副业形态验证付费意愿，11个月做到约350名付费订阅者再考虑全职投入",
+        "把订阅客单价定在约13美元/月区间，用低门槛价格换取付费用户规模",
+        "单人运营时优先控制交付人力，不设雇员，把固定成本压到最低"
+      ],
+      "source_ids": [
+        "s002"
+      ],
+      "sources": [
+        {
+          "title": "Reaching $4,500 MRR by running an AI product alone alongside a day job - Indie Hackers",
+          "url": "http://indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "what": "把一句请求转成2D游戏美术素材，覆盖角色、动作、地图，并可生成可在浏览器内游玩的完整游戏。",
+        "tech": "以 Agent 技能形式组织生成流程，Python 实现，输出可直接在浏览器运行。",
+        "usecase": "独立游戏开发者快速产出原型美术与可玩关卡。"
+      },
+      {
+        "repo": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "what": "开源微信客户端替代方案，同时提供桌面端、命令行、API 与 AI 智能体接入能力。",
+        "tech": "Rust 实现，以 CLI 与 API 暴露微信能力，供智能体调用。",
+        "usecase": "需要把微信消息流接入自动化与智能体流程的开发者。"
+      },
+      {
+        "repo": "lusor-ai/lusor",
+        "url": "https://github.com/lusor-ai/lusor",
+        "what": "把智能体带到移动端，在云端规模化部署真实 iPhone 与 Android 设备。",
+        "tech": "TypeScript 实现，以云端真实设备集群替代模拟器。",
+        "usecase": "需要真机环境做移动端自动化与智能体测试的团队。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月29日，36Kr报道，一人公司跑出超级个体，泽棣寻求天使轮融资。",
+            "source_ids": [
+              "s082"
+            ],
+            "sources": [
+              {
+                "title": "一人公司跑出超级个体，泽棣寻求天使轮融资",
+                "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JTUlSNnFNNV92Zk85UlpRR0Y1dnJPbVZ1U3VpcU5NUWstQ2J5LWg5Vms0Yk1NZkowOG43eFI2S1M5VGNCZ1hzaTdTZw?oc=5",
+                "source": "36Kr"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，新浪网报道，「一人成军」的创业新实践受到关注。",
+            "source_ids": [
+              "s074"
+            ],
+            "sources": [
+              {
+                "title": "“一人成军”的创业新实践",
+                "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uT2kxQk1qY1ZNLU5qb0Q5b0JSa3FZVk9OSnlzaG14cFRCUEVodk9HdmNRbFNWVTRHLVlQSVBJMDktYjJjN19jNDlKNXVIaFh3Zm5Kd1YtekxKWllSZ2VLYko0bGRlRWJmWVRIYmx4dkUwNFctdkhSOHhNTUFhdw?oc=5",
+                "source": "新浪网"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，中国移动天工工业互联网平台赋能工业母机智能化升级。",
+            "source_ids": [
+              "s115"
+            ],
+            "sources": [
+              {
+                "title": "中国移动天工工业互联网平台赋能工业母机智能化升级",
+                "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3U4ZzY3QmVGVk5iZ2w3Nm8tenREMi1RUHkyc1BaWDB3ZEx4bW5OU01lZUdPenF1a1luRkVubTdDa1BMX0Y3bFdvS19SUjN1YkhLbjE2aUpodXJoNldwaTNsOU5fVVlXN3pTWDNmaUVrc0cwc2M4c0V6MHlKc2JVN0JrZWlDU25kR3o0N2FKTFREUVc5eHBuMW5kU2UwSDNmR2NlOA?oc=5",
+                "source": "搜狐网"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [
+          {
+            "text": "12月29日，YouTube 视频演示仅用 Claude AI 制作病毒式传播视频的完整流程。",
+            "source_ids": [
+              "s004"
+            ],
+            "sources": [
+              {
+                "title": "I Tried Making a Viral Video Using ONLY Claude AI",
+                "url": "https://www.youtube.com/watch?v=skiT56xnWJI",
+                "source": "YouTube"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，YouTube 视频展示用 Claude 搭建视频工厂并取得140万播放量。",
+            "source_ids": [
+              "s005"
+            ],
+            "sources": [
+              {
+                "title": "I Built a Viral Video Factory with Claude (1.4M Views)",
+                "url": "https://www.youtube.com/watch?v=h2pJu53wWGU",
+                "source": "YouTube"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月29日，X 用户 Crazy ML 称开源 AI 芯片在25瓦功耗下达到每秒1408个 token，可同时运行32个智能体。",
+            "source_ids": [
+              "s014"
+            ],
+            "sources": [
+              {
+                "title": "Crazy ML on X: \"1,408 tokens/sec at just 25W and Researchers designed an open-source AI chip to run 32 agents simult…\"",
+                "url": "https://x.com/crazyMLguy/status/2136271999685267935",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，X 用户 FatParrot 称 DeepSeek 开出1000万元年薪招人。",
+            "source_ids": [
+              "s015"
+            ],
+            "sources": [
+              {
+                "title": "FatParrot on X: \"26年/12月25日 DeepSeek千万年薪 DeepSeek开出1000万元年薪抢人。圣诞节，AI圈的人才价格被抬到天花板。1000万是什么概念。普通工程师一辈子赚不到。DeepSeek愿意给，说…\"",
+                "url": "https://x.com/fatparrotdaily/status/2136209404748087495",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，X 用户 Linas Beliūnas 称黄仁勋宣布英伟达转型为前沿 AI 模型公司，押注超级专业化智能。",
+            "source_ids": [
+              "s016"
+            ],
+            "sources": [
+              {
+                "title": "Linas Beliūnas on X: \"Jensen Huang just declared that NVIDIA is becoming a frontier AI model company. Instead of chasing O…\"",
+                "url": "https://x.com/linasbeliunas/status/2135686601682379217",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [
+          {
+            "text": "12月29日，TikTok 用户 Kevin Unk Ai 称1600美元可搭建本地运行 Qwen 27B 的 AI 设备，速度每秒38个 token。",
+            "source_ids": [
+              "s012"
+            ],
+            "sources": [
+              {
+                "title": "Qwen 4 27b Review | TikTok",
+                "url": "https://www.tiktok.com/discover/qwen-4-27b-review",
+                "source": "TikTok"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      }
+    ],
+    "_overlap": 0.026,
+    "date": "2026-12-29",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-29.mp3",
+    "duration": 815.5,
+    "size": 4892832,
+    "chars": 4165
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 12,
+      "tiktok": 10,
+      "x": 10,
+      "ai": 34,
+      "macro": 19,
+      "econ": 24,
+      "industry": 9,
+      "tech": 2
+    },
+    "github": 11,
+    "x_trends": 1,
+    "youtube": 61,
+    "failures": [],
+    "dropped_seen": 14,
+    "usage": {
+      "prompt_tokens": 29469,
+      "completion_tokens": 3039
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.026
+  }
+}

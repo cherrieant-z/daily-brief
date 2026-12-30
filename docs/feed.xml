@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>12月29日｜前研究员指OpenAI与Anthropic为抢发降安全标准</title>
+<title>12月30日｜四州起诉OpenAI等企业，七名前研究员作证</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 10:31:25 +0800</pubDate>
+<description>把安全合规当作成本项的企业，会在下一轮采购中被直接筛掉。｜四州起诉OpenAI等企业，七名前研究员作证</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-30.mp3" length="4927968" type="audio/mpeg"/>
+<itunes:duration>13:41</itunes:duration>
+</item>
+<item>
+<title>12月29日｜前研究员指OpenAI与Anthropic为抢发降安全标准</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-29.html</link>
 <guid isPermaLink="false">morning-brief-2026-12-29</guid>
 <pubDate>Tue, 29 Dec 2026 12:10:26 +0800</pubDate>
 <description>安全标准不是成本项，是交付能力的定价权。｜前研究员指OpenAI与Anthropic为抢发降安全标准</description>
@@ -135,15 +144,6 @@
 <description>利率不等人，现金流也不等人；能提前定价的，只有自己的成本。｜OpenAI推出Skydive，语音实时操控电脑</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-16.mp3" length="4809744" type="audio/mpeg"/>
 <itunes:duration>13:22</itunes:duration>
-</item>
-<item>
-<title>12月15日｜OpenAI提议设联邦AI监管机构，最强系统须过安全检查点</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-15.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-15</guid>
-<pubDate>Tue, 15 Dec 2026 23:58:41 +0800</pubDate>
-<description>客户第二次付款的难易，比订阅制更能说明产品是否成立。｜OpenAI提议设联邦AI监管机构，最强系统须过安全检查点</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-15.mp3" length="4702608" type="audio/mpeg"/>
-<itunes:duration>13:04</itunes:duration>
 </item>
 </channel>
 </rss>

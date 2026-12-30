@@ -1,0 +1,712 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:31:25+08:00",
+  "brief": {
+    "quote": {
+      "text": "把安全合规当作成本项的企业，会在下一轮采购中被直接筛掉。",
+      "note": "监管与诉讼在抬高准入门槛，独立经营者需把可审计能力写进产品与合同。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "四州起诉OpenAI等企业，七名前研究员作证",
+        "dek": "12月30日，美国四个州向法院提交诉状，请求禁止OpenAI等企业推出新模型；同日七名OpenAI与Anthropic前研究员提交证词，指两家公司为抢发新品下调安全标准。诉讼与证词在同一日汇合，把此前的内部指控推入司法程序。",
+        "evolution": [
+          {
+            "text": "12月30日，星岛头条报道，美国四个州入禀法院，请求禁止OpenAI等企业推出新模型。同日新浪网以「美四州起诉AI巨头」为题报道同一诉讼，并称七名研究员披露企业降低安全标准。两篇报道均未列出诉讼请求的具体条款与开庭时间。",
+            "kind": "fact",
+            "source_ids": [
+              "s059",
+              "s109"
+            ],
+            "sources": [
+              {
+                "title": "美国4州入禀 求禁OpenAI等企推新模型",
+                "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZVY3cVcyblI5UmEyVTZpTGdhamJ3WWRQbkNWS1p0dFlrNFVIcGFzU21LZGp1SDNaLUpNcEdtdGVlZXVIMThvV1pRUEtRWVc3Z1NLT01wU2NndngtREV1LXJvbjR1UkNSVW84MnhEalBuOUxfMjlYc2QxZ2RCeHlvbUtVQXpjUHhQZXN1X052QU1ZMGJ4Rk4yb2ZReldYVkRfejFrYTU4Nk5NU1poX1l4WkVjYXR2WHBDZkRVekJ4NWJDNUI1TDFkMTlVV2JYeTNZek5oYW44ZHJQVGdlSjZDMUJXMHZRNEpoWklCQllfWEhxRW14ZmNJeUxlUUxWendmVEFoRk5XaTdhVS1ad2FtMA?oc=5",
+                "source": "星島頭條"
+              },
+              {
+                "title": "美四州起诉AI巨头 七研究员披露降安全标准",
+                "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YdFN5dF9JQ0VNdlRleDNvZmdmR2dDWTFLcmNlODFQcEk4VE9pS1dtMS1aMHFrMWdkd3NWbDVDamtOZC02am1HX1JJZmFkbGlVdEtBYldTWmI4OTFXbGRkVjAzLTU3NWpnZDRELTFLblF6UQ?oc=5",
+                "source": "新浪网"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，界面新闻AI早报记录，OpenAI与Anthropic前员工指控两家公司降低AI安全标准以加快产品发布。该指控与12月29日ChainCatcher、联合早报报道的证词内容一致，新增部分是四州将其纳入起诉材料，指控从媒体披露转为法庭文件。",
+            "kind": "fact",
+            "source_ids": [
+              "s073"
+            ],
+            "sources": [
+              {
+                "title": "AI早报 | 智元发布超拟人高阶智能机器人NORA；OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
+                "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rWnFXUWR3YnlGOE85WWxCVENQcFlPWjkyRWk1M3FuVWJpN3ZMU05tNjVhTWZkVFV6eFNXalNFWGlmNjhCTWhoOHFRb285WEFJYTRuU3FfbTQ?oc=5",
+                "source": "Jiemian.com"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，MarketWatch报道，AI企业高管将面对由民主党主导的新一届国会听证，报道称部分专家认为新安全规则会提高竞争对手的合规成本。同日深潮TechFlow报道，包括马斯克在内的五名科技公司首席执行官将就AI安全到国会作证。",
+            "kind": "fact",
+            "source_ids": [
+              "s111",
+              "s039"
+            ],
+            "sources": [
+              {
+                "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+                "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+                "source": "MarketWatch"
+              },
+              {
+                "title": "Crypto Morning Report: Five tech CEOs including Musk will testify before Congress on AI safety, Google admits Gemini mo…",
+                "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUp3VXBYdEdwbGprSU13MmJfZFEtdVdsdk9pVE42YmhBLVZXUnA5aWMxY3VXU1VRQU9zVlAtYjJxTnQ4WEpHY2I2V0cyRV9HSXczdjJ5Zmo1WFNkZHRUY1hxQTJJTVNSeHJpOFlKODZxREJieGpYM1JJYUVubktETnEwZHA1RF81eTc4R1hzbXhfQUM0Tms5bG52enUyRURfWVYyMUZBVHN4N0drcUR5UzdiZEVMblBjOFJqRnVOSlJNems?oc=5",
+                "source": "深潮TechFlow"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，搜狐网报道，Claude陷入「间谍软件」风波，OpenAI同期连续两天重置AI额度。该报道未给出风波的具体技术细节与涉及用户数量，也未说明额度重置的规模。",
+            "kind": "fact",
+            "source_ids": [
+              "s024"
+            ],
+            "sources": [
+              {
+                "title": "Claude陷“间谍软件”风波，OpenAI顺势补刀并连送两天AI额度重置",
+                "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2h6VkhucDFHbXhaVVQwMHVMaER1SVdISVNSU3ZFUW9BWTYxMXk0SWlHVkFjNXNaN3lQMkRkVk44cmV0NFd5amRLVHZTcVJsdGVVY0ZpS1B1dUVlcm4yYXFYQnE5dFVJLWpseWNNVnJVbXV5d3JKMmVTdjRudXRJSDVGTjNWWFB3?oc=5",
+                "source": "搜狐网"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "诉讼与证词同日落地，改变的是责任分配：模型发布前的安全论证从企业内部流程变成可被第三方调取的证据。对依赖外部模型接口的经营者，供应商一旦被限制发布或被迫整改，接口稳定性、价格与可用区域都会随之变动，合同需要写明版本锁定与替代方案。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月30日，东方财富报道，一家美国科技公司发起1000美元预算限额测试，DeepSeek在该测试中击败Anthropic和OpenAI。同日36Kr报道，DeepSeek在中国大模型市场占据约一半份额。测试条件与样本规模未在报道中披露。",
+            "kind": "fact",
+            "source_ids": [
+              "s046",
+              "s069"
+            ],
+            "sources": [
+              {
+                "title": "美科技公司发起1000美元预算限额测试 DeepSeek击败Anthropic和OpenAI",
+                "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uLXBTQzJsZU9LSWZYTzlIVFB5TmxBT3NfNFFhVXlFUGNRRzlnU195bC1EQkxvR1ZWVnlWTjROa0pPUkptcVNfUEVMaGwwV0prR2NnUVBQNmRSdDN1aWZoN2tISC1zUQ?oc=5",
+                "source": "东方财富"
+              },
+              {
+                "title": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive",
+                "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnRpdmZJVU1RaUlROTBZUmxvVENjblBRbzV4eU9YU3g2LXprUWo2UkF2akdmSDk1SUZWdkplV1hxNktNZGk3RzFXUUtreTlaOWc0?oc=5",
+                "source": "36Kr"
+              }
+            ]
+          },
+          {
+            "text": "合规成本上升会先压向中小供应商，再传导到采购端。经营者可核查三件事：供应商是否公开安全评估报告、模型版本变更是否有提前通知期、数据是否可导出。这三项决定更换供应商的实际代价，也决定议价空间。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s024",
+          "s039",
+          "s046",
+          "s059",
+          "s069",
+          "s073",
+          "s109",
+          "s111"
+        ],
+        "sources": [
+          {
+            "title": "Claude陷“间谍软件”风波，OpenAI顺势补刀并连送两天AI额度重置",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2h6VkhucDFHbXhaVVQwMHVMaER1SVdISVNSU3ZFUW9BWTYxMXk0SWlHVkFjNXNaN3lQMkRkVk44cmV0NFd5amRLVHZTcVJsdGVVY0ZpS1B1dUVlcm4yYXFYQnE5dFVJLWpseWNNVnJVbXV5d3JKMmVTdjRudXRJSDVGTjNWWFB3?oc=5",
+            "source": "搜狐网"
+          },
+          {
+            "title": "Crypto Morning Report: Five tech CEOs including Musk will testify before Congress on AI safety, Google admits Gemini mo…",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUp3VXBYdEdwbGprSU13MmJfZFEtdVdsdk9pVE42YmhBLVZXUnA5aWMxY3VXU1VRQU9zVlAtYjJxTnQ4WEpHY2I2V0cyRV9HSXczdjJ5Zmo1WFNkZHRUY1hxQTJJTVNSeHJpOFlKODZxREJieGpYM1JJYUVubktETnEwZHA1RF81eTc4R1hzbXhfQUM0Tms5bG52enUyRURfWVYyMUZBVHN4N0drcUR5UzdiZEVMblBjOFJqRnVOSlJNems?oc=5",
+            "source": "深潮TechFlow"
+          },
+          {
+            "title": "美科技公司发起1000美元预算限额测试 DeepSeek击败Anthropic和OpenAI",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uLXBTQzJsZU9LSWZYTzlIVFB5TmxBT3NfNFFhVXlFUGNRRzlnU195bC1EQkxvR1ZWVnlWTjROa0pPUkptcVNfUEVMaGwwV0prR2NnUVBQNmRSdDN1aWZoN2tISC1zUQ?oc=5",
+            "source": "东方财富"
+          },
+          {
+            "title": "美国4州入禀 求禁OpenAI等企推新模型",
+            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZVY3cVcyblI5UmEyVTZpTGdhamJ3WWRQbkNWS1p0dFlrNFVIcGFzU21LZGp1SDNaLUpNcEdtdGVlZXVIMThvV1pRUEtRWVc3Z1NLT01wU2NndngtREV1LXJvbjR1UkNSVW84MnhEalBuOUxfMjlYc2QxZ2RCeHlvbUtVQXpjUHhQZXN1X052QU1ZMGJ4Rk4yb2ZReldYVkRfejFrYTU4Nk5NU1poX1l4WkVjYXR2WHBDZkRVekJ4NWJDNUI1TDFkMTlVV2JYeTNZek5oYW44ZHJQVGdlSjZDMUJXMHZRNEpoWklCQllfWEhxRW14ZmNJeUxlUUxWendmVEFoRk5XaTdhVS1ad2FtMA?oc=5",
+            "source": "星島頭條"
+          },
+          {
+            "title": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnRpdmZJVU1RaUlROTBZUmxvVENjblBRbzV4eU9YU3g2LXprUWo2UkF2akdmSDk1SUZWdkplV1hxNktNZGk3RzFXUUtreTlaOWc0?oc=5",
+            "source": "36Kr"
+          },
+          {
+            "title": "AI早报 | 智元发布超拟人高阶智能机器人NORA；OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rWnFXUWR3YnlGOE85WWxCVENQcFlPWjkyRWk1M3FuVWJpN3ZMU05tNjVhTWZkVFV6eFNXalNFWGlmNjhCTWhoOHFRb285WEFJYTRuU3FfbTQ?oc=5",
+            "source": "Jiemian.com"
+          },
+          {
+            "title": "美四州起诉AI巨头 七研究员披露降安全标准",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YdFN5dF9JQ0VNdlRleDNvZmdmR2dDWTFLcmNlODFQcEk4VE9pS1dtMS1aMHFrMWdkd3NWbDVDamtOZC02am1HX1JJZmFkbGlVdEtBYldTWmI4OTFXbGRkVjAzLTU3NWpnZDRELTFLblF6UQ?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+            "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+            "source": "MarketWatch"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "美元投机多头连涨41周，人民币中间价创四年新高",
+        "dek": "12月30日，金十数据与证券之星报道，投机资金连续41周押注美元走强，美元或创2024年以来最大年涨幅；同日人民币兑美元中间价调升15点至6.7002，为2022年7月11日以来最高。美元多头拥挤与人民币走强同时出现。",
+        "evolution": [
+          {
+            "text": "12月30日，金十数据报道，投机资金连续41周押注美元走强，美元或创2024年以来最大年涨幅。证券之星同日以「投机多头连涨41周、看涨仓位趋于拥挤」为题报道，称美元强势能否延续是2027年焦点。两篇报道均未披露具体持仓规模。",
+            "kind": "fact",
+            "source_ids": [
+              "s042",
+              "s063"
+            ],
+            "sources": [
+              {
+                "title": "美元或创2024年以来最大年涨幅！投机资金连续41周押注美元走强-市场参考",
+                "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41SnFMaV9JUXQ2QU5zNGV6QnVNSGlNUEFGY0JWWXRBYk9ZQUVHZ29CQmZwcDQzd0lqa0tfZUZ5Uk1wLWRJbVM2Q0d1Skd6NTA?oc=5",
+                "source": "金十数据"
+              },
+              {
+                "title": "投机多头连涨41周、看涨仓位趋于拥挤美元强势能否延续成2027年焦点_滚动新闻_财经",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdWllQ2w2aDlNQUZkVTFOTUg0RTdpWnpoT2NYZXZWb2JTTlZHRXNCSDdjMEp3bFkxVlBtTEVFSHBlTEp4WG93MktnV084Nm4yV29zaWxSazIzWDF4azRxVQ?oc=5",
+                "source": "证券之星"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，新浪网报道，人民币兑美元中间价较上日调升15点至6.7002，升值至2022年7月11日以来最高。21财经同日复盘2026年全球货币市场，称非美货币分化、人民币表现亮眼。",
+            "kind": "fact",
+            "source_ids": [
+              "s041",
+              "s122"
+            ],
+            "sources": [
+              {
+                "title": "人民币兑美元中间价较上日调升15点至6.7002，升值至2022年7月11日以来最高！",
+                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZmVnWDNPMHJ5czVibTE2YWczUVhPczA1RTVUMmZIYXVxLUxPSjY2Z3ZuQ0xJbVpPRnRORHdMQnctTEpDY244cTZfNHdlVmNlb3JXb04xWXZTd1prNHlJSm1iT0N4REZINTJBRVJaOFFzZGp1MnlNbUZnZy1WLTJ1RnpOdw?oc=5",
+                "source": "新浪网"
+              },
+              {
+                "title": "2026年全球货币市场复盘：非美货币分化，人民币表现亮眼",
+                "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3hfZWxJaEZwU0RBT0JUWUJ6UExVaTM1WGFhMGU0S1NFRVoyci1SVUxRLWtiZTE4RG8wQWR1TEMxdnhlVEtYZ004N0ZKRnE4ZjVNd2ljdW4xMi0xM3hIOG5nd1VtTHliY1ZfdFA1TzNsR2hSVDVsNm1uby1EUkRZZlJ5cw?oc=5",
+                "source": "21财经"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，证券之星报道，美元兑欧元触及21个月高位后回落，欧元仍受美联储加息预期压制。同花顺财经报道，金价暴跌逾1%，创逾一个月新低；新浪财经称金价跌至一个月低点，美联储鹰派预期持续施压。",
+            "kind": "fact",
+            "source_ids": [
+              "s056",
+              "s084",
+              "s105"
+            ],
+            "sources": [
+              {
+                "title": "美元兑欧元触及21个月高位后回落，欧元仍受美联储加息预期压制_热点追踪",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqMlVzNUtsdlQ3amtGd2xkaTFVa216aTRIekwweHJJS1dZU1MzV0JGVUp4LTdtNmtyZ3BXY19nTlRxWWVocllJSWhPWTgyZk5FUlVhcGxhSTNoaUJXZE9nY2FR?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "黄金交易提醒：金价暴跌逾1%创逾一个月新低，美联储会议纪要重磅来袭！",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZTGlQQzdIZ1Z1bVpOSmp2b3F1bXlPRzRKVlhjdEtBSEFRUEZnZ0NaS1VuUTE3Q2NXM2RWYWlISndqTU85U29xbnpzWS1jbVlYNy1pQWhTSzZqZzRraHFKVnhB?oc=5",
+                "source": "同花顺财经"
+              },
+              {
+                "title": "金价跌至一个月低点，美联储鹰派预期持续施压金价",
+                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFpCTmFzVVRTTTlXWUwwRE16eXhFUmFkTFd0YW50bGg0eGRxb0trbXhYOHE4R25LdWhSNktpMVNValN6bjlIZ1pFV3FxLW5WV1pZSVJfM0NUajN6aGtDUlExaTZscXpYdnIxRnI0VEx4SjVjMVVTbXozQUtHMlBlSjRMRWNyQ3lURWc?oc=5",
+                "source": "新浪财经"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，KLSE Screener报道，美联储公布会议纪要前夕，美债收益率攀升、美股收低；英为财情报道，美股期货周二晚间小幅震荡，投资者静待会议纪要。汇通财经同日刊文讨论美联储2027年面临的四大难题，未给出具体数值。",
+            "kind": "fact",
+            "source_ids": [
+              "s110",
+              "s085",
+              "s016"
+            ],
+            "sources": [
+              {
+                "title": "美联储公布会议纪要前夕 美债收益率攀升美股收低",
+                "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTC15eWFFMGpvd0hLWmFvcnI2OC1FYk1yVFZmbVh4emd1bUxIUXdYR1hia2dKWmZnT1JscW5zdVl3SGcwQjQzVGFUaHRxdzZBdVpQUHk5VjVwRUVfd3ZCRjlGQjIxbmdQaHdkWEJKVllPTmpFaFhoZ1lMMHdoRlcxZUtrV2o4Rlo5WVBIYVpiakdzLU55RjBnQ05uYk9MTWtxdm9fOUtTWF9UcWNkUlUtendSX09HY2ZEVm1xNTRYMU90cU9ralpfaFhVWTBTQTdZMUFSSUw2NEZNQkpzWVdpcVJPZXRZX1dZX3hSQkFWNzF6c3N5Ry00azdlY3hTWUxXWlE5THFkbnRXVmhlakNwV3BScUg0UURnLVpTYTVxeEFjb3B2cWs1b19WSXd3S2ZrWVdaMkpUSGpQNF9xVUFqQ3VsRVNtbGtER3B4c0xYTlppZHpEVnoxTTg2aXEyRUx2M05tQi00OGo?oc=5",
+                "source": "KLSE Screener"
+              },
+              {
+                "title": "美股期货周二晚间小幅震荡，投资者静待美联储会议纪要 提供者 Investing.com",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04V3V4S2VYbFY3TTJtTHppWXdyMmJ1TlhJeWZ5U0xHR2ItOU52cmthRWVDb1M5X3E5dGR1YVpsWGg4akhzLVZidmFZQkNqeTMybXh3VVBjSXIwcG9iZlVWUkVxSUdxV055MFZtR0VCSHI?oc=5",
+                "source": "英为财情 Investing.com"
+              },
+              {
+                "title": "加息之路还要走多远？美联储2027面临四大难题",
+                "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbm50WDRUWUFWdW5xbVJBc3dwQUtDS2J3Y3JzbUlGaWI0V2ltcXJwaUs3YkJGTm5IUHNqSGtyMHYyM0xfNzA5RmRadHMtSTlKN2MwajIxSVRNSGs?oc=5",
+                "source": "汇通财经"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "41周的连续押注意味着美元多头仓位已高度集中，边际买盘减少。人民币中间价升至2022年7月以来最高，使以美元结算的采购与以人民币结算的收入之间出现汇兑差。持有美元应收款或以美元进货的经营者，需在会议纪要公布前确定对冲比例。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "12月30日，MarketWatch报道，道指与标普500出现自2025年4月以来首次「死亡交叉」，并称该指标多为滞后信号。同日全天候科技报道，BTIG认为美元、美债收益率与美股难以持续同涨，更担心美股掉队。",
+            "kind": "fact",
+            "source_ids": [
+              "s036",
+              "s092"
+            ],
+            "sources": [
+              {
+                "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+                "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+                "source": "MarketWatch"
+              },
+              {
+                "title": "美元、美债收益率和美股难以持续同涨，BTIG更担心美股掉队",
+                "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TY1hyeTFjZkwtalFDNlR3VkRCdThhc2VIWWhJVzdxS1ZNdXZUaEh1VlE1WEtLcDgtVkNxYWV4WUFiaEFiM0dDWmhn?oc=5",
+                "source": "全天候科技"
+              }
+            ]
+          },
+          {
+            "text": "会议纪要是本轮定价的第一个检验点。若纪要延续鹰派表述，美元与美债收益率的上行会继续压制金价与欧元；若出现对增长放缓的讨论，41周的拥挤多头将面临集中平仓。两种情形对现金流的影响方向相反，需分别准备应对。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s016",
+          "s036",
+          "s041",
+          "s042",
+          "s056",
+          "s063",
+          "s084",
+          "s085",
+          "s092",
+          "s105",
+          "s110",
+          "s122"
+        ],
+        "sources": [
+          {
+            "title": "加息之路还要走多远？美联储2027面临四大难题",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbm50WDRUWUFWdW5xbVJBc3dwQUtDS2J3Y3JzbUlGaWI0V2ltcXJwaUs3YkJGTm5IUHNqSGtyMHYyM0xfNzA5RmRadHMtSTlKN2MwajIxSVRNSGs?oc=5",
+            "source": "汇通财经"
+          },
+          {
+            "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+            "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+            "source": "MarketWatch"
+          },
+          {
+            "title": "人民币兑美元中间价较上日调升15点至6.7002，升值至2022年7月11日以来最高！",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZmVnWDNPMHJ5czVibTE2YWczUVhPczA1RTVUMmZIYXVxLUxPSjY2Z3ZuQ0xJbVpPRnRORHdMQnctTEpDY244cTZfNHdlVmNlb3JXb04xWXZTd1prNHlJSm1iT0N4REZINTJBRVJaOFFzZGp1MnlNbUZnZy1WLTJ1RnpOdw?oc=5",
+            "source": "新浪网"
+          },
+          {
+            "title": "美元或创2024年以来最大年涨幅！投机资金连续41周押注美元走强-市场参考",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41SnFMaV9JUXQ2QU5zNGV6QnVNSGlNUEFGY0JWWXRBYk9ZQUVHZ29CQmZwcDQzd0lqa0tfZUZ5Uk1wLWRJbVM2Q0d1Skd6NTA?oc=5",
+            "source": "金十数据"
+          },
+          {
+            "title": "美元兑欧元触及21个月高位后回落，欧元仍受美联储加息预期压制_热点追踪",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqMlVzNUtsdlQ3amtGd2xkaTFVa216aTRIekwweHJJS1dZU1MzV0JGVUp4LTdtNmtyZ3BXY19nTlRxWWVocllJSWhPWTgyZk5FUlVhcGxhSTNoaUJXZE9nY2FR?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "投机多头连涨41周、看涨仓位趋于拥挤美元强势能否延续成2027年焦点_滚动新闻_财经",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdWllQ2w2aDlNQUZkVTFOTUg0RTdpWnpoT2NYZXZWb2JTTlZHRXNCSDdjMEp3bFkxVlBtTEVFSHBlTEp4WG93MktnV084Nm4yV29zaWxSazIzWDF4azRxVQ?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "黄金交易提醒：金价暴跌逾1%创逾一个月新低，美联储会议纪要重磅来袭！",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZTGlQQzdIZ1Z1bVpOSmp2b3F1bXlPRzRKVlhjdEtBSEFRUEZnZ0NaS1VuUTE3Q2NXM2RWYWlISndqTU85U29xbnpzWS1jbVlYNy1pQWhTSzZqZzRraHFKVnhB?oc=5",
+            "source": "同花顺财经"
+          },
+          {
+            "title": "美股期货周二晚间小幅震荡，投资者静待美联储会议纪要 提供者 Investing.com",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04V3V4S2VYbFY3TTJtTHppWXdyMmJ1TlhJeWZ5U0xHR2ItOU52cmthRWVDb1M5X3E5dGR1YVpsWGg4akhzLVZidmFZQkNqeTMybXh3VVBjSXIwcG9iZlVWUkVxSUdxV055MFZtR0VCSHI?oc=5",
+            "source": "英为财情 Investing.com"
+          },
+          {
+            "title": "美元、美债收益率和美股难以持续同涨，BTIG更担心美股掉队",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TY1hyeTFjZkwtalFDNlR3VkRCdThhc2VIWWhJVzdxS1ZNdXZUaEh1VlE1WEtLcDgtVkNxYWV4WUFiaEFiM0dDWmhn?oc=5",
+            "source": "全天候科技"
+          },
+          {
+            "title": "金价跌至一个月低点，美联储鹰派预期持续施压金价",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFpCTmFzVVRTTTlXWUwwRE16eXhFUmFkTFd0YW50bGg0eGRxb0trbXhYOHE4R25LdWhSNktpMVNValN6bjlIZ1pFV3FxLW5WV1pZSVJfM0NUajN6aGtDUlExaTZscXpYdnIxRnI0VEx4SjVjMVVTbXozQUtHMlBlSjRMRWNyQ3lURWc?oc=5",
+            "source": "新浪财经"
+          },
+          {
+            "title": "美联储公布会议纪要前夕 美债收益率攀升美股收低",
+            "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTC15eWFFMGpvd0hLWmFvcnI2OC1FYk1yVFZmbVh4emd1bUxIUXdYR1hia2dKWmZnT1JscW5zdVl3SGcwQjQzVGFUaHRxdzZBdVpQUHk5VjVwRUVfd3ZCRjlGQjIxbmdQaHdkWEJKVllPTmpFaFhoZ1lMMHdoRlcxZUtrV2o4Rlo5WVBIYVpiakdzLU55RjBnQ05uYk9MTWtxdm9fOUtTWF9UcWNkUlUtendSX09HY2ZEVm1xNTRYMU90cU9ralpfaFhVWTBTQTdZMUFSSUw2NEZNQkpzWVdpcVJPZXRZX1dZX3hSQkFWNzF6c3N5Ry00azdlY3hTWUxXWlE5THFkbnRXVmhlakNwV3BScUg0UURnLVpTYTVxeEFjb3B2cWs1b19WSXd3S2ZrWVdaMkpUSGpQNF9xVUFqQ3VsRVNtbGtER3B4c0xYTlppZHpEVnoxTTg2aXEyRUx2M05tQi00OGo?oc=5",
+            "source": "KLSE Screener"
+          },
+          {
+            "title": "2026年全球货币市场复盘：非美货币分化，人民币表现亮眼",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3hfZWxJaEZwU0RBT0JUWUJ6UExVaTM1WGFhMGU0S1NFRVoyci1SVUxRLWtiZTE4RG8wQWR1TEMxdnhlVEtYZ004N0ZKRnE4ZjVNd2ljdW4xMi0xM3hIOG5nd1VtTHliY1ZfdFA1TzNsR2hSVDVsNm1uby1EUkRZZlJ5cw?oc=5",
+            "source": "21财经"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 29747,
+      "completion_tokens": 3278
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "国内跨年流动性获央行呵护，12月30日开展2000亿元七天期逆回购；人民币兑美元中间价调升15点至6.7002，为2022年7月11日以来最高。海外方面，美元或创2024年以来最大年涨幅，投机资金连续41周押注美元走强，金价跌至一个月低点，市场等待美联储会议纪要。AI资本开支继续扩张，中信建投预计OpenAI明年算力支出或超900亿美元，同时英伟达客户加速转向谷歌与AMD。",
+      "trends": [
+        {
+          "label": "美元拥挤交易",
+          "text": "投机资金连续41周押注美元走强，美元或创2024年以来最大年涨幅。美元与美债收益率同升压制金价，金价跌至一个月低点，非美货币与黄金资产短期承压。"
+        },
+        {
+          "label": "AI算力再定价",
+          "text": "中信建投预计OpenAI明年算力支出或超900亿美元，英伟达2026年参与139笔投资交易，较去年翻倍以上。资本开支扩张与客户转向谷歌、AMD并行，算力供应链议价结构正在变化。"
+        },
+        {
+          "label": "人民币偏强",
+          "text": "人民币兑美元中间价调升15点至6.7002，创2022年7月11日以来最高。美元强势与人民币中间价走强并存，出口企业结汇节奏与进口成本将同步调整。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "央行开展2000亿元七天期逆回购",
+          "text": "12月30日，央行开展2000亿元七天期逆回购操作，用于呵护跨年流动性。操作规模与期限明确，年末资金面紧张预期得到对冲。",
+          "source_ids": [
+            "s117"
+          ],
+          "sources": [
+            {
+              "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pdG1jSUZVNnQ5SWZyTE9QZ2FleG9YaUItZmktNktQYUkweVdKX2dhcVpta29PVW03SU5faEhCVS1kd0x6LUhKbjBDVlhrVm1leXlMbUljWkRvWXN1WW5PSXVR?oc=5",
+              "source": "证券之星"
+            }
+          ]
+        },
+        {
+          "title": "人民币中间价升至2022年7月以来最高",
+          "text": "12月30日，人民币兑美元中间价较上日调升15点至6.7002，升值至2022年7月11日以来最高。中间价走强与美元年涨幅预期形成对照。",
+          "source_ids": [
+            "s041"
+          ],
+          "sources": [
+            {
+              "title": "人民币兑美元中间价较上日调升15点至6.7002，升值至2022年7月11日以来最高！",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZmVnWDNPMHJ5czVibTE2YWczUVhPczA1RTVUMmZIYXVxLUxPSjY2Z3ZuQ0xJbVpPRnRORHdMQnctTEpDY244cTZfNHdlVmNlb3JXb04xWXZTd1prNHlJSm1iT0N4REZINTJBRVJaOFFzZGp1MnlNbUZnZy1WLTJ1RnpOdw?oc=5",
+              "source": "新浪网"
+            }
+          ]
+        },
+        {
+          "title": "美元或创2024年以来最大年涨幅",
+          "text": "12月30日，金十数据报道，美元或创2024年以来最大年涨幅，投机资金连续41周押注美元走强。看涨仓位趋于拥挤，美元强势能否延续成为2027年焦点。",
+          "source_ids": [
+            "s042",
+            "s063"
+          ],
+          "sources": [
+            {
+              "title": "美元或创2024年以来最大年涨幅！投机资金连续41周押注美元走强-市场参考",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41SnFMaV9JUXQ2QU5zNGV6QnVNSGlNUEFGY0JWWXRBYk9ZQUVHZ29CQmZwcDQzd0lqa0tfZUZ5Uk1wLWRJbVM2Q0d1Skd6NTA?oc=5",
+              "source": "金十数据"
+            },
+            {
+              "title": "投机多头连涨41周、看涨仓位趋于拥挤美元强势能否延续成2027年焦点_滚动新闻_财经",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZdWllQ2w2aDlNQUZkVTFOTUg0RTdpWnpoT2NYZXZWb2JTTlZHRXNCSDdjMEp3bFkxVlBtTEVFSHBlTEp4WG93MktnV084Nm4yV29zaWxSazIzWDF4azRxVQ?oc=5",
+              "source": "证券之星"
+            }
+          ]
+        },
+        {
+          "title": "金价跌至一个月低点",
+          "text": "12月30日，金价暴跌逾1%，创逾一个月新低，美联储鹰派预期持续施压。投资者等待美联储会议纪要公布，黄金承压震荡。",
+          "source_ids": [
+            "s084",
+            "s105"
+          ],
+          "sources": [
+            {
+              "title": "黄金交易提醒：金价暴跌逾1%创逾一个月新低，美联储会议纪要重磅来袭！",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZTGlQQzdIZ1Z1bVpOSmp2b3F1bXlPRzRKVlhjdEtBSEFRUEZnZ0NaS1VuUTE3Q2NXM2RWYWlISndqTU85U29xbnpzWS1jbVlYNy1pQWhTSzZqZzRraHFKVnhB?oc=5",
+              "source": "同花顺财经"
+            },
+            {
+              "title": "金价跌至一个月低点，美联储鹰派预期持续施压金价",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFpCTmFzVVRTTTlXWUwwRE16eXhFUmFkTFd0YW50bGg0eGRxb0trbXhYOHE4R25LdWhSNktpMVNValN6bjlIZ1pFV3FxLW5WV1pZSVJfM0NUajN6aGtDUlExaTZscXpYdnIxRnI0VEx4SjVjMVVTbXozQUtHMlBlSjRMRWNyQ3lURWc?oc=5",
+              "source": "新浪财经"
+            }
+          ]
+        },
+        {
+          "title": "中信建投预计OpenAI明年算力支出超900亿美元",
+          "text": "12月30日，中信建投研报称，OpenAI与Anthropic密集发布新模型，OpenAI明年算力支出或超900亿美元。算力开支规模成为模型竞赛的成本约束。",
+          "source_ids": [
+            "s091"
+          ],
+          "sources": [
+            {
+              "title": "中信建投：OpenAI与Anthropic密集发布新模型OpenAI明年算力支出或超900亿美元_券商最新研判",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zS2twQjFIWEt4dVloYXRzRldCSUctYzRtMmNqN19UdklZZDdCZ0ZVMlFoWlVMUXRlaEFnY2k3OHFqb2c4dFNuOXZrckJTLWhfQTRJSXZUQWYwN1JBS25zUnhR?oc=5",
+              "source": "证券之星"
+            }
+          ]
+        },
+        {
+          "title": "英伟达客户加速转向谷歌与AMD",
+          "text": "12月30日，QQ News与大河财立方报道，英伟达客户加速多元化采购，谷歌预计明年芯片产量追平，客户转向谷歌和AMD。英伟达AI芯片供应格局出现松动。",
+          "source_ids": [
+            "s071",
+            "s072"
+          ],
+          "sources": [
+            {
+              "title": "英伟达AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和AMD",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NS084TEJFSXFiTm85ZzFOZ2ZKZ0N6elVwLVdKaEpwMnhlMnhQcjhCRFFwY0VhT0Z4NWFhQ2RHQ2o2UGVjT0ZmZXZnSEM4VW8zU0tMU2p3?oc=5",
+              "source": "QQ News"
+            },
+            {
+              "title": "英伟达客户加速多元化采购 谷歌和AMD芯片竞争力上升",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTUDM3RGh4UnI1WFdlRDVHZGxLeFpwQXkwNUJCcWNwYUUwb01zQVNCYjZyc21MZGRyMFFZdkhiUFpuWUJERDZZYVFhTUJad3MzSVJB?oc=5",
+              "source": "大河财立方"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "Berkan 的 AI 微 SaaS",
+      "one_liner": "单人运营的 AI 微 SaaS 产品，近30天收入4.5万美元。",
+      "acquisition": "素材仅披露 Starter Story 访谈标题与收入数据，未给出具体获客渠道、投放成本与转化率。可确认的是产品以订阅制微 SaaS 形态运行，近30天收入4.5万美元；获客细节需回到访谈原文核实，不能据此推断渠道结构。",
+      "delivery": "素材未披露人力结构、工具链与边际成本。可确认主体为单人运营的微 SaaS，收入规模为近30天4.5万美元；交付环节的自动化程度与服务器成本需另行核实。",
+      "monetization": "素材给出近30天收入4.5万美元，折合月经常性收入量级约4.5万美元。定价档位、客单价与付费用户数未披露；订阅制是标题中明确讨论的变现方式之一。",
+      "reusable": [
+        "先验证单一功能能否支撑月入4.5万美元量级，再扩产品线",
+        "订阅制与一次性付费的取舍按获客渠道成本测算，不按产品形态判断",
+        "单人产品把收入口径统一到近30天实收，便于逐月对比增长"
+      ],
+      "source_ids": [
+        "s002"
+      ],
+      "sources": [
+        {
+          "title": "How I Built It: $45K/month AI Micro-SaaS - Starter Story",
+          "url": "https://www.starterstory.com/stories/how-i-built-it-45k-month-ai-micro-saas",
+          "source": "案例检索"
+        }
+      ]
+    },
+    "github": [
+      {
+        "repo": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "what": "面向红队的自主黑客智能体，用 Python 实现攻击流程自动化。",
+        "tech": "以智能体编排替代固定脚本，攻击步骤由模型决策推进。",
+        "usecase": "红队演练、渗透测试流程自动化。"
+      },
+      {
+        "repo": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "what": "开源微信桌面客户端替代方案，提供 CLI、API 与 AI 智能体接入。",
+        "tech": "Rust 实现，面向桌面、命令行与接口三种调用方式。",
+        "usecase": "把微信消息流接入自有智能体与自动化流程。"
+      },
+      {
+        "repo": "infiniflow/ragflow",
+        "url": "https://github.com/infiniflow/ragflow",
+        "what": "检索增强生成引擎，已扩展为智能体原生的上下文基础设施。",
+        "tech": "Go 实现，从 RAG 引擎演进为上下文数据库。",
+        "usecase": "企业知识库检索与智能体上下文供给。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "12月30日，湖南省工业互联网一体化进园区现场观摩会永州站暨绿能智算应用场景交流会召开。",
+            "source_ids": [
+              "s018"
+            ],
+            "sources": [
+              {
+                "title": "湖南省工业互联网一体化进园区现场观摩会（永州站）暨绿能智算应用场景交流会召开",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UNzFqWFJMUEs3TE1sWFhJeGItU3hxajdPZGdKRkZyYldhNjlkNzJwNDRzV005b01jX2xONGl2ejVZR3pUZ0pUdGdIUkhOV1QwQU11RFdpRllzbnptMkV3eWFB?oc=5",
+                "source": "湖南红网"
+              }
+            ]
+          },
+          {
+            "text": "12月30日，微博早报提及首届无锡OPC乡创黑客松大赛，以及全球首款5000台消费级人形机器人。",
+            "source_ids": [
+              "s099"
+            ],
+            "sources": [
+              {
+                "title": "早报丨全球首款5000台消费级人形机器人；首届无锡OPC乡创黑客松大赛",
+                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVzFYZTRRcFVQNkxZYUpSbnlsbXdlU3QxaTdhSkEtWFhKNEFLaC01aHp2Wmh1Mk9LUXFlbnZIUkZJNndndkVwYWpiSHoyTTFnajF6MHZRQmN6NFdrMVBUbUlaRHVMd3FqazRMMzg2dUdWYkZLc3d2Q0E1MUhvUHgyd3FOTDI?oc=5",
+                "source": "微博"
+              }
+            ]
+          },
+          {
+            "text": "12月29日，大成中证工业互联网主题ETF基金份额增加200万份，重仓北方华创、比亚迪、工业富联。",
+            "source_ids": [
+              "s119"
+            ],
+            "sources": [
+              {
+                "title": "12月29日大成中证工业互联网主题ETF基金份额增加200万份，重仓股北方华创、比亚迪、工业富联",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BekNGRVhYNDY0ZlBBUVRqZzVGRHFwTmFZVElrMkdYSkxBQThuc01fMUo4dm1FUnVwSS1RLVl1d2FSazNUdk05amh2RlBNUkVoQUZHTDdPVmRZR3lFbm9zTktR?oc=5",
+                "source": "证券之星"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [
+          {
+            "text": "YouTube 视频讨论 YouTube 是否正在收紧对 AI 内容的处理。",
+            "source_ids": [
+              "s006"
+            ],
+            "sources": [
+              {
+                "title": "Is YouTube Cracking Down on AI Content?",
+                "url": "https://www.youtube.com/watch?v=0HeqIVMsO48",
+                "source": "YouTube"
+              }
+            ]
+          },
+          {
+            "text": "YouTube 教程演示用 Seedance 2.5 与 Kling 4.0 在数分钟内生成视频。",
+            "source_ids": [
+              "s003"
+            ],
+            "sources": [
+              {
+                "title": "I Created a Viral Video Using AI in Minutes! (Seedance 2.5 + Kling 4.0)",
+                "url": "https://www.youtube.com/watch?v=enEIpp9cCxM",
+                "source": "YouTube"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "X",
+        "items": [],
+        "empty_note": "今日无可核实热点"
+      },
+      {
+        "channel": "TikTok",
+        "items": [
+          {
+            "text": "TikTok 视频演示用 CapCut 模板，以本人照片复刻 AI 视频中的舞蹈动作。",
+            "source_ids": [
+              "s011"
+            ],
+            "sources": [
+              {
+                "title": "MC.Creator on TikTok",
+                "url": "https://www.tiktok.com/@monicaanuran_18/video/7722417078090714388",
+                "source": "TikTok"
+              }
+            ]
+          },
+          {
+            "text": "TikTok 创作者讨论用 Claude Code 的 /goal 循环让 Claude 执行、检查并修复失败任务。",
+            "source_ids": [
+              "s009"
+            ],
+            "sources": [
+              {
+                "title": "Alex Tsoi | AI with Alex on TikTok",
+                "url": "https://www.tiktok.com/@alextsoi.ai/video/7723279992435756291",
+                "source": "TikTok"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      }
+    ],
+    "_overlap": 0.033,
+    "date": "2026-12-30",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2026-12-30.mp3",
+    "duration": 821.3,
+    "size": 4927968,
+    "chars": 4143
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 10,
+      "tiktok": 10,
+      "x": 8,
+      "econ": 24,
+      "ai": 34,
+      "industry": 10,
+      "macro": 18,
+      "tech": 6
+    },
+    "github": 11,
+    "x_trends": 0,
+    "youtube": 77,
+    "failures": [],
+    "dropped_seen": 22,
+    "usage": {
+      "prompt_tokens": 29747,
+      "completion_tokens": 3278
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.033
+  }
+}

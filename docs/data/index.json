@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "SpaceX发布Grok 5，动用22万颗GPU",
+    "quote": "客户为结果付费，不为你的工时付费。",
+    "duration": 626.0,
+    "audio": "audio/brief-2027-01-01.mp3",
+    "url": "d/2027-01-01.html"
+  },
+  {
     "date": "2026-12-30",
     "title": "四州起诉OpenAI等企业，七名前研究员作证",
     "quote": "把安全合规当作成本项的企业，会在下一轮采购中被直接筛掉。",
@@ -102,21 +110,5 @@
     "duration": 733.1,
     "audio": "audio/brief-2026-12-18.mp3",
     "url": "d/2026-12-18.html"
-  },
-  {
-    "date": "2026-12-17",
-    "title": "Skydive上线次日遭逆向，实测出现兼容故障",
-    "quote": "定价不是把门槛压低，而是把交付成本算清。",
-    "duration": 827.5,
-    "audio": "audio/brief-2026-12-17.mp3",
-    "url": "d/2026-12-17.html"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "OpenAI推出Skydive，语音实时操控电脑",
-    "quote": "利率不等人，现金流也不等人；能提前定价的，只有自己的成本。",
-    "duration": 801.6,
-    "audio": "audio/brief-2026-12-16.mp3",
-    "url": "d/2026-12-16.html"
   }
 ]

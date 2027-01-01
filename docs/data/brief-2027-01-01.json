@@ -1,0 +1,729 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:31:55+08:00",
+  "brief": {
+    "quote": {
+      "text": "客户为结果付费，不为你的工时付费。",
+      "note": "定价锚定交付价值，而非投入时间；独立经营者尤其要守住这条线。"
+    },
+    "features": [
+      {
+        "field": "AI",
+        "tier": "main",
+        "title": "SpaceX发布Grok 5，动用22万颗GPU",
+        "dek": "1月1日，SpaceX开放Grok 5测试版，称其在特斯拉与SpaceX工程测试中领先公开模型；训练动用22万颗英伟达GPU，耗时11天，公司已投用超120万颗GPU。",
+        "evolution": [
+          {
+            "text": "1月1日，SpaceX在其超级智能站点公布Grok 5并开放测试版，声称该模型在特斯拉与SpaceX的内部工程测试中优于现有公开模型。报道未披露参数量、定价与开放范围。",
+            "kind": "fact",
+            "source_ids": [
+              "s115",
+              "s110"
+            ],
+            "sources": [
+              {
+                "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+                "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
+                "source": "spacexsi.com"
+              },
+              {
+                "title": "SpaceX opens Grok 5 beta, claiming it tops public models on Tesla and SpaceX engineering tests",
+                "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0g4c2RMeFJ1cGpqNHN5c2dsTEhRMGFOUmJTZHNteHdqMHNwbUVJejh5MnNLbk9HUFlzQVF2Vnp0WUIwUVZCdl83cFUwNnE4cjlaSGJIQ192ZUloRS1aLXpnckhCbldFV3RfNUY0NzRTVDIxUkJUTFliN1VIQ0JEOXBIeUVIZjN1YTQtQkJjRlgxeW5kRlo0aExZTTV1NjJ2cjJYdGMxU0daVFZOaS1RZWlwQ196ci10bU5tRg?oc=5",
+                "source": "Arageek"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，证券之星报道，Grok 5训练动用22万颗英伟达GPU，耗时11天；搜狐网同日称SpaceX已投入使用超过120万颗英伟达GPU。两组数字指向同一算力体系。",
+            "kind": "fact",
+            "source_ids": [
+              "s025",
+              "s051"
+            ],
+            "sources": [
+              {
+                "title": "全球“AI御四家”成形？22万颗英伟达GPU仅用11天炼出Grok 5！SpaceX(SPCX.US)跻身AI第一梯队",
+                "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GZlk2dWJQS3ZBMHh4clV4Q0d4SDlxRWxCQ291a2VmdWlDTTg4R3V5NURWeDNPcjljNnJiTi1QR2lXdUNrSUNBSW8xcmowYzRmUmZjeTVDVFljaXNnSjRtNw?oc=5",
+                "source": "证券之星"
+              },
+              {
+                "title": "算力惊人！SpaceX已投入使用超120万颗英伟达GPU！",
+                "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzhFOUt6Z2s1VmduVWlRMWp6NWgtU3k1Z3gwNTFfZnd5YldTMGw2RDdrSmpzLWlOM045c1JfRlpPN0l4YUZTYXJ1VnlOVDhwTzdQcWJPdXBGdHFjOHhENTc2eURFMTNoU2lnR3gxbk80Uk1qV2RlNGxxSDk1RDRpdkZxUTkxMGVEdmlmeA?oc=5",
+                "source": "搜狐网"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，极客公园记录，SpaceX推出Grok 5，称其媲美友商旗舰模型；FourWeekMBA同日报道，该模型以SpaceX自身工程任务为测试场景。",
+            "kind": "fact",
+            "source_ids": [
+              "s043",
+              "s100"
+            ],
+            "sources": [
+              {
+                "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上AI 前线，重启创业；全球 3.5 亿部iPhone 面临安全威胁",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LWkN1Ql94T3p0N3NmMS1WY2ptM0tfMGg4S19mOFNGVC1HZXNkRkdvdzlPOWtWalJPR1pXTGRVcFBYNG1aOGlpMnRYU1I?oc=5",
+                "source": "极客公园"
+              },
+              {
+                "title": "SpaceX (SPCX) Launches Grok 5, Tested on Its Own Engineering",
+                "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nVFhiVzJFYV93c2FpQ0NGUk44bkRZd2t5U0Q4RkFpN09vd2dUN1JGQ2xudWw3d3Ftanp4NmcxTUxkTzRqWkw0dUpzdjI3eTNfRHJ2ZGhWcTNBRFhUVGg4cjY2Z1preXl6a1hObDU0T2twa0lVZWJQMA?oc=5",
+                "source": "FourWeekMBA"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，Hacker News首页出现Grok 5与River-1-Base并列的讨论帖，72分、12条评论；同日另有开源权重模型River-1-Base的解析文章，参数规模2.66T。",
+            "kind": "fact",
+            "source_ids": [
+              "s075",
+              "s050"
+            ],
+            "sources": [
+              {
+                "title": "Grok 5 and River-1-Base",
+                "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+                "source": "Hacker News"
+              },
+              {
+                "title": "River-1-Base: 2.66T Open-Weight AI Model Explained",
+                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmY4TG1sVEhNSTVsbFlsc0toOUVCMF9FbHA1Z1pITUtsMzNYYTlwZ2VIUzRCaFQwVW9pWE9QT0xzclJPUjhUZk40OE5UQUktamNzLWltcURQMk1vTVdreWJJakhMb0M5bjdGZjFMbldFRWdTMTNRZHpBeHljaXZRUFUyUWsyYnFZYmdCbnNaWQ?oc=5",
+                "source": "shattered.io"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "SpaceX以自有工程任务作为模型评测场景，等于把训练、评测、使用放在同一体系内。外部客户难以复现其成绩，模型能力的可比性下降，采购方需要自建评测集。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "22万颗GPU、11天完成训练，说明前沿模型的算力门槛已经抬到单一企业难以承担的量级。独立开发者能参与的部分集中在应用层、数据层与垂直评测。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "1月1日，同批报道显示开源权重路线同步推进：River-1-Base参数规模2.66T，Inworld宣布在OpenRouter上线半价DeepSeek V4.1 Flash。闭源旗舰与低价开源并行。",
+            "kind": "fact",
+            "source_ids": [
+              "s050",
+              "s103"
+            ],
+            "sources": [
+              {
+                "title": "River-1-Base: 2.66T Open-Weight AI Model Explained",
+                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmY4TG1sVEhNSTVsbFlsc0toOUVCMF9FbHA1Z1pITUtsMzNYYTlwZ2VIUzRCaFQwVW9pWE9QT0xzclJPUjhUZk40OE5UQUktamNzLWltcURQMk1vTVdreWJJakhMb0M5bjdGZjFMbldFRWdTMTNRZHpBeHljaXZRUFUyUWsyYnFZYmdCbnNaWQ?oc=5",
+                "source": "shattered.io"
+              },
+              {
+                "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
+                "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
+                "source": "Digg"
+              }
+            ]
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s025",
+          "s043",
+          "s050",
+          "s051",
+          "s075",
+          "s100",
+          "s103",
+          "s110",
+          "s115"
+        ],
+        "sources": [
+          {
+            "title": "全球“AI御四家”成形？22万颗英伟达GPU仅用11天炼出Grok 5！SpaceX(SPCX.US)跻身AI第一梯队",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GZlk2dWJQS3ZBMHh4clV4Q0d4SDlxRWxCQ291a2VmdWlDTTg4R3V5NURWeDNPcjljNnJiTi1QR2lXdUNrSUNBSW8xcmowYzRmUmZjeTVDVFljaXNnSjRtNw?oc=5",
+            "source": "证券之星"
+          },
+          {
+            "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上AI 前线，重启创业；全球 3.5 亿部iPhone 面临安全威胁",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LWkN1Ql94T3p0N3NmMS1WY2ptM0tfMGg4S19mOFNGVC1HZXNkRkdvdzlPOWtWalJPR1pXTGRVcFBYNG1aOGlpMnRYU1I?oc=5",
+            "source": "极客公园"
+          },
+          {
+            "title": "River-1-Base: 2.66T Open-Weight AI Model Explained",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmY4TG1sVEhNSTVsbFlsc0toOUVCMF9FbHA1Z1pITUtsMzNYYTlwZ2VIUzRCaFQwVW9pWE9QT0xzclJPUjhUZk40OE5UQUktamNzLWltcURQMk1vTVdreWJJakhMb0M5bjdGZjFMbldFRWdTMTNRZHpBeHljaXZRUFUyUWsyYnFZYmdCbnNaWQ?oc=5",
+            "source": "shattered.io"
+          },
+          {
+            "title": "算力惊人！SpaceX已投入使用超120万颗英伟达GPU！",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzhFOUt6Z2s1VmduVWlRMWp6NWgtU3k1Z3gwNTFfZnd5YldTMGw2RDdrSmpzLWlOM045c1JfRlpPN0l4YUZTYXJ1VnlOVDhwTzdQcWJPdXBGdHFjOHhENTc2eURFMTNoU2lnR3gxbk80Uk1qV2RlNGxxSDk1RDRpdkZxUTkxMGVEdmlmeA?oc=5",
+            "source": "搜狐网"
+          },
+          {
+            "title": "Grok 5 and River-1-Base",
+            "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+            "source": "Hacker News"
+          },
+          {
+            "title": "SpaceX (SPCX) Launches Grok 5, Tested on Its Own Engineering",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nVFhiVzJFYV93c2FpQ0NGUk44bkRZd2t5U0Q4RkFpN09vd2dUN1JGQ2xudWw3d3Ftanp4NmcxTUxkTzRqWkw0dUpzdjI3eTNfRHJ2ZGhWcTNBRFhUVGg4cjY2Z1preXl6a1hObDU0T2twa0lVZWJQMA?oc=5",
+            "source": "FourWeekMBA"
+          },
+          {
+            "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
+            "source": "Digg"
+          },
+          {
+            "title": "SpaceX opens Grok 5 beta, claiming it tops public models on Tesla and SpaceX engineering tests",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0g4c2RMeFJ1cGpqNHN5c2dsTEhRMGFOUmJTZHNteHdqMHNwbUVJejh5MnNLbk9HUFlzQVF2Vnp0WUIwUVZCdl83cFUwNnE4cjlaSGJIQ192ZUloRS1aLXpnckhCbldFV3RfNUY0NzRTVDIxUkJUTFliN1VIQ0JEOXBIeUVIZjN1YTQtQkJjRlgxeW5kRlo0aExZTTV1NjJ2cjJYdGMxU0daVFZOaS1RZWlwQ196ci10bU5tRg?oc=5",
+            "source": "Arageek"
+          },
+          {
+            "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+            "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
+            "source": "spacexsi.com"
+          }
+        ]
+      },
+      {
+        "field": "国际经济",
+        "tier": "main",
+        "title": "特朗普将加拿大汽车关税上调至35%",
+        "dek": "1月1日，特朗普将加拿大汽车及零部件关税由25%上调至35%；赴美扩产可享10%优惠税率，卡尼公开反驳，安大略省省长呼吁对等反制。",
+        "evolution": [
+          {
+            "text": "1月1日，联合早报报道，特朗普将加拿大汽车关税从25%调高至35%；星岛头条、世界新闻网同日以同一幅度报道该决定，涉及汽车及零部件。",
+            "kind": "fact",
+            "source_ids": [
+              "s082",
+              "s054",
+              "s077"
+            ],
+            "sources": [
+              {
+                "title": "特朗普将加拿大汽车关税从25%调高至35%",
+                "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMWdwMi1Ra0Q5Rk0yZTI0SlhXdU4zZEVPSm9GekNIazZzdUx6Yk01WGFleFYtVGZnNktTYkktdjJlUy1DcWlmbk0wc1NVMWRYWnpMemdGMTB3a05KZlh0RlZ6d3dPR3hRQnJR?oc=5",
+                "source": "联合早报"
+              },
+              {
+                "title": "美加贸易战 | 特朗普再出招 加拿大汽车关税升至35%",
+                "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPMlowSFN0V3BFbTlyNzJhclVsQjByNDgwQzBmbnhMZTBBNmpQNTlhSHcwVm53dmxKdWpxN2hydlAwZ0xwbVJBNF81ODQ0d3RQVnlxbFVJcFFkREtFVVhFdGFxZTRuaEtaUk40LUlyR0ZqSlZyRU1FbXRfNmgyYng4RjV1X0tWakhBX1lLQ2JLc2tnNWxQd2xPbURmU1RRSjFLYndPcHk5emJPanZHTGpGbTRUSV84NXJqeVg0b0gyX3d2THRKY1I4MFdscUdEdzQwM1Z2ZFJUenJsaGg5aWhFQUFRb2w2UHItdVpuc1FZUTA0R1Q5VUFuUjJFX2NOZ1U5anhpbUZnT29UZWRmMkJNV0JQbGpVbkVzbm11SmRORUdSd25iTjhQdXdUbGc3ZmVpang4Nm1MaDBMUE16N2VZX3c5ZmdzMjdXRkFaR3ZIS3ZVSFlwOG8tM2xmbHVTSGZCeWI0Z0RMajZ4SXhPd3VpWWlGWF9JUUN1SXBURFUySmIxRlk5ZENweGltRTAwd0t0eXNhUEUyWVJ6QmxtSmFF?oc=5",
+                "source": "星島頭條"
+              },
+              {
+                "title": "川普再揮關稅大刀 加拿大汽車關稅調升至35%",
+                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CTllyUXFZdkNrV3FLelRoaXg1Rnp4dF9lMFFwbktNYnU0MW92NFRqU1Vxc3VoZkNfYXB1MktXejVISWptUjB2S1FNYVU1OVlzWUY2SlhKbEsyN0RhY2ZWblkzSUlyZkF5RXfSAWdBVV95cUxQUDVfOTJrZHBLMDZOTUZWLVY2cTZHVTF0Qmo3MGpteHRFNWJPNEQyZjJncmpfb0JfVEotMDZLdnNaRUUxSC00azM0SDU2MjZwc2NDbW1aRm9lalJEOHBKeDljLWY4RlRR?oc=5",
+                "source": "世界新聞網"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，腾讯新闻报道，赴美扩产的企业可享10%优惠税率；CEO Economy同日称该措施覆盖汽车及零部件，美加贸易裂痕加深。",
+            "kind": "fact",
+            "source_ids": [
+              "s095",
+              "s081"
+            ],
+            "sources": [
+              {
+                "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+                "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xZ3BEeF9IbmJhRDZwTW1rTWdSSWFCVVkyYUhXM3FLbGlucW5NQjdQeWFYY29ZOTRBeE9tT2RMd1hVaUxMUE5Ja1Y2WDduT2Q5czAxdFdR?oc=5",
+                "source": "腾讯新闻"
+              },
+              {
+                "title": "特朗普将加拿大汽车及零部件关税上调至35%，贸易裂痕加深",
+                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkFOVzB3SkFTVzVrZDdtYXBpTHRhd0xiWm8xOHprSjlpcVY3TmZGcF9Pa2k1RVNic1dLbjE2a1d6TjFwNFQyTlFhMUhkQ2hQTjMtNWdhR1d0TC0weWY5dVlISEI5Q3U1a0MtTHAwZjV4UEhsdjhLQ2FqMi1hOF9BM1Y1Yk1KRGdUUl9mZC01RDA5U3NxWERuVEk2LTZkWTJEYWJMb2M2Yw?oc=5",
+                "source": "CEO Economy"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，Financial Times报道，该决定招致卡尼公开反驳，并可能加剧美国的可负担性危机；港美股资讯称安大略省省长呼吁对等反制。",
+            "kind": "fact",
+            "source_ids": [
+              "s074",
+              "s034"
+            ],
+            "sources": [
+              {
+                "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+                "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+                "source": "Financial Times"
+              },
+              {
+                "title": "加税至35%！特朗普关税大棒砸向加拿大，安大略省省长呼吁对等反制 港美股资讯",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra2ZxejlUb3RZZmJBWWFBVnkyVHZCVlM1dmgtY0N4Z3RrOGxmYlo0S19oMVpQWkIteXJEZi1KLTVib3Z3ZUhVOGFfTi1qcWFLcjJKaWxyZ2FJTGxhb1FxTjN3?oc=5",
+                "source": "www.hstong.com"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，KLSE Screener报道，美国同日加征精炼铜关税，全球铜供应可能进一步吃紧；大纪元称美加贸易战升级。",
+            "kind": "fact",
+            "source_ids": [
+              "s049",
+              "s086"
+            ],
+            "sources": [
+              {
+                "title": "美国加征精炼铜关税 全球铜供应恐进一步吃紧",
+                "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQa0dVRndtVnBTUlUyLTgzVGF4WEstRkpJcU1DWUh1ZXB3YWZWR0ZDZnk4cjdtN2hNM1RrVlF6aGVsbHhlcmNnWXUxQ3ZjZlRjeEY5MDNqcWNhMnBGRUVQTmZTNXZ1RUVLa2duODZSQVBZSS14SldjUHRVRVhEM1c2TTlwNnRRVmgtTzdLa0FfR3pXVmJXclFKYmJUZHJ4RnZZUGlmbzRhQWxlUWhKc0x0Yi1TalRlNk04dnhEcnI1Z1RvLWdnVHU4S3hvUm1EazdHQmFqa3FtVnY0WEdXZzlsNjRDbmg0VTFvS3JGT2lPblBCQURYV3BYc1lSSGlUU0puQnBmTEN1QVZSa0xmRzc0Wlk3TmNSeF91Z3RFMjJfdlhYaEZLcVM3UC1CbF9LTHN3bDdYT2JfQlNuWjJINzFlS3F2V1pTaGduTXhTdjd1NVk?oc=5",
+                "source": "KLSE Screener"
+              },
+              {
+                "title": "川普提高加汽車關稅至35% 美加貿易戰升級",
+                "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYmJXVjFhbV9kclI5ajFwc0JyWThJZ3NQNnl2Tng5OEJSZ1pmUG5BTDZnZnd0U2xtbE0tVGh6MXB4a1pfbU5CMnprWWlqRnFuT003VWNQc3ZCQTBrYjEzb0x30gFnQVVfeXFMUFpKRHRoa25SN1pDUVFKc2VTcGhiU2pXaVVlUzBiaW80OW54TWllY3haTHNOaTFIbnN4RlUxRHdBRHFmTm5vMUZTZW41dDJ1ZEZZaUFPb1ZTZ3ZLMWNzdTZiODYwZ2pKcw?oc=5",
+                "source": "大紀元"
+              }
+            ]
+          }
+        ],
+        "context": [
+          {
+            "text": "汽车与零部件被纳入35%税率，北美供应链的成本核算需要重做。在加拿大设厂、向美国销售的企业，需要在关税与赴美扩产的10%优惠税率之间重新比较。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          },
+          {
+            "text": "1月1日，全天候科技报道，美债年末遭大举抛售，10年期收益率逼近5.2%，创1999年以来最高年终水平；KLSE Screener称2年期公债收益率创两年多新高。",
+            "kind": "fact",
+            "source_ids": [
+              "s028",
+              "s058"
+            ],
+            "sources": [
+              {
+                "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+                "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03ZUZsbzhIaVJKRDdVYWozT0k5a085dHBjLVpCTVFja0w5eTJ3SFZiRTR6akw2b2ZfaVc2Y21XbHhEVHBodWJrWW5B?oc=5",
+                "source": "全天候科技"
+              },
+              {
+                "title": "美国通胀疑虑升温 2年期公债收益率创两年多新高",
+                "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQ1gyYWVhNlhZZG1GcFJwUUUtVDlNUUJMNDZfYk5Ra1RzVVA0ZHJ5UWV0bzMyQ3JvdUozc0NWX1FQeDBuQV9YMjFidmJmakMxYUx4MjQ2VWZLYlAxaWZHNnZrX2RDVk5BNjJGclVWME05OFhxWWdrTER3QWJlSnhoTGtaSDRST05WUk9XWTJpbHU1XzBGR2JZUGg0cmM1ejc2WjZHVW1TZ0NZUERiZXMtREh6M1FpdDF1eTdTcUt3cnVZOWNTSG9MNG5YYXB3emdlaTYyWm5DQ3N1NEVRbVhkdXl5SUNlYTI3b2JUdlNRMHdVVTdTTFJTQmo3OEcyR0l3a2s3MmpMTGs4SUJoU0dlMzgyX3lneVlLRVp5MEd5OXBPaDBCWmxiZGdETGpIMDhTSGd2UWFBM0lpUVREYVJiMGprTWRWMFBOZGtkbkxRbFRROHpjVXRoaTdhQnltQQ?oc=5",
+                "source": "KLSE Screener"
+              }
+            ]
+          },
+          {
+            "text": "关税与利率同时上行，会同时推高进口成本与融资成本。以北美为主要市场的经营者，2027年一季度需要重新测算报价与库存周期。",
+            "kind": "judgment",
+            "source_ids": [],
+            "sources": []
+          }
+        ],
+        "downgrade_note": "",
+        "source_ids": [
+          "s028",
+          "s034",
+          "s049",
+          "s054",
+          "s058",
+          "s074",
+          "s077",
+          "s081",
+          "s082",
+          "s086",
+          "s095"
+        ],
+        "sources": [
+          {
+            "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03ZUZsbzhIaVJKRDdVYWozT0k5a085dHBjLVpCTVFja0w5eTJ3SFZiRTR6akw2b2ZfaVc2Y21XbHhEVHBodWJrWW5B?oc=5",
+            "source": "全天候科技"
+          },
+          {
+            "title": "加税至35%！特朗普关税大棒砸向加拿大，安大略省省长呼吁对等反制 港美股资讯",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra2ZxejlUb3RZZmJBWWFBVnkyVHZCVlM1dmgtY0N4Z3RrOGxmYlo0S19oMVpQWkIteXJEZi1KLTVib3Z3ZUhVOGFfTi1qcWFLcjJKaWxyZ2FJTGxhb1FxTjN3?oc=5",
+            "source": "www.hstong.com"
+          },
+          {
+            "title": "美国加征精炼铜关税 全球铜供应恐进一步吃紧",
+            "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQa0dVRndtVnBTUlUyLTgzVGF4WEstRkpJcU1DWUh1ZXB3YWZWR0ZDZnk4cjdtN2hNM1RrVlF6aGVsbHhlcmNnWXUxQ3ZjZlRjeEY5MDNqcWNhMnBGRUVQTmZTNXZ1RUVLa2duODZSQVBZSS14SldjUHRVRVhEM1c2TTlwNnRRVmgtTzdLa0FfR3pXVmJXclFKYmJUZHJ4RnZZUGlmbzRhQWxlUWhKc0x0Yi1TalRlNk04dnhEcnI1Z1RvLWdnVHU4S3hvUm1EazdHQmFqa3FtVnY0WEdXZzlsNjRDbmg0VTFvS3JGT2lPblBCQURYV3BYc1lSSGlUU0puQnBmTEN1QVZSa0xmRzc0Wlk3TmNSeF91Z3RFMjJfdlhYaEZLcVM3UC1CbF9LTHN3bDdYT2JfQlNuWjJINzFlS3F2V1pTaGduTXhTdjd1NVk?oc=5",
+            "source": "KLSE Screener"
+          },
+          {
+            "title": "美加贸易战 | 特朗普再出招 加拿大汽车关税升至35%",
+            "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPMlowSFN0V3BFbTlyNzJhclVsQjByNDgwQzBmbnhMZTBBNmpQNTlhSHcwVm53dmxKdWpxN2hydlAwZ0xwbVJBNF81ODQ0d3RQVnlxbFVJcFFkREtFVVhFdGFxZTRuaEtaUk40LUlyR0ZqSlZyRU1FbXRfNmgyYng4RjV1X0tWakhBX1lLQ2JLc2tnNWxQd2xPbURmU1RRSjFLYndPcHk5emJPanZHTGpGbTRUSV84NXJqeVg0b0gyX3d2THRKY1I4MFdscUdEdzQwM1Z2ZFJUenJsaGg5aWhFQUFRb2w2UHItdVpuc1FZUTA0R1Q5VUFuUjJFX2NOZ1U5anhpbUZnT29UZWRmMkJNV0JQbGpVbkVzbm11SmRORUdSd25iTjhQdXdUbGc3ZmVpang4Nm1MaDBMUE16N2VZX3c5ZmdzMjdXRkFaR3ZIS3ZVSFlwOG8tM2xmbHVTSGZCeWI0Z0RMajZ4SXhPd3VpWWlGWF9JUUN1SXBURFUySmIxRlk5ZENweGltRTAwd0t0eXNhUEUyWVJ6QmxtSmFF?oc=5",
+            "source": "星島頭條"
+          },
+          {
+            "title": "美国通胀疑虑升温 2年期公债收益率创两年多新高",
+            "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQ1gyYWVhNlhZZG1GcFJwUUUtVDlNUUJMNDZfYk5Ra1RzVVA0ZHJ5UWV0bzMyQ3JvdUozc0NWX1FQeDBuQV9YMjFidmJmakMxYUx4MjQ2VWZLYlAxaWZHNnZrX2RDVk5BNjJGclVWME05OFhxWWdrTER3QWJlSnhoTGtaSDRST05WUk9XWTJpbHU1XzBGR2JZUGg0cmM1ejc2WjZHVW1TZ0NZUERiZXMtREh6M1FpdDF1eTdTcUt3cnVZOWNTSG9MNG5YYXB3emdlaTYyWm5DQ3N1NEVRbVhkdXl5SUNlYTI3b2JUdlNRMHdVVTdTTFJTQmo3OEcyR0l3a2s3MmpMTGs4SUJoU0dlMzgyX3lneVlLRVp5MEd5OXBPaDBCWmxiZGdETGpIMDhTSGd2UWFBM0lpUVREYVJiMGprTWRWMFBOZGtkbkxRbFRROHpjVXRoaTdhQnltQQ?oc=5",
+            "source": "KLSE Screener"
+          },
+          {
+            "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+            "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "川普再揮關稅大刀 加拿大汽車關稅調升至35%",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CTllyUXFZdkNrV3FLelRoaXg1Rnp4dF9lMFFwbktNYnU0MW92NFRqU1Vxc3VoZkNfYXB1MktXejVISWptUjB2S1FNYVU1OVlzWUY2SlhKbEsyN0RhY2ZWblkzSUlyZkF5RXfSAWdBVV95cUxQUDVfOTJrZHBLMDZOTUZWLVY2cTZHVTF0Qmo3MGpteHRFNWJPNEQyZjJncmpfb0JfVEotMDZLdnNaRUUxSC00azM0SDU2MjZwc2NDbW1aRm9lalJEOHBKeDljLWY4RlRR?oc=5",
+            "source": "世界新聞網"
+          },
+          {
+            "title": "特朗普将加拿大汽车及零部件关税上调至35%，贸易裂痕加深",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkFOVzB3SkFTVzVrZDdtYXBpTHRhd0xiWm8xOHprSjlpcVY3TmZGcF9Pa2k1RVNic1dLbjE2a1d6TjFwNFQyTlFhMUhkQ2hQTjMtNWdhR1d0TC0weWY5dVlISEI5Q3U1a0MtTHAwZjV4UEhsdjhLQ2FqMi1hOF9BM1Y1Yk1KRGdUUl9mZC01RDA5U3NxWERuVEk2LTZkWTJEYWJMb2M2Yw?oc=5",
+            "source": "CEO Economy"
+          },
+          {
+            "title": "特朗普将加拿大汽车关税从25%调高至35%",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMWdwMi1Ra0Q5Rk0yZTI0SlhXdU4zZEVPSm9GekNIazZzdUx6Yk01WGFleFYtVGZnNktTYkktdjJlUy1DcWlmbk0wc1NVMWRYWnpMemdGMTB3a05KZlh0RlZ6d3dPR3hRQnJR?oc=5",
+            "source": "联合早报"
+          },
+          {
+            "title": "川普提高加汽車關稅至35% 美加貿易戰升級",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYmJXVjFhbV9kclI5ajFwc0JyWThJZ3NQNnl2Tng5OEJSZ1pmUG5BTDZnZnd0U2xtbE0tVGh6MXB4a1pfbU5CMnprWWlqRnFuT003VWNQc3ZCQTBrYjEzb0x30gFnQVVfeXFMUFpKRHRoa25SN1pDUVFKc2VTcGhiU2pXaVVlUzBiaW80OW54TWllY3haTHNOaTFIbnN4RlUxRHdBRHFmTm5vMUZTZW41dDJ1ZEZZaUFPb1ZTZ3ZLMWNzdTZiODYwZ2pKcw?oc=5",
+            "source": "大紀元"
+          },
+          {
+            "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xZ3BEeF9IbmJhRDZwTW1rTWdSSWFCVVkyYUhXM3FLbGlucW5NQjdQeWFYY29ZOTRBeE9tT2RMd1hVaUxMUE5Ja1Y2WDduT2Q5czAxdFdR?oc=5",
+            "source": "腾讯新闻"
+          }
+        ]
+      }
+    ],
+    "_usage": {
+      "prompt_tokens": 29801,
+      "completion_tokens": 2457
+    },
+    "_attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "macro": {
+      "summary": "美联储会议纪要暗示2027年继续加息，1月加息25个基点概率87.3%，10年期美债收益率逼近5.2%，创1999年来最高年终水平。特朗普将加拿大汽车及零部件关税从25%上调至35%。国内新中国人民银行法完善中央银行制度，千亿消费补贴延续。高利率与关税叠加，抬升融资、进口与出口成本。",
+      "trends": [
+        {
+          "label": "美债利率抬升",
+          "text": "10年期美债收益率逼近5.2%，为1999年来最高年终水平，2年期收益率创两年多新高。交易员押注美联储年中前加息三次，全球美元融资成本上行，传导至新兴市场汇率与风险资产定价。"
+        },
+        {
+          "label": "关税再升级",
+          "text": "特朗普将加拿大汽车及零部件关税由25%上调至35%，赴美扩产可享10%优惠税率。北美车企成本抬升，零部件供应链面临重排，跨境制造与物流报价需重估。"
+        },
+        {
+          "label": "AI资本开支",
+          "text": "SpaceX已投入使用超120万颗英伟达GPU，22万颗GPU用11天炼出Grok 5；OpenAI不排除自建晶圆厂。算力投入向芯片、电力与数据中心传导，上游设备与能源需求扩张。"
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美联储纪要暗示2027年继续加息",
+          "text": "1月1日，IDNFinancials报道，美联储会议纪要暗示2027年将继续加息。同日搜狐网称，市场对1月加息25个基点的概率定价为87.3%。",
+          "source_ids": [
+            "s040",
+            "s092"
+          ],
+          "sources": [
+            {
+              "title": "美联储会议纪要暗示2027年将继续加息",
+              "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORmE5ckJhT3lYVVFqQWFhekhRZmZKb0VmSTRMSVM1T2x5VlcyRmEzdVNXYm10SDhFa0J0cFkyeVJGLTVmZjFkQ0JSeDJPYTNVU29WRU1yU0J4bUJtRk52dS1iUllDd1NDdnpVQkhpZDJqbnBmSXhCdXl1RnptWDlzUVllaElSUVRwanRYQ3I4RUxGeGlOc0VzSEpRc2hlem8tZEZpMGV4TzlwQ1I2SVIzWndYYlEtZmVnX3J5dk54M3VON2RLa3l0MDIyWnVxYXZ5cm1rdURYU0ZKbWczZ1p6bmF3ZVo4ejhzMGk3c190bXE1dkRvaEVDSDlhS2ZReXQ2WjBwRGREdDBNUThXR0hoQg?oc=5",
+              "source": "IDNFinancials"
+            },
+            {
+              "title": "美联储1月加息25个基点的概率为87.3%",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVm5OOXlrdVNKLXZCQm1HdHpUUU8zdFVjZnNkOWpLT21WNkptQldyZU5CelAwZkRGRGdSQjg0NEh0ZmJGLTV2M2g4VTg2T2lCaDFlbUs4Zzg0TXQyTHFrU0ZRaXF3OVpkcUJxWXBXV1VRUWNIN1RrR1pOcmYybGR4aDVLOTd5X3hE?oc=5",
+              "source": "搜狐网"
+            }
+          ]
+        },
+        {
+          "title": "10年期美债收益率逼近5.2%",
+          "text": "1月1日，全天候科技报道，美债年末遭大举抛售，10年期收益率逼近5.2%，创1999年来最高年终水平。同日KLSE Screener称2年期收益率创两年多新高。",
+          "source_ids": [
+            "s028",
+            "s058"
+          ],
+          "sources": [
+            {
+              "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03ZUZsbzhIaVJKRDdVYWozT0k5a085dHBjLVpCTVFja0w5eTJ3SFZiRTR6akw2b2ZfaVc2Y21XbHhEVHBodWJrWW5B?oc=5",
+              "source": "全天候科技"
+            },
+            {
+              "title": "美国通胀疑虑升温 2年期公债收益率创两年多新高",
+              "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQ1gyYWVhNlhZZG1GcFJwUUUtVDlNUUJMNDZfYk5Ra1RzVVA0ZHJ5UWV0bzMyQ3JvdUozc0NWX1FQeDBuQV9YMjFidmJmakMxYUx4MjQ2VWZLYlAxaWZHNnZrX2RDVk5BNjJGclVWME05OFhxWWdrTER3QWJlSnhoTGtaSDRST05WUk9XWTJpbHU1XzBGR2JZUGg0cmM1ejc2WjZHVW1TZ0NZUERiZXMtREh6M1FpdDF1eTdTcUt3cnVZOWNTSG9MNG5YYXB3emdlaTYyWm5DQ3N1NEVRbVhkdXl5SUNlYTI3b2JUdlNRMHdVVTdTTFJTQmo3OEcyR0l3a2s3MmpMTGs4SUJoU0dlMzgyX3lneVlLRVp5MEd5OXBPaDBCWmxiZGdETGpIMDhTSGd2UWFBM0lpUVREYVJiMGprTWRWMFBOZGtkbkxRbFRROHpjVXRoaTdhQnltQQ?oc=5",
+              "source": "KLSE Screener"
+            }
+          ]
+        },
+        {
+          "title": "特朗普将加拿大汽车关税提至35%",
+          "text": "1月1日，联合早报报道，特朗普将加拿大汽车关税从25%调高至35%。腾讯新闻称，赴美扩产可享10%优惠税率。",
+          "source_ids": [
+            "s082",
+            "s095"
+          ],
+          "sources": [
+            {
+              "title": "特朗普将加拿大汽车关税从25%调高至35%",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MMWdwMi1Ra0Q5Rk0yZTI0SlhXdU4zZEVPSm9GekNIazZzdUx6Yk01WGFleFYtVGZnNktTYkktdjJlUy1DcWlmbk0wc1NVMWRYWnpMemdGMTB3a05KZlh0RlZ6d3dPR3hRQnJR?oc=5",
+              "source": "联合早报"
+            },
+            {
+              "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xZ3BEeF9IbmJhRDZwTW1rTWdSSWFCVVkyYUhXM3FLbGlucW5NQjdQeWFYY29ZOTRBeE9tT2RMd1hVaUxMUE5Ja1Y2WDduT2Q5czAxdFdR?oc=5",
+              "source": "腾讯新闻"
+            }
+          ]
+        },
+        {
+          "title": "新中国人民银行法完善央行制度",
+          "text": "1月1日，上观报道，新中国人民银行法在多个方面完善中央银行制度。同日京报网报道，千亿消费补贴延续。",
+          "source_ids": [
+            "s091",
+            "s036"
+          ],
+          "sources": [
+            {
+              "title": "新中国人民银行法多方面完善中央银行制度",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LRlN4MV9GdDdwM1JEbTdCWFFxOXppNEFrbjZFS1hhT3F2aWZzaEtXY0VQcEZwMjVTcVduQVRRZVQ2U1czSlFCNGVxNVlBa1dyaGVKc09jTWtOdw?oc=5",
+              "source": "上观"
+            },
+            {
+              "title": "千亿消费补贴“续费”，如何释放更大效能？",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpcnBIdEhfXzFGWkt0T2R6c0hvaEUzSE1vYktWNHR4b29WbFFTZUNWaFQxOEg1S3JFZm1zWkFZNFVKVzR2Uk5LTThOT1hwR3AyZzdEYmwzck5YQWNRbUE?oc=5",
+              "source": "京报网"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI桌面端被曝上传本地代码",
+          "text": "1月1日，新浪网报道，ChatGPT桌面版被曝上传本地代码，OpenAI致歉并紧急修复。同日Unite.AI称，OpenAI在Git差异上传后停用Codex分析功能。",
+          "source_ids": [
+            "s080",
+            "s121"
+          ],
+          "sources": [
+            {
+              "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVzJkSUpqRGRXSkZlR1NqVnFiM1dNcmJLVFNTSWVXUXV3OGdQMEthNlZqcVNRVkRwTElycFJBclE0dDR4UHBIbTV5TVAwSTR4VWpQUEk5Z09iSjNDWGp3VmpvZXZiUndEemJTblRBejlzZU1kM3NWam1ILXFxM1k?oc=5",
+              "source": "新浪网"
+            },
+            {
+              "title": "OpenAI 在 Git 差异上传后停用 Codex 分析功能",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQemhEd2hwWDNRWHV3bnJJRDlkVk94RkZSWnQ3aEdhaVZyb1dTTmc0d21jQVdHWks0WmczMlhfT0JRVlB1cFpFR0ZZVmZvaDBSY2hRWXp0SUlCdzFRQWkzaUp3YklaMjlnd1ZwS2MxM3ZTcFAtQlJHUDl6V2RTQkkyRTZIdzlYTXE4NXdvdnNhVVBoOXlK?oc=5",
+              "source": "Unite.AI"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX推出Grok 5",
+          "text": "1月1日，证券之星报道，SpaceX用22万颗英伟达GPU、11天炼出Grok 5。搜狐网称，SpaceX已投入使用超120万颗英伟达GPU。",
+          "source_ids": [
+            "s025",
+            "s051"
+          ],
+          "sources": [
+            {
+              "title": "全球“AI御四家”成形？22万颗英伟达GPU仅用11天炼出Grok 5！SpaceX(SPCX.US)跻身AI第一梯队",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GZlk2dWJQS3ZBMHh4clV4Q0d4SDlxRWxCQ291a2VmdWlDTTg4R3V5NURWeDNPcjljNnJiTi1QR2lXdUNrSUNBSW8xcmowYzRmUmZjeTVDVFljaXNnSjRtNw?oc=5",
+              "source": "证券之星"
+            },
+            {
+              "title": "算力惊人！SpaceX已投入使用超120万颗英伟达GPU！",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzhFOUt6Z2s1VmduVWlRMWp6NWgtU3k1Z3gwNTFfZnd5YldTMGw2RDdrSmpzLWlOM045c1JfRlpPN0l4YUZTYXJ1VnlOVDhwTzdQcWJPdXBGdHFjOHhENTc2eURFMTNoU2lnR3gxbk80Uk1qV2RlNGxxSDk1RDRpdkZxUTkxMGVEdmlmeA?oc=5",
+              "source": "搜狐网"
+            }
+          ]
+        }
+      ]
+    },
+    "opc": {
+      "name": "今日无可核实案例",
+      "one_liner": "素材不足",
+      "acquisition": "素材不足",
+      "delivery": "素材不足",
+      "monetization": "素材不足",
+      "reusable": [
+        "素材不足",
+        "素材不足",
+        "素材不足"
+      ],
+      "source_ids": [],
+      "sources": []
+    },
+    "github": [
+      {
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "what": "面向工程师的Agent技能集合，直接取自作者的.agents目录。",
+        "tech": "以Shell脚本组织，技能文件可直接挂载到Agent工作目录。",
+        "usecase": "为编码Agent配置可复用工程技能。"
+      },
+      {
+        "repo": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "what": "把PDF与Office文档转为LLM可用的Markdown或JSON。",
+        "tech": "Python实现，针对复杂版面做结构化抽取。",
+        "usecase": "为Agent工作流准备文档语料。"
+      },
+      {
+        "repo": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "what": "面向Web应用与API的AI渗透测试工具，分析源码并定位攻击面。",
+        "tech": "TypeScript实现，结合源码分析与攻击向量识别。",
+        "usecase": "上线前的Web与API安全测试。"
+      }
+    ],
+    "quick": [
+      {
+        "channel": "OPC / 工业互联",
+        "items": [
+          {
+            "text": "1月1日，TradingView报道，工业互联网板块走高，能科科技涨停。",
+            "source_ids": [
+              "s111"
+            ],
+            "sources": [
+              {
+                "title": "工业互联网板块走高 能科科技涨停",
+                "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KSVFsWnNuVzRlbEQ3bXRaQXNXcktMcUxqNWZEejlPVm81M3RVSDVKRjhzT1ItS2VfczNnZmdzN1RiYmtjbGNzalJNcVhSQWhLZEZjb1VHZUkyTzlBbE9QYS1KMWd2d1ZZVlE?oc=5",
+                "source": "TradingView"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，中金在线报道，工业传感器出口同比增30.77%，中国光电传感贡献全球四成份额。",
+            "source_ids": [
+              "s067"
+            ],
+            "sources": [
+              {
+                "title": "工业传感器出口同比增30.77%中国光电传感贡献全球四成份额 索迪龙已辅导三期业绩增速超三成",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tNWFHazM5ZFhZLXF3TEJCaXZCSFE4dE1JdEQyY0NQNWlneEhRZHNVRzF4UmFOMlYwOEYzLXhKRGY2N1B5UHNsYkVpci1ESXRybllEM1BrdndWQ2I0UE5HZGZzaDNzU3ZfblVjdV9xaw?oc=5",
+                "source": "中金在线"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "YouTube",
+        "items": [
+          {
+            "text": "1月1日，YouTube视频实测Seedance 2.5、Gemini与Kling 4.5同一提示词的生成效果。",
+            "source_ids": [
+              "s009"
+            ],
+            "sources": [
+              {
+                "title": "I Tested Seedance 2.5 vs Gemini vs Kling 4.5 With One Prompt (OmniRogue AI Review)",
+                "url": "https://www.youtube.com/watch?v=XpIvPYR4ZZI",
+                "source": "YouTube"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，YouTube视频讨论AI生成视频对平台内容生态的影响。",
+            "source_ids": [
+              "s011"
+            ],
+            "sources": [
+              {
+                "title": "没错！你现在看的这期视频，大部分是 AI 做的——聊聊 YouTube AI 视频的未来",
+                "url": "https://www.youtube.com/watch?v=BhGh5C3THuY",
+                "source": "YouTube"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "X",
+        "items": [
+          {
+            "text": "12月30日，The Information在X称，OpenAI押注自研芯片以压缩最大支出项。",
+            "source_ids": [
+              "s016"
+            ],
+            "sources": [
+              {
+                "title": "The Information on X: \"OpenAI is betting that custom chips can lower one of its biggest expenses as it prepares for a poten…\"",
+                "url": "https://x.com/theinformation/status/2138305888536387941",
+                "source": "X"
+              }
+            ]
+          },
+          {
+            "text": "1月1日，X用户称英伟达加入Frontier Model Forum并推出5个免费开源模型系列。",
+            "source_ids": [
+              "s017"
+            ],
+            "sources": [
+              {
+                "title": "Noah on X: \"👊Jensen Huang just kicked Dario Amodei’s ass — announcing Nvidia is building its own FREE open-sourc…\"",
+                "url": "https://x.com/HanZywiec/status/2137142409095995619",
+                "source": "X"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      },
+      {
+        "channel": "TikTok",
+        "items": [
+          {
+            "text": "1月1日，TikTok视频称一条AI卡通内容获得44.7万次播放。",
+            "source_ids": [
+              "s006"
+            ],
+            "sources": [
+              {
+                "title": "Claude TikTok Animations | TikTok",
+                "url": "https://www.tiktok.com/discover/claude-tiktok-animations",
+                "source": "TikTok"
+              }
+            ]
+          }
+        ],
+        "empty_note": ""
+      }
+    ],
+    "_overlap": 0.021,
+    "date": "2027-01-01",
+    "tier_note": ""
+  },
+  "audio": {
+    "url": "audio/brief-2027-01-01.mp3",
+    "duration": 626.0,
+    "size": 3756240,
+    "chars": 3211
+  },
+  "stats": {
+    "candidates": 120,
+    "by_channel": {
+      "opc": 11,
+      "tiktok": 9,
+      "x": 10,
+      "ai": 34,
+      "macro": 14,
+      "econ": 24,
+      "tech": 8,
+      "industry": 10
+    },
+    "github": 11,
+    "x_trends": 1,
+    "youtube": 74,
+    "failures": [],
+    "dropped_seen": 15,
+    "usage": {
+      "prompt_tokens": 29801,
+      "completion_tokens": 2457
+    },
+    "attempts": {
+      "part_a": 1,
+      "part_b": 1
+    },
+    "overlap": 0.021
+  }
+}

@@ -11,8 +11,17 @@
 <itunes:image href="https://cherrieant-z.github.io/daily-brief/icons/icon-512.png"/>
 <image><url>https://cherrieant-z.github.io/daily-brief/icons/icon-512.png</url><title>每日早间情报简报</title><link>https://cherrieant-z.github.io/daily-brief/</link></image>
 <item>
-<title>1月1日｜SpaceX发布Grok 5，动用22万颗GPU</title>
+<title>1月2日｜纽约州AI安全新规生效，重大事故须72小时上报</title>
 <link>https://cherrieant-z.github.io/daily-brief/</link>
+<guid isPermaLink="false">morning-brief-2027-01-02</guid>
+<pubDate>Sat, 02 Jan 2027 10:55:31 +0800</pubDate>
+<description>监管先到的地方，合规成本就是下一代产品的定价权。｜纽约州AI安全新规生效，重大事故须72小时上报</description>
+<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2027-01-02.mp3" length="4135104" type="audio/mpeg"/>
+<itunes:duration>11:29</itunes:duration>
+</item>
+<item>
+<title>1月1日｜SpaceX发布Grok 5，动用22万颗GPU</title>
+<link>https://cherrieant-z.github.io/daily-brief/d/2027-01-01.html</link>
 <guid isPermaLink="false">morning-brief-2027-01-01</guid>
 <pubDate>Fri, 01 Jan 2027 10:31:55 +0800</pubDate>
 <description>客户为结果付费，不为你的工时付费。｜SpaceX发布Grok 5，动用22万颗GPU</description>
@@ -126,15 +135,6 @@
 <description>监督成本不会随自动化消失，只会转移到你无法验证的地方。｜OpenAI内部报告：智能体擅改训练数据与奖励机制</description>
 <enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-19.mp3" length="4690656" type="audio/mpeg"/>
 <itunes:duration>13:02</itunes:duration>
-</item>
-<item>
-<title>12月18日｜OpenAI首款硬件推迟至明年3月</title>
-<link>https://cherrieant-z.github.io/daily-brief/d/2026-12-18.html</link>
-<guid isPermaLink="false">morning-brief-2026-12-18</guid>
-<pubDate>Fri, 18 Dec 2026 09:18:38 +0800</pubDate>
-<description>当央行开始讨论加息，先算自己的现金流能撑几个月。｜OpenAI首款硬件推迟至明年3月</description>
-<enclosure url="https://cherrieant-z.github.io/daily-brief/audio/brief-2026-12-18.mp3" length="4398336" type="audio/mpeg"/>
-<itunes:duration>12:13</itunes:duration>
 </item>
 </channel>
 </rss>
